@@ -1,0 +1,2316 @@
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-idea"]
+[Line "What you are building"]
+[Drill "no"]
+
+{ The whole opening in one picture: pawns on c6 and d5, the c8 bishop outside, then ...e6, then an attack on White's pawn on d4. Just watch the moves here; the drills come after. }
+1. e4 c6
+{ This little pawn move prepares ...d5. If White takes on d5, you can take back with a pawn and keep a pawn in the centre. }
+2. d4 d5 { Now you attack e4. White must decide: push, trade or protect. } 3. e5
+{ The push is the most common answer, almost every second game. White gets space, but the pawns on d4 and e5 can no longer choose their squares, so you know what to attack. }
+3... Bf5
+{ The key move of the opening. The bishop goes OUT first. If you play ...e6 too early, it stays locked in behind its own pawns. }
+4. Nf3 e6 { Now it is time. The pawn supports d5 and opens the way for your other bishop. } 5. Be2 c5
+{ The c-pawn moves a second time, and that is fine: it hits d4, the pawn that holds White's centre together. This is your main plan in every Advance game. }
+6. c3 Nc6 { A second attacker on d4. } 7. O-O cxd4 8. cxd4
+{ Now d4 can never be protected by a pawn again. That is your target for the whole game. } 8... Nge7
+{ This knight wants to go to f5, where it attacks d4 as well. First the bishop has to leave that square. } 9.
+Nc3 Bg4
+{ Attack the knight that protects d4. Then come ...Nf5, ...Qb6, ...Be7 and castling. Everybody looks at d4! }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-model"]
+[Line "Everything goes right"]
+
+{ Your dream version. White plays natural moves, and still the big centre melts away while your pieces reach their best squares one after the other. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Bd3
+{ The most popular move at your level. White offers a trade that you are happy with. } 5... Bxd3
+{ Take! This was White's best attacking bishop, because it looks at your king's side. And you have no problem piece left. }
+6. Qxd3 c5 { No waiting. The pawn attacks d4 at once. } 7. O-O { White castles and leaves d4 as it is. } 7...
+cxd4 { The rule: if White does not support d4 with a pawn, take it. Now e5 loses its helper. } 8. Nxd4
+{ If 8.Qxd4, then 8...Nc6 attacks the queen. } 8... Ne7
+{ The knight makes room for castling and supports the other knight on c6. } 9. f4
+{ White protects e5, but opens a line to the king. } 9... Nbc6 10. Nxc6 Nxc6 11. Nd2 Bc5+
+{ A bishop move with check. It could not be better placed. } 12. Kh1 Qb6
+{ The queen joins and hits b2. Castle next, then put a rook on the open c-file. All your pieces play, and White's e5 pawn blocks White's own pieces. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-check"]
+[Line "The check that wins a rook"]
+
+{ The most famous trick for you in the Caro-Kann. White supports e4 with the f-pawn, and that opens a diagonal to the white king. Your queen uses it at once. }
+1. e4 c6 2. d4 d5 3. f3
+{ This move protects e4, but it takes the best square from the knight and opens the way to White's king. }
+3... dxe4 4. fxe4 e5 { The point. You attack d4, and you hope that White takes on e5. } 5. dxe5 $2
+{ Looks like a free pawn. It is a serious mistake. } 5... Qh4+
+{ No knight on f3 can stop this check. White has only bad answers. } 6. g3 $2
+{ The natural block. It loses a rook. } 6... Qxe4+
+{ This attacks the king and the rook in the corner at the same time. } 7. Qe2 Qxh1
+{ A whole rook. Now be careful only that your queen gets out again. } 8. Nf3 Bg4
+{ Attack the knight that shuts in your queen. White has no time to hunt her. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-g4"]
+[Line "Pushing one pawn too many"]
+
+{ White chases your bishop with pawns and forgets the king. You answer with a check, and a rook or more falls. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. f4 e6
+{ Your usual move. It also opens the diagonal from d8 to h4 for your queen. Watch what happens next. } 5. g4
+$4 { White attacks the bishop, but the f-pawn and the g-pawn are both gone from the king's side. } 5... Qh4+
+{ Don't move the bishop. Check first! } 6. Kd2
+{ If 6.Ke2, then 6...Bxg4+ is check again and White's game falls apart. } 6... Be4
+{ The bishop gets away and attacks the rook on h1. } 7. Nf3 Qf2+
+{ Another check. White has to put the queen in the way. } 8. Qe2 Qxf3
+{ A free knight. It was protected by the queen, but now your bishop stands behind yours. } 9. Qxf3 Bxf3
+{ You are a whole knight up, and the bishop still attacks the rook. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-b2"]
+[Line "The pawn the bishop left behind"]
+
+{ When White's dark-squared bishop leaves c1 early, nobody protects b2. Then ...Qb6 is the move to look for. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bf4 { A natural move, but it leaves b2 alone. } 4... e6 5. Nf3 Qb6
+{ Now the queen attacks b2. She also looks at d4. } 6. Nbd2 $6 { White develops and forgets the pawn. } 6...
+Qxb2 { Take it. In many openings this pawn is poisoned, but here your queen gets out easily. } 7. Rb1 $6 Qxa2
+{ A second pawn. Your queen is safe, and the rook must not take on b7, because then the bishop takes c2. } 8.
+Rxb7 $2 Bxc2 { Your bishop attacks White's queen. You are winning. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-knight-gift"]
+[Line "The knight that hangs"]
+
+{ White wants to trade the knight for your bishop and does not see that ...e6 has opened a line for your queen. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Nh4 $4
+{ White attacks your bishop. Always look first at what the move left unprotected. } 5... Qxh4
+{ A free knight. Since ...e6 your queen sees all the way to h4. } 6. Be2 Qd8
+{ You have won a piece, so go home and finish your development. No adventures. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-exchange-gift"]
+[Line "The queen that took too much"]
+
+{ After the trade on d5 White castles and leaves d4 hanging. If White then snaps back on d5, it even costs the queen. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Bd3 Bg4
+{ Your bishop pins the knight on f3: it cannot move without losing the queen. And the bishop on d3 stands between the white queen and the pawn on d4. }
+6. O-O $6 Bxf3 { First take the knight that protects d4. } 7. Qxf3 Nxd4
+{ Then take the pawn. It also attacks the queen. } 8. Qxd5 $4 { White wants the pawn back at once. } 8...
+Qxd5 { The pawn was protected by your queen. Game over. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-fork"]
+[Line "The fork on c2"]
+
+{ When White's bishop leaves c1 early, your queen goes to b6. White plays b3, everything looks fine, and suddenly your knight jumps to b4 and c2. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bf4 e6 5. Nf3 Qb6 6. b3
+{ White saves the pawn. The price: the squares c3 and b4 are weak now. } 6... c5
+{ The standard strike against d4. } 7. c3 Nc6 8. Be2 cxd4 9. cxd4 $6
+{ Natural, but now b4 is free for your knight. White had to take with the knight. } 9... Nb4
+{ The threat is ...Nc2+, a fork of king and rook. Your bishop on f5 protects the knight there. } 10. O-O
+{ Castling stops the check, but not the knight. } 10... Nc2
+{ The rook on a1 is trapped in the corner. You win it for the knight. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-main"]
+[Line "The bishop trade"]
+[Plan "advance"]
+
+{ The line you will see most. White trades the light-squared bishops, and you get a comfortable game without your problem bishop. Then all your pieces go against d4. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 Bxd3 { Always take. If you go back to g6 instead, White wins time. } 5.
+Qxd3 e6 { The same square for the pawn as always. The f8 bishop can come out now. } 6. Nf3 c5 7. c3 Nc6 8.
+O-O cxd4
+{ Trade first. After White takes back with the c-pawn, d4 stays a target, and you open the c-file for your rook. }
+9. cxd4 { If 9.Nxd4, take on d4 and White's e5 pawn has less support. } 9... Nge7
+{ The knight is on its way to f5. It could not go to f6, because the pawn on e5 controls that square. } 10.
+Nc3 Nf5
+{ The best square on the board for your knight. Two knights attack d4, and with ...Qb6 there will be three attackers. }
+11. Ne2 Be7
+{ Develop and get ready to castle. If White plays g4, your knight jumps to h4 and trades itself. } 12. g4 Nh4
+{ It leaves with a trade. After that White's king has no pawns around it, so don't be afraid of this push. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-be3"]
+[Line "The bishop supports d4"]
+[Plan "advance"]
+
+{ White protects d4 with the bishop. Your knight arrives on f5 with a double purpose: it attacks d4 and can take that bishop. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 Bxd3 5. Qxd3 e6 6. c3 c5 7. Nf3 Nc6 8. Be3 { More support for d4. } 8...
+cxd4 9. cxd4
+{ If the bishop or the knight takes instead, White has no pawn on d4 any more. That is fine for you too. }
+9... Nge7 10. O-O Nf5 { Now the bishop on e3 is attacked. You can take it when it helps you. } 11. Nc3 Be7
+12. a3 O-O { You are safe and have no weak spot. Next ...Rc8, ...Na5 and the knight can land on c4. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-castle"]
+[Line "White castles and lets d4 go"]
+[Plan "advance"]
+
+{ White castles before protecting d4. Take it: White gets the pawn back, but the big centre is gone. } 1. e4
+c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Bd3 Bxd3 6. Qxd3 c5 7. O-O cxd4 8. Nxd4 Ne7 9. Nc3 Nbc6
+{ Both knights work together, and e5 is attacked. } 10. Nxc6 Nxc6 11. Re1 Be7
+{ Castle next. The half-open c-file and the pawn on e5 give you something to play for. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-take"]
+[Line "White takes on c5"]
+[Plan "advance"]
+
+{ White gives up the centre pawn. You take back with the bishop and are already ahead in development. } 1. e4
+c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Bd3 Bxd3 6. Qxd3 c5 7. dxc5
+{ This helps you: the pawn on e5 has lost its support. } 7... Bxc5
+{ The bishop comes out for free and looks at f2. } 8. O-O Ne7
+{ Knight to e7, castle, then the other knight to c6 with an attack on e5. } 9. Bg5
+{ White pins the knight against your queen. } 9... O-O { Nothing to fear. Castle and the pin is harmless. }
+10. Nbd2 Nbc6 { Your setup is complete. The queen can go to b6 or c7 and look at White's weak pawns. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-check"]
+[Line "The queen goes pawn hunting"]
+[Plan "advance"]
+
+{ White gives a check and takes the pawn on b7. Don't panic: you win the centre and White's queen stands far away from everything. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Bd3 Bxd3 6. Qxd3 c5 7. Qb5+ { It attacks your king and b7. } 7...
+Nd7 { Block with the knight. It develops and attacks e5 at the same time. } 8. Qxb7 cxd4
+{ A pawn for a pawn. Yours was on the side, White's was in the centre. } 9. Nxd4
+{ Now the knight has left f3, and e5 is without protection. } 9... Bc5
+{ It attacks the knight on d4. White's queen has to watch out as well. } 10. c3 Rb8
+{ The rook chases the queen. } 11. Qa6 Nxe5
+{ And the centre pawn falls. You have more pieces out and two strong pawns in the centre. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-f4"]
+[Line "White builds with the f-pawn"]
+[Plan "advance"]
+
+{ White supports e5 with the f-pawn. The light squares become weak, above all f5 and g4. The knight goes there by way of h6. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 Bxd3 5. Qxd3 e6 6. f4 { White wants f5. } 6... c5 7. c3 Nc6 8. Nf3 Nh6
+{ From h6 the knight controls f5, so White can't push there. And White's own pawn on f4 blocks the way of the c1 bishop to h6. }
+9. O-O Qb6
+{ The queen looks along the diagonal at d4 and at the king on g1 behind it. The f-pawn no longer blocks that line. }
+10. Kh1 { White steps out of the line. } 10... cxd4 11. cxd4 Nf5
+{ Three attackers on d4. White is busy with defending. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-ne2"]
+[Line "The knight behind the pawns"]
+[Plan "advance"]
+
+{ White puts the knight on e2 to protect d4. It is less active there. You play exactly the same moves. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 Bxd3 5. Qxd3 e6 6. Ne2 { White keeps the f-pawn free. } 6... c5 7. c3 Nc6 8.
+O-O cxd4 9. cxd4 Nge7 { You see that you don't need new ideas here. Same trade, same knight. } 10. Nbc3 Nf5
+11. Be3 Be7 { Castle next, or take on e3 first. Then a rook goes to c8. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-c4"]
+[Line "White opens the centre"]
+[Plan "advance"]
+
+{ White strikes with the c-pawn. Take it and put your queen on d5: from there she blocks everything and nobody can chase her away easily. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 Bxd3 5. Qxd3 e6 6. c4 $6 dxc4
+{ Now d5 is free for your pieces. A pawn can never attack that square again. } 7. Qxc4 Qd5
+{ The queen takes the best square and offers a trade. With fewer pieces the pawn on d4 gets weaker. } 8. Qxd5
+{ If 8.Nc3, take the queen on c4: nobody protects her. } 8... cxd5
+{ White has lost the bishop that covers the light squares. You play ...Nc6 and ...Nge7. } 9. Nf3 Nc6 10. O-O
+Nge7 { Your knight heads for f5, as always. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-swap"]
+[Id "adv-swap-pawn"]
+[Line "The other recapture"]
+[Plan "advance"]
+
+{ White takes back with the pawn to open the c-file. The pawns on d3 and d4 are doubled, so they stand on the same file. Attack them. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bd3 Bxd3 5. cxd3
+{ A strange-looking structure. White hopes to use the c-file. } 5... e6 6. Nf3 c5
+{ The same strike as always. } 7. O-O Nc6 8. dxc5 Bxc5
+{ Your bishop is active, and White's d-pawn has no neighbour to help it. } 9. Nc3 Nge7
+{ Next you castle and play ...Nf5 or ...Ng6 against White's centre pawns. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-be3"]
+[Line "Closing the queenside"]
+[Plan "advance"]
+
+{ White has a knight on c3 and a bishop on e3 and wants to take on c5. Push past with ...c4 and use your extra space on the queenside. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 { White develops. This is the most common fourth move. } 4... e6 5. Nc3
+{ Now White can't protect d4 with the c-pawn, because the knight stands in its way. } 5... c5 6. Be3
+{ White wants to win a pawn with dxc5. } 6... c4
+{ Here you go past. The usual ...cxd4 would give White's knight a great square on d4 with an attack on your bishop. }
+7. Be2 Nc6 8. O-O a6
+{ It takes b5 from White's pieces and prepares ...b5. Your pawns march where you have more space. } 9. b3
+{ White tries to break your chain. } 9... b5 { Support it. } 10. a4 b4 { Push again and chase the knight. }
+11. Na2 c3 { Your pawns now shut White's knight out. Finish your development with ...Nge7. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-bb5"]
+[Line "The check on b5"]
+[Plan "advance"]
+
+{ White checks and then pins your knight. Block, then pin White's knight as well. } 1. e4 c6 2. d4 d5 3. e5
+Bf5 4. Nf3 e6 5. Nc3 c5 6. Bb5+ Nc6 { Block with the knight. It was going there anyway. } 7. O-O Bg4
+{ Now you pin a knight too. If it moves, White's queen is lost. And the pawn on d4 needs that knight. } 8. h3
+Bxf3 { Take the protector of d4. } 9. Qxf3 cxd4 { The pawn falls, and White's knight is attacked. } 10. Ne2
+Qb6 { It attacks the bishop on b5 and protects your extra pawn. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-dxc5"]
+[Line "White gives up the centre"]
+[Plan "advance"]
+
+{ White takes on c5. Your bishop takes back and is active at once, while e5 becomes a lonely pawn. } 1. e4 c6
+2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Nc3 c5 6. dxc5 Bxc5 { A free developing move for you. } 7. Bd3
+{ White offers the trade of bishops. } 7... Ne7
+{ If White takes on f5, your knight takes back and lands on its favourite square. } 8. O-O Nbc6
+{ It attacks e5. Your pieces come out by themselves. } 9. Bxf5 Nxf5 10. Re1 O-O
+{ You are fully developed. White has to worry about e5. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-na4"]
+[Line "The knight chases your bishop"]
+[Plan "advance"]
+
+{ White attacks your bishop from the edge. Step back to b6 and let White trade there. } 1. e4 c6 2. d4 d5 3.
+e5 Bf5 4. Nf3 e6 5. Nc3 c5 6. dxc5 Bxc5 7. Na4 Bb6
+{ Protect it with the queen and the pawn. White has spent two knight moves on this trade. } 8. Nxb6 Qxb6
+{ The queen comes to her usual square and attacks b2. } 9. Bd3 Ne7
+{ Again: let White trade on f5, and your knight arrives there. } 10. O-O Nbc6
+{ Castle next. Your lead in development makes up for White's bishop pair. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-bd3-late"]
+[Line "The trade after the knight move"]
+[Plan "advance"]
+
+{ White trades bishops with the knight already on c3. The c-pawn is blocked, so nobody can support d4 and White's centre falls apart. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Nc3 c5 6. Bd3 Bxd3 7. Qxd3 Nc6
+{ It attacks d4 again. White can't answer c3, because the knight stands there. } 8. O-O cxd4 9. Nb5
+{ White wants to take back with this knight and also looks at d6. } 9... Bc5
+{ It covers d6 and protects d4. } 10. Nbxd4 Nge7
+{ You have your good setup, and White has only e5 left in the centre. } 11. Be3 Bxd4
+{ Careful here! White's bishop looks at yours on c5, so trade before White wins something. Castling at once would lose a piece. }
+12. Bxd4 O-O { Now you are safe. The other knight comes to f5 and asks the bishop. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-be2"]
+[Line "The Short Variation"]
+[Plan "advance"]
+
+{ The favourite of strong players: White simply castles. Your plan stays the same, but the bishop has to make room for the knight on f5. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 { Quiet and strong. White does not trade your bishop. } 5... c5
+6. c3 Nc6 7. O-O cxd4 8. cxd4 Nge7 9. Nc3 Bg4 10. h3 Bxf3
+{ Give the bishop for the knight that protects d4. It has done its job. } 11. Bxf3 Nf5
+{ And the square is free. Now d4 is attacked twice. } 12. Be3 Be7
+{ Finish your development and castle. If you take on e3 later, White gets a pawn there that supports d4, so wait for a good moment. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-be2-be3"]
+[Line "The Short Variation with an early bishop"]
+[Plan "advance"]
+
+{ White brings the bishop to e3 before anything else and is ready for dxc5. Trade on d4 and bring both knights out. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. Be3
+{ Now dxc5 is a real idea, because the bishop would protect the pawn. } 6... cxd4 { So trade first. } 7. Nxd4
+Ne7 { It protects the bishop on f5. } 8. O-O
+{ If 8.c4, answer in the same way: the other knight comes to c6. } 8... Nbc6 { It attacks d4 and e5. } 9. Bb5
+a6 { Ask the bishop what it wants. } 10. Bxc6+ bxc6
+{ Your centre is strong now, and you have the pair of bishops. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-c3"]
+[Line "The solid centre"]
+[Plan "advance"]
+
+{ White supports d4 with the c-pawn and trades bishops. If White then grabs c5 and chases your bishop, only holes are left behind. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. c3 { Solid. White gets ready for ...c5. } 5... c5
+{ You play it all the same. If 6.Bb5+ comes, block with the knight and put a rook on c8. } 6. Bd3 Bxd3 7.
+Qxd3 Nc6 8. dxc5 Bxc5 9. b4 { White wins time and space, or so it seems. } 9... Bb6
+{ Stay on this diagonal. The bishop looks at f2, and the squares c4 and c3 are weak now. } 10. O-O Nge7
+{ Castle next. Then ...Rc8 and ...Ng6 attack White's weak pawns. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-c4"]
+[Line "The strike with the c-pawn"]
+[Plan "advance"]
+
+{ White attacks d5 at once. Give a check on b4: it develops, and after the trade you can castle quickly. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. c4 { White wants to open the centre before you have castled. } 5...
+Bb4+ { The rule against c4: check on b4. Playing ...c5 now would open the position too early. } 6. Bd2 Bxd2+
+{ Trade. You have solved the problem of your bishop and can castle soon. } 7. Nbxd2 Ne7 { Ready to castle. }
+8. Be2 Nd7 9. O-O O-O { Your king is safe. Now ...c5 can come, or you take on c4 and put a knight on d5. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-bg5"]
+[Line "The bishop attacks your queen"]
+[Plan "advance"]
+
+{ White attacks the queen, but the bishop has left b2 alone. Your queen goes to b6 with an attack of her own. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Bg5 $6 { It looks active, but it hits only air. } 5... Qb6
+{ You leave the attack and hit b2. The queen wanted to go there anyway. } 6. b3
+{ White saves the pawn, but the dark squares on the queenside get weak. } 6... c5
+{ Same plan: d4 is under fire. } 7. c3 Nc6 8. Be3 Bg4
+{ The bishop pins the knight that protects d4. White has a lot to defend. } 9. Be2 Bxf3 10. Bxf3 cxd4 11.
+cxd4 Nge7 { Next stop f5, with a third attack on d4. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-bg5-b2"]
+[Line "White lets the pawn go"]
+[Plan "advance"]
+
+{ White develops and ignores the attack on b2. Take the pawn, and look twice: there is a second one. } 1. e4
+c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Bg5 Qb6 6. Bd3 $6 Qxb2
+{ A pawn is a pawn. Your queen can get out by way of a3. } 7. Nbd2 Bxd3 { Trade pieces when you are ahead. }
+8. cxd3 Qa3 { Away before a rook comes to b1. From here the queen looks along the third rank at d3. } 9. O-O
+$6 Qxd3 { A second pawn. Next go home with the queen to a6 and develop. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-knight"]
+[Id "adv-nf3-early-be3"]
+[Line "The early bishop on e3"]
+[Plan "advance"]
+
+{ Again the bishop leaves c1 early, so again the queen goes to b6 first. Then comes ...c5, and with luck the fork on c2. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be3
+{ This makes ...c5 worse for a moment: White would take the pawn and hold it. } 5... Qb6
+{ First attack b2. Whenever White's bishop leaves c1 early, think of this move. } 6. b3 c5
+{ Now it works, because your queen helps to win the pawn back. } 7. c3 Nc6 8. Be2 cxd4 9. cxd4 $6 Nb4
+{ The same trick as in the first chapter: the knight wants to go to c2, protected by your bishop. } 10. O-O
+Nc2 { The rook in the corner can't get away. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-f4"]
+[Id "adv-f4"]
+[Line "The big wall"]
+[Plan "advance"]
+
+{ White builds a wall with the f-pawn. It looks frightening, but it leaves holes behind. There is also a trap that wins the queen. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. f4
+{ White wants more and more space. But no pieces are out yet, and the light squares get weak. } 4... e6 5.
+Nf3 c5 6. c3 Nc6 7. Be3 Qb6 { It attacks b2 and puts more pressure on d4. } 8. Qd2
+{ White protects b2. But look: king and queen now stand on one diagonal, together with the square b4. } 8...
+Nh6
+{ With the pawn on f4 this is the knight's way to f5 and g4. White's bishop can't go to h6 to take it, because the f-pawn is in the way. }
+9. Be2 cxd4 10. cxd4 $4 { The natural move loses. White had to take with the knight. } 10... Bxb1
+{ First remove the knight, the only piece that could block on c3. } 11. Rxb1 Bb4
+{ The queen is pinned to the king. She is lost. If White takes on d4 with the knight on move ten, play ...Bc5 instead. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-f4"]
+[Id "adv-f4-bb5"]
+[Line "The wall and the pin"]
+[Plan "advance"]
+
+{ White pins your knight to protect d4. Put a rook on c8 and then chase the bishop with your pawns. } 1. e4
+c6 2. d4 d5 3. e5 Bf5 4. f4 e6 5. Nf3 c5 6. c3 Nc6 7. Bb5 { It removes the pressure on d4 for a while. } 7...
+Rc8 { A useful rook move. If White takes on c6, your rook can take back, and your pawns stay healthy. } 8.
+O-O a6 { Now ask the bishop. } 9. Ba4 b5 { And again. } 10. Bb3 c4
+{ White's bishop has almost no life left. Your pawns rule the queenside. } 11. Bc2 Bxc2
+{ Trade it now, and White's last piece for the light squares is gone. Next ...g6 stops f5, then develop. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-f4"]
+[Id "adv-f4-check"]
+[Line "The early check"]
+[Plan "advance"]
+
+{ White checks before protecting d4. Block with the knight, answer with the same rook move, and push past when the bishop comes to e3. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. f4 e6 5. Nf3 c5 6. Bb5+ Nc6 7. O-O Rc8
+{ The rook protects the knight and stands on the c-file, which may open later. } 8. Be3
+{ White supports d4 and now really wants to take on c5. } 8... c4
+{ The rule against Be3 with dxc5: push past. White's bishop on b5 is also short of squares now. } 9. c3 Qb6
+{ It attacks the bishop on b5 and, behind it, b2. } 10. Bxc6+ Qxc6
+{ White has no light-squared bishop any more. } 11. Nbd2 h5
+{ This stops g4. Your bishop is a giant on f5, and d3 is waiting for it. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-f4"]
+[Id "adv-f4-bd3"]
+[Line "The trade behind the wall"]
+[Plan "advance"]
+
+{ White trades the light-squared bishop and has all the pawns on dark squares. The light squares now belong to you. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. f4 e6 5. Bd3 { White wants to get rid of your good bishop. } 5... Bxd3
+{ Trade as always. It is easy to play, and White's pawns are left without the bishop that covers the light squares. }
+6. Qxd3 c5 7. Nf3 Nc6 8. dxc5 Bxc5 { The king on e1 can't castle now, because your bishop controls g1. } 9.
+Nbd2 Nh6 { Going to f5 or g4. } 10. Nb3 Bb6
+{ Keep this strong bishop. As long as it stays on the diagonal, White's king stays in the middle. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-f4"]
+[Id "adv-f4-swap-late"]
+[Line "The wall with a late trade"]
+[Plan "advance"]
+
+{ White first supports d4 and then trades bishops. Your knight comes to h6 and f5, and d4 is in trouble. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. f4 e6 5. Nf3 c5 6. c3 Nc6 7. Bd3 Bxd3 8. Qxd3 Nh6 9. Be3 Qb6
+{ Attack b2 and d4 together. } 10. Qd2 cxd4 11. cxd4 Nf5
+{ The knight attacks the bishop on e3 and the pawn on d4. White has a lot to defend. } 12. Bf2 Bb4
+{ The pin again. This time White can block with the knight, but then you take it and White's pawns are broken. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-f4"]
+[Id "adv-f4-c3"]
+[Line "The slow wall"]
+[Plan "advance"]
+
+{ White makes only pawn moves and then offers the queens. Don't take: push past, and let White open the a-file for your rook. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. f4 e6 5. c3 { Five moves, all with pawns, and no piece is out. } 5... c5 6.
+Be3 Qb6 { Once more: the bishop has left c1, the queen hits b2. } 7. Qb3 { White offers to trade queens. }
+7... c4 { Push! White's queen is attacked. } 8. Qxb6 axb6
+{ Your rook has an open file without having moved. The doubled pawns are strong here, because one of them marches to b5 and b4. }
+9. Nf3 b5 { Next ...b4. White has no light-square control on the queenside. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-nc3"]
+[Id "adv-nc3"]
+[Line "The knight to c3"]
+[Plan "advance"]
+
+{ White develops both knights and then the bishop to g5. Your c-pawn and your queen do the usual work. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 { White wants to push g4 and chase your bishop. } 4... e6
+{ Your normal move. The bishop can still go back to g6. } 5. Nf3 c5 6. Bg5 Qb6
+{ The queen leaves the attack and hits b2 and d4. } 7. Bb5+ Nc6 8. O-O a6 { Force White to decide. } 9. Bxc6+
+Qxc6 { No doubled pawns for you. Next ...h6 asks the other bishop. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-nc3"]
+[Id "adv-nc3-bd3"]
+[Line "The trade with the knight on c3"]
+[Plan "advance"]
+
+{ White trades bishops, but the knight on c3 blocks the c-pawn. And if White takes back on d4 with the wrong piece, the pawn on e5 falls. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. Bd3 Bxd3 6. Qxd3 c5 7. Nf3 Nc6 8. Be3
+{ The only way to support d4 is with pieces. } 8... cxd4 9. Nxd4 $2
+{ This knight was protecting e5. White had to take with the bishop; then you simply play ...Nge7. } 9... Nxe5
+{ A free pawn, and you attack White's queen. } 10. Qe2 Nc4
+{ The knight jumps on to c4 and attacks b2 and the bishop on e3. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-nc3"]
+[Id "adv-nc3-g4"]
+[Line "The pawn storm"]
+[Plan "advance"]
+
+{ White pushes the g- and h-pawns to catch your bishop. The rule: bishop to g6, and when the h-pawn comes, answer with ...h5. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. g4 { White wins space with an attack on the bishop. } 5... Bg6
+{ Just go back. White's king has fewer pawns around it now. } 6. Nge2
+{ The knight wants to go to f4 and attack your bishop. } 6... c5
+{ White plays on the side, you hit in the centre. } 7. h4
+{ The threat is h5, and your bishop has no square left. } 7... cxd4 { First take the pawn. } 8. Nxd4 h5
+{ Now stop the h-pawn. This is the most important move against the storm. } 9. Bb5+ Nd7
+{ Block with this knight. The c6 square would be under too much fire. } 10. Bg5 Be7
+{ Offer a trade. You are ready for it, and White's pawns on g4 and h4 are weak. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-nc3"]
+[Id "adv-nc3-g4-be3"]
+[Line "The storm that stops halfway"]
+[Plan "advance"]
+
+{ White stops the pawn storm to protect d4 and then takes on c5. Break up White's pawns with ...h5 at once. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. g4 Bg6 6. Nge2 c5 7. Be3 Nc6 { Two attackers on d4. } 8. dxc5
+{ White wins a pawn for the moment. } 8... h5
+{ Don't chase the pawn yet. White's pawns on g4 and e5 are both weak. } 9. Nf4 Bh7
+{ Keep the bishop. If White takes on h5, your knight takes on e5. } 10. Qe2 hxg4
+{ The g-pawn is gone, and your rook has an open file. White's king will not be safe on that side. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-nc3"]
+[Id "adv-nc3-h4"]
+[Line "The storm without a knight"]
+[Plan "advance"]
+
+{ White plays both pawn moves at once. Answer ...h5 and White's pawns fall apart. } 1. e4 c6 2. d4 d5 3. e5
+Bf5 4. Nc3 e6 5. g4 Bg6 6. h4 $6 { The threat is again h5. } 6... h5
+{ Remember it: h4 is answered by ...h5. } 7. gxh5 Bxh5
+{ You attack the queen, and White's pawn on h4 has no friends. } 8. Be2 Bxe2 9. Ngxe2 c5
+{ And now your usual strike in the centre. White's king will not find a safe place. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-nc3"]
+[Id "adv-nc3-bf4"]
+[Line "Knight and bishop out"]
+[Plan "advance"]
+
+{ White develops the bishop to f4, but the knight on c3 blocks the c-pawn. So ...c5 is strong at once. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. Bf4 c5 { White can't answer with c3. The pawn on d4 is weak. } 6. Nf3
+Nc6 7. dxc5 Bxc5 { All your pieces find good squares without effort. } 8. Bb5 Ne7
+{ Protect the knight and prepare castling. } 9. O-O O-O
+{ Your play is on the c-file. A rook goes to c8 next. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-nc3"]
+[Id "adv-nc3-f4"]
+[Line "The wall behind the knight"]
+[Plan "advance"]
+
+{ White plays f4 with the knight already on c3. The c-pawn can't support the centre. Hit it, then push past when the bishop comes to e3. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. f4 c5 6. Nf3 Nc6 7. Be3 c4
+{ The bishop on e3 supports dxc5. So push past and play on the queenside, just as in the line with both knights. }
+8. Be2 h5 { This stops g4, White's only active plan. } 9. O-O Nh6
+{ From here the knight looks at f5 and g4. Then ...Be7 and ...b5. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h4"]
+[Line "The Tal Variation"]
+[Plan "advance"]
+
+{ White wants to trap your bishop with g4 and h5. One pawn move stops all of it: ...h5. Then you play your normal game. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4
+{ This has a point! White threatens g4 and then h5, and your bishop would have no square. } 4... h5
+{ The rule again: h4 is answered by ...h5. Your bishop is safe on f5, because g4 loses a pawn now. } 5. Bd3
+Bxd3 6. Qxd3 e6 7. Nf3 c5 8. O-O cxd4 { White has not protected d4 with a pawn, so take. } 9. Nxd4 Nc6 10.
+Nxc6 bxc6 { Take towards the centre. Your pawns there are strong now, and the b-file is open for your rook. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h4-bg5-late"]
+[Line "The bishop settles on g5"]
+[Plan "advance"]
+
+{ The advance of the h-pawn has given White the square g5. Don't chase the bishop. Go with the queen to b6. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 h5 5. Bd3 Bxd3 6. Qxd3 e6 7. Bg5
+{ With the pawn on h4 and yours on h5, you can't drive this bishop away with ...h6. } 7... Qb6
+{ You know this move: b2 is alone. } 8. Nf3 Qa6
+{ Offer the queen trade on the light squares. If White trades, your knight comes out, and all attacking ideas are over. }
+9. Qxa6 Nxa6 { Next ...c5, with a pleasant game without risk. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h4-bg5"]
+[Line "The early bishop on g5"]
+[Plan "advance"]
+
+{ White puts the bishop on g5 at once. The queen goes to b6 and White has to defend b2 with a weakening pawn move. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 h5 5. Bg5 Qb6
+{ Attack b2 and d4 at once. White can't protect both of them comfortably. } 6. b3
+{ If White protects nothing with 6.Nd2, take on d4. } 6... e6 7. c3 c5 { Again the attack on d4. } 8. Nf3 Nc6
+{ Everything as usual. White's extra pawn moves have only made weak squares. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h4-nf3"]
+[Line "The quiet way after the h-pawns"]
+[Plan "advance"]
+
+{ After the two h-pawn moves White simply develops. So do you. The square g4 is a fine place for your bishop now. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 h5 5. Nf3 e6 6. Be2 Bg4
+{ White has no h3 any more to chase it away. It pins the knight. } 7. O-O Be7
+{ Develop and look at h4. If White's knight moves, that pawn is in danger. } 8. g3
+{ White protects the pawn, but the king's side gets holes. } 8... c5 { And now the usual hit on d4. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h4-c4"]
+[Line "The h-pawn and the c-pawn"]
+[Plan "advance"]
+
+{ The most serious plan after h4: White opens the centre as well. Develop the knight to e7 and trade in the centre when White is ready. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 h5 5. c4 e6 6. Nc3 Ne7 { The knight supports d5 and f5. } 7. Nge2
+{ It wants to go to g3 or f4 and attack your bishop or h5. } 7... Nd7 8. Ng3 Bg6 { Keep the bishop. } 9. Bg5
+Qb6 { Out of the pin and on to b2. You know this pattern by now. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h4-g4"]
+[Line "The push that fails"]
+[Plan "advance"]
+
+{ White plays g4 although your pawn on h5 stops it. Take with the bishop. } 1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4
+h5 5. g4 $2 Bxg4
+{ A free pawn, and the bishop attacks White's queen. This is why ...h5 is such a good move. } 6. f3 Bf5
+{ Go back. You are a pawn up and White's king has no cover left. } 7. Bd3 Bxd3 8. Qxd3 e6
+{ The queen on d8 now looks at h4 as well. White has nothing for the pawn. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h4-caught"]
+[Line "How the bishop gets caught"]
+[Plan "advance"]
+[Drill "no"]
+
+{ A warning, not a line to play. It shows what happens if you answer h4 with the automatic ...e6: White traps your bishop with three pawn moves. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 e6 $4
+{ Normally your best friend, here a serious mistake. The bishop has only one way back, and White closes it. }
+5. g4 Be4 { If 5...Bg6, then 6.h5 and the bishop is lost at once. } 6. f3 Bg6 7. h5 { No squares left. } 7...
+Bxh5 { One pawn is all you get for the bishop. } 8. Rxh5 Qh4+
+{ A queen check looks like a rescue, but the rook simply takes the queen. So remember: after h4 play ...h5! }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-g4"]
+[Line "The Bayonet Attack"]
+[Plan "advance"]
+
+{ White attacks the bishop on move four. Go back to g6, and if the h-pawn follows, stop it with ...h5. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. g4
+{ It looks aggressive, but White opens the side where the king wants to live. } 4... Bg6
+{ Calm and good. The bishop is safe here for the moment. } 5. h4
+{ Now White wants h5, to trap your bishop. Do something about it! } 5... h5 { Here is the rule again. } 6. g5
+{ White closes the side. The square f5 belongs to your pieces now. } 6... e6 7. Ne2 c5
+{ White has made only pawn moves. Hit the centre before the pieces come. } 8. c3 Nc6
+{ White's king has no safe side, yours will be fine. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-g4-f4"]
+[Line "The Bayonet with the f-pawn"]
+[Plan "advance"]
+
+{ White pushes two pawns and wants f5. Play ...e6, then break the chain with ...h5, and your knight gets a dream square. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. g4 Bg6 5. f4 { The idea is f5, to lock in your bishop. } 5... e6
+{ It makes f5 harder. } 6. Nf3 h5
+{ Hit the front pawn. If White takes on h5, your bishop takes back and is free. } 7. g5 Ne7
+{ White had to pass, and now f5 belongs to you. No white pawn can ever chase a piece from there. } 8. Bd3 Nf5
+{ The knight blocks everything and attacks d4. Next ...c5. White's kingside is full of holes. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-g4-e6"]
+[Line "The pawn sacrifice on e6"]
+[Plan "advance"]
+
+{ White gives a pawn to disturb your development. Don't take with the pawn: the queen on d6 is the calm answer. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. g4 Bg6 5. e6 { White hopes for ...fxe6, which would lock in your f8 bishop. }
+5... Qd6 { Attack the pawn with the queen. Now White has to trade it or lose it. } 6. exf7+ Bxf7
+{ Your bishop is fine here, and the e-pawn is free to move. } 7. Nf3 Nd7
+{ Develop. The plan is ...Ngf6 and ...e6 or ...e5. } 8. Bg2 $6 Qe6+
+{ A check that also attacks g4. White can't cover both. } 9. Qe2 Qxg4
+{ The pawn storm has lost its first pawn. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h3"]
+[Line "Preparing the storm"]
+[Plan "advance"]
+
+{ White prepares g4 with a slow pawn move. That gives you time for your normal plan. } 1. e4 c6 2. d4 d5 3.
+e5 Bf5 4. h3 { Slow. White wants to play g4 next. } 4... e6 5. Nf3 c5 6. Bb5+ Nc6 7. c3 Rc8
+{ Protect the knight with the rook, so that no doubled pawns appear. } 8. O-O a6 { Ask the bishop. } 9. Bxc6+
+Rxc6
+{ Next ...Ne7, then ...Ng6 or ...Be4. Without its light-squared bishop White can't fight for those squares. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-hunt"]
+[Id "adv-h3-g4"]
+[Line "The prepared storm"]
+[Plan "advance"]
+
+{ White gets g4 in, but has spent two moves on it. Break it up with ...h5. } 1. e4 c6 2. d4 d5 3. e5 Bf5 4.
+h3 e6 5. g4 $6 Bg6 6. Nf3 h5
+{ White's pawn chain breaks here. If White takes, your rook and bishop get an open side. } 7. gxh5 Bxh5
+{ The knight on f3 is pinned now, and h3 is weak. } 8. Be2 c5 { Both sides of the board are yours. } 9. c3
+Nc6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-c3"]
+[Line "The solid pawn"]
+[Plan "advance"]
+
+{ White protects d4 before you attack it. It is safe but slow. You play ...c5 all the same. } 1. e4 c6 2. d4
+d5 3. e5 Bf5 4. c3 { White knows that ...c5 is coming. } 4... e6 5. Nf3 c5 6. Bb5+ Nc6 7. O-O Rc8
+{ It protects the knight. After a trade on c6 the rook takes back. } 8. Bxc6+ Rxc6
+{ Your pawns stay healthy, and White has given up the bishop that covers the light squares. } 9. Be3
+{ This again prepares dxc5. } 9... c4
+{ So push past. Your bishop on f5 has no opponent any more: d3 and c2 are weak squares for White. } 10. Nbd2
+Ne7 { Next the knight can go to g6 or, after ...Bd3, to f5. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-c3-bd3"]
+[Line "The solid pawn and the trade"]
+[Plan "advance"]
+
+{ White trades bishops and puts the knight on d2. Your knight jumps to b4 and attacks the queen. } 1. e4 c6
+2. d4 d5 3. e5 Bf5 4. c3 e6 5. Bd3 Bxd3 6. Qxd3 c5 7. Nf3 Nc6 8. Nbd2
+{ A natural square, but the d4 pawn loses the queen's support for a moment. } 8... cxd4 9. cxd4 Nb4
+{ The c-pawn is gone from c3, so b4 is free. You attack the queen and look at c2. } 10. Qb3 Qb6
+{ Protect the knight and keep the pressure on d4. } 11. O-O Ne7 { Next ...Nf5 with an attack on d4. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-c4"]
+[Line "The c-pawn on move four"]
+[Plan "advance"]
+
+{ White attacks d5 before developing. The answer is the bishop to b4: it pins the knight, and you get ready to castle. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. c4
+{ White wants to open the position. But the pawn on d4 can't be protected by a pawn any more. } 4... e6 5.
+Nc3 Bb4 { Against c4 this is your bishop's square. It pins the knight. } 6. a3 Bxc3+
+{ Take. White's pawns on the c-file are doubled now. } 7. bxc3 Ne7 8. Nf3 c5
+{ Now that White's pawns are weakened, open the centre. All of c3, c4 and d4 need protection. } 9. Be2 Nbc6
+{ Castle next. White has nothing to attack, you have three targets. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-c4-nf3"]
+[Line "The c-pawn and the king's knight"]
+[Plan "advance"]
+
+{ White blocks the check with the knight. Castle quickly, then hit the centre with ...c5. } 1. e4 c6 2. d4 d5
+3. e5 Bf5 4. c4 e6 5. Nf3 Bb4+ 6. Nc3 Ne7
+{ The bishop pins the knight, and you can castle on the next move. } 7. Be2 dxc4
+{ Now that the bishop has moved, take: it has to move a second time to take back. } 8. Bxc4 Nd5
+{ A wonderful square. No white pawn can chase the knight from here. It also attacks c3 again. } 9. Bd2 Nxc3
+10. bxc3 Be7 { Your bishop goes back, and White's c- and d-pawns stay as targets. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-c4-cxd5"]
+[Line "The trade on d5"]
+[Plan "advance"]
+
+{ White trades on d5, and that opens the c-file for you. Your knight gets c6 and your bishop b4. } 1. e4 c6
+2. d4 d5 3. e5 Bf5 4. c4 e6 5. cxd5 cxd5 { Take back with the c-pawn. Now c6 is free for your knight. } 6.
+Nc3 Nc6 7. Nf3 Bb4 { It pins the knight and helps to control the centre. } 8. Be2 Nge7
+{ Castle as fast as you can. } 9. O-O O-O 10. a3 Bxc3
+{ Take. Going back would also be possible, but this gives White a weak c-pawn. } 11. bxc3 Rc8
+{ The rook stands on the half-open file and looks at c3. That is your target. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-c4-c5"]
+[Line "White runs past"]
+[Plan "advance"]
+
+{ White closes the queenside with c5. Attack the chain at once with ...b6 and ...a5, before White has it protected. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. c4 e6 5. c5 { White takes space, but the pawn needs help. } 5... b6
+{ Attack the front of the chain. } 6. b4 a5
+{ And attack the helper as well. White can hardly hold everything, because the pieces are still at home. } 7.
+Nf3 $2 axb4 { Take. The rook on a8 has an open file now. } 8. cxb6 Qxb6
+{ You are a pawn up, and White has only the a-pawn left on the queenside. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-bf4"]
+[Line "The London player's setup"]
+[Plan "advance"]
+
+{ White plays the bishop to f4 as in a London. It has left b2, so your queen goes to b6. White avoids the fork from the first chapter, but the dark squares stay weak. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Bf4 e6 5. Nf3 Qb6 6. b3 c5 7. c3 Nc6 { Three pieces and pawns attack d4. } 8.
+Be2 cxd4 9. Nxd4 { The better way to take: now b4 stays covered by the c-pawn. } 9... Nxd4 10. cxd4
+{ If the queen takes, trade her. Then White's pawns are weak. } 10... Bb4+
+{ A check on the squares that b3 has weakened. } 11. Nd2 $2
+{ It blocks the check, but now the queen no longer protects d4. } 11... Qxd4
+{ A free centre pawn, and the knight on d2 is still pinned. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-ne2"]
+[Line "The knight hunts the bishop"]
+[Plan "advance"]
+
+{ White goes to g3 with the knight to attack your bishop and then plays h4. Use the well-known answer. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. Ne2 { The knight is heading for g3. } 4... e6 5. Ng3 Bg6
+{ It is well placed here. You don't mind if White takes it later. } 6. h4
+{ Again the threat to catch it with h5. } 6... h5
+{ And again the same answer. The rook on h8 protects the pawn, so White's knight can't take it. } 7. Bd3
+{ White offers a trade. } 7... Bxd3 8. Qxd3 c5 { The usual plan. } 9. O-O $6
+{ Castling leaves something behind. Do you see it? } 9... Qxh4
+{ Since ...e6 your queen sees h4, and nobody protects that pawn any more. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-be3"]
+[Line "The bishop out first"]
+[Plan "advance"]
+
+{ White protects d4 with the bishop on move four. Trade the light-squared bishops when offered, then go for b2. }
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Be3 { White wants to make ...c5 difficult. } 4... e6 5. Bd3 Bxd3 6. Qxd3 Qb6
+{ The bishop has left c1, so the queen goes to b6. Then ...Qa6 is also an idea. } 7. b3 c5
+{ Prepared by the queen, the strike works. } 8. c3 Nc6 9. Nf3 cxd4 10. cxd4 Nb4
+{ You know this jump. It attacks the queen. } 11. Qe2 Rc8
+{ The rook takes the open file and looks at c2. White's queen must keep that square protected, or your knight forks king and rook there. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-qf3"]
+[Line "The queen forgets a pawn"]
+[Plan "advance"]
+
+{ White attacks your bishop with the queen. But she was the one who protected c2. } 1. e4 c6 2. d4 d5 3. e5
+Bf5 4. Qf3 $6 { The queen attacks the bishop, and White dreams of e6 with an attack on f7. } 4... Bxc2
+{ The bishop escapes and takes a pawn with it. } 5. Nc3 e6
+{ Now the way to f7 is closed, and your extra pawn is safe. } 6. Nge2 Qb6
+{ The queen eyes b2 and d4. White is a pawn down and has to defend. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "adv-quiet"]
+[Id "adv-nd2"]
+[Line "The knight to d2"]
+
+{ White develops the knight in front of the bishop on c1. Play your three moves: ...e6, ...c5, ...Nc6. } 1.
+e4 c6 2. d4 d5 3. e5 Bf5 4. Nd2
+{ It keeps the c-pawn free, but blocks the queen, which no longer protects d4. } 4... e6 5. Ngf3 c5
+{ The strike against d4. } 6. c3 Nc6 7. Be2 cxd4 8. cxd4 Nge7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-quiet"]
+[Line "The quiet Exchange"]
+[Plan "exchange"]
+
+{ White has traded on d5 and develops calmly. Your setup is always the same: knight to c6, bishop out to g4, pawn to e6, knight to f6, bishop to d6, castle. }
+1. e4 c6 2. d4 d5 3. exd5
+{ White trades at once. The position opens a little, but White gives up the strong pawn on e4. } 3... cxd5
+{ Take back with the c-pawn. You now have a pawn in the centre and the half-open c-file for a rook later. }
+4. Nf3 Nc6 { The first move of your setup. It attacks d4 and stops a check on b5 from being annoying. } 5.
+Nc3 Bg4
+{ The rule to remember: when White's knight comes to f3, your bishop goes to g4. It pins the knight, and that knight defends d4. }
+6. Be2 e6
+{ Only now ...e6, because the bishop is already outside. This pawn supports d5 and lets the f8 bishop out. }
+7. O-O Nf6 8. h3 Bxf3
+{ When h3 comes, take the knight. You lose no time, and White has one defender of d4 less. } 9. Bxf3 Bd6
+{ Bring the bishop to its best diagonal and castle next. After that a rook goes to c8, on the half-open file. }
+10. Nb5 Be7 11. a4 a6 12. Na3 b5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-question"]
+[Line "The early question to the bishop"]
+[Plan "exchange"]
+
+{ White asks your bishop on g4 at once where it wants to go. The answer is easy: it takes the knight, and you go on with your setup. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Nc6 { If White now plays Nf3, you know the answer: ...Bg4. } 5. Nf3 Bg4
+6. Be2 e6 7. h3 Bxf3
+{ Going back to h5 is also possible, but taking is easier to play. White cannot chase you with g4 any more. }
+8. Bxf3 Nf6
+{ White's bishop looks at d5, so protect the pawn once more. White has two bishops, but your pawn chain f7-e6-d5 blocks the one on f3. }
+9. O-O Bd6 { Next you castle. Then ...Rc8 and ...a6 with ...b5 give you play on the queenside. } 10. Re1 O-O
+11. Ne2 b5 12. a3 a5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-double-pin"]
+[Line "Both sides pin a knight"]
+[Plan "exchange"]
+
+{ White pins your knight on c6, you pin the knight on f3. Your side is quite easy to play: ...e6, trade on f3 when asked, ...Nf6. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Nc3 Bg4 6. Bb5 e6
+{ It holds d5 and opens the way for your f8 bishop. White's bishop on b5 looks active, but it threatens nothing big. }
+7. h3 Bxf3 { Don't go back to h5 here. After g4 and Ne5 White gets active play against your pinned knight. }
+8. Qxf3 Nf6
+{ d5 is safe and you castle soon. If White takes on c6, take back with the b-pawn: that makes your centre stronger. }
+9. O-O Bd6 10. Bxc6+ bxc6 11. Bf4 Bxf4 12. Qxf4 Qb8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-tempting-pawn"]
+[Line "The tempting pawn on d4"]
+[Plan "exchange"]
+
+{ After the trade on f3 the pawn on d4 seems to be free. Leave it for now and finish your development. } 1.
+e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Nc3 Bg4 6. h3 Bxf3 7. Qxf3 e6
+{ Taking on d4 looks tempting, but after 7...Nxd4 8.Qd3 your knight must move and White takes on d5. The calm ...e6 is better: now d5 is protected. }
+8. Bb5 Nf6 9. Bxc6+ { White trades to break your pawns. } 9... bxc6
+{ But the b-pawn makes your centre stronger. Next ...Bd6, castle and ...Rb8. } 10. O-O c5 11. dxc5 Bxc5 12.
+Na4 Be7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-long-castle"]
+[Line "White castles long"]
+[Plan "exchange"]
+
+{ White protects d4 with the bishop and can castle queenside. You keep your setup and use the half-open c-file against that king. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Nc3 Bg4 6. Be3 e6 7. h3 Bxf3 8. Qxf3 Nf6 9. O-O-O
+{ The white king now stands on the half-open c-file. } 9... Rc8
+{ The rook takes the c-file, straight towards the king. The plan is ...a6, ...b5 and ...Na5-c4. } 10. Kb1 Bb4
+11. Ne2 Na5 12. c3 Be7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-spanish"]
+[Line "The Spanish bishop"]
+[Plan "exchange"]
+
+{ White pins your knight on c6 as in the Ruy Lopez. It is less strong here, because the pawn on d5 already stands firm. Pin back, then ...e6. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Bb5 Bg4
+{ Same rule: knight on f3, bishop to g4. Now both sides have a pinned knight. } 6. O-O e6 7. h3 Bxf3 8. Qxf3
+Nf6 { Your king is one move from castling. White has no target. } 9. c3 Bd6
+{ After castling you can ask the bishop on b5 with ...a6. If it takes on c6, the b-pawn takes back. } 10. Bg5
+h6 11. Bh4 Be7 12. Bd3 Qb6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-spanish-kick"]
+[Line "The Spanish bishop with an early kick"]
+[Plan "exchange"]
+
+{ White plays h3 before castling. Take on f3 and continue as always. } 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3
+Nc6 5. Bb5 Bg4 6. h3 Bxf3 7. Qxf3
+{ The white queen looks at d5 and, behind it, at your king's side. Keep it simple. } 7... e6
+{ It protects d5 and blocks the queen's view. } 8. O-O Nf6 9. c4 Be7 10. Nc3 O-O 11. Rd1 a6 12. Bxc6 bxc6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-queen-d3"]
+[Line "The queen on d3"]
+[Plan "exchange"]
+
+{ The queen steps out to protect the knight on f3. Trade on f3 at once: the queen has to move a second time. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Bb5 Bg4 6. Qd3 Bxf3
+{ Take now. If you wait, the knight can jump to e5 and attack your bishop and your pinned knight. } 7. Qxf3
+e6 { You have the usual setup, and White has used two queen moves for it. } 8. O-O Nf6 9. c4 Be7 10. Nc3 a6
+11. Bxc6+ bxc6 12. Rd1 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-swap-c6"]
+[Line "White gives up the bishop"]
+[Plan "exchange"]
+
+{ White trades the bishop for your knight on c6. That helps you: your centre gets stronger and you keep both bishops for the moment. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bb5+ Nc6 5. Nf3 Bg4 6. Bxc6+ bxc6
+{ Take towards the centre. The pawn on c6 supports d5, and the b-file is open for your rook. } 7. O-O e6 8.
+h3 Bxf3 9. Qxf3 Bd6 { Next ...Ne7 and castle. Later ...c5 attacks White's pawn on d4. } 10. Bf4 Ne7 11. Bxd6
+Qxd6 12. Nd2 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-solid-c3"]
+[Line "The solid triangle"]
+[Plan "exchange"]
+
+{ White protects d4 with the c-pawn and asks your bishop. Take on f3 and develop: White has two bishops but no attack. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c3 Nc6 5. Nf3 Bg4 6. h3 Bxf3 7. Qxf3 e6
+{ Your pawns stand on light squares. That is fine, because your light-squared bishop is already traded. } 8.
+Bd3 Nf6 9. O-O Bd6
+{ Castle next. A good plan afterwards is ...Rb8 and ...b5-b4, to attack White's pawn on c3. } 10. Bg5 h6 11.
+Bh4 e5
+{ Break in the centre before White's two bishops become strong. If White takes, your knight comes to e5 with an attack. }
+12. dxe5 Nxe5 { The knight attacks the queen and the bishop. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-solid-be2"]
+[Line "The triangle with a modest bishop"]
+[Plan "exchange"]
+
+{ White unpins with Be2. Nothing is attacked, so you simply complete your setup. } 1. e4 c6 2. d4 d5 3. exd5
+cxd5 4. Nf3 Nc6 5. c3 Bg4 6. Be2 e6 7. O-O Nf6 8. Bf4 Bd6
+{ Offer the trade. White's dark-squared bishop is the good one, because White's pawns c3 and d4 stand on dark squares. }
+9. Bxd6 Qxd6 { Castle next, then ...Rab8 and ...b5-b4. } 10. Nbd2 Qc7 11. Ne5 Bxe2 12. Qxe2 Nxe5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-queen-b7-early"]
+[Line "The early attack on b7"]
+[Plan "exchange"]
+
+{ White's queen attacks b7 and d5 at the same time. One queen move covers both. Afterwards remember the little pawn move ...a6. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. c3 Bg4 6. Qb3
+{ Now that your bishop has left c8, b7 is weak. The queen also looks at d5. } 6... Qd7
+{ With your knight still on g8, the queen must protect b7 and d5 together. Only d7 does that. } 7. Ne5 Nxe5
+8. dxe5 a6
+{ Important! Without this move Bb5 would pin and win your queen. Now you are ready for ...e6 and ...Ne7. } 9.
+Be3 e6 10. Nd2 Ne7 11. f4 Rc8 12. h3 Bf5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-free-pawn"]
+[Line "White forgets the d4 pawn"]
+[Plan "exchange"]
+
+{ With the bishop on d3 the queen no longer protects d4. After h3 you take the knight, and the pawn on d4 falls. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Bd3 Bg4
+{ The bishop on d3 stands between the white queen and d4. So the pawn hangs on the knight you have just pinned. }
+6. h3 $6 Bxf3 7. Qxf3 Nxd4
+{ A free pawn. Your knight also attacks the white queen. If she takes on d5, your own queen takes her. } 8.
+Qd1 Nc6 { Go home with the extra pawn. Next come ...e6, ...Nf6 and castling. } 9. O-O e6 10. c4 dxc4 11. Bxc4
+Bc5 12. Qc2 Rc8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-castle-d4"]
+[Line "Castling into a lost pawn"]
+[Plan "exchange"]
+
+{ White castles and leaves d4 loose. There is a right and a wrong way to win it: first take the knight, then the pawn. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. Nf3 Bg4 6. O-O Bxf3
+{ The right order. The other order loses: 6...Nxd4 7.Nxd4! Bxd1 8.Bb5+ and White gets the queen back with an extra piece. }
+7. Qxf3 Nxd4 8. Qd1 Nc6
+{ You are a pawn up. White has a little more development, so don't hurry: ...e6, ...Nf6, ...Be7 and castle. }
+9. c4 dxc4 10. Bxc4 e6 11. Nc3 Nf6 12. Qb3 Qb6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-modest"]
+[Line "The modest bishop"]
+[Plan "exchange"]
+
+{ White develops to e2 and castles. Nothing to fear and nothing to calculate: play your moves in the usual order. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Be2 Bg4 6. O-O e6 7. h3 Bxf3 8. Bxf3 Nf6 9. c3 Bd6
+{ Castle next. White has two bishops, but no weak point to attack. } 10. Nd2 O-O 11. Re1 Qc7
+{ The queen supports ...e5, and the rooks can come to the middle. } 12. a4 Rae8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-modest-triangle"]
+[Line "The modest bishop with the triangle"]
+[Plan "exchange"]
+
+{ White plays both Be2 and c3. Solid, but slow. You finish your setup and look for play on the queenside. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Be2 Bg4 6. c3 e6 7. h3 Bxf3 8. Bxf3 Bd6
+{ Bishop or knight first makes no difference. From d6 the bishop looks at White's king. } 9. O-O Nf6 10. Nd2
+O-O 11. Re1 Qc7 12. a4 Rae8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-h3-first"]
+[Line "White stops the pin"]
+[Plan "exchange"]
+
+{ White spends a move on h3 so that your bishop cannot go to g4. Then it goes to f5, which is just as good. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. h3 Bf5
+{ The second half of the rule: if g4 is not available, the bishop goes to f5. The important thing is that it comes out before ...e6. }
+6. Bd3 Bxd3 { A trade is welcome. White's good bishop disappears. } 7. Qxd3 e6 8. O-O Nf6 9. Bf4 Bd6 10. Bxd6
+Qxd6 11. Nbd2 Qc7 12. c3 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-london-style"]
+[Line "The London bishop with the knight"]
+[Plan "exchange"]
+
+{ White plays the bishop to f4 as in the London System. You pin the knight, play ...e6 and offer to trade the dark-squared bishops. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bf4 Nc6 5. Nf3 Bg4 6. Be2 e6 7. c3 Bd6
+{ Offer the trade of White's best bishop. If White takes, your queen comes to d6, a very good square. } 8.
+Bxd6 Qxd6 9. O-O Nf6 10. Nbd2 Qc7 11. Ne5 Bxe2 12. Qxe2 Nxe5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-bd3"]
+[Line "The classic Exchange"]
+[Plan "exchange"]
+
+{ White puts the bishop on d3, where it stops ...Bf5, and the pawn on c3. You develop the knight to f6 and still get your bishop out to g4. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3
+{ A careful move. The bishop guards f5, so your bishop cannot go there. } 4... Nc6 5. c3 Nf6
+{ There is no knight on f3 to pin yet, and f5 is guarded. So bring the knight first and keep an eye on g4. }
+6. Nf3 Bg4 { And there it is. The bishop is out, and now you can play ...e6. } 7. h3 Bxf3 8. Qxf3 e6 9. O-O
+Bd6 10. Nd2 O-O
+{ Everything is developed. A good plan is ...Qc7 followed by ...e5, or ...Rb8 and ...b5-b4 against the pawn on c3. }
+11. Qe2 Re8 12. Nf3 Qc7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-b7-snack"]
+[Line "The queen that eats on b7"]
+[Plan "exchange"]
+
+{ White attacks b7 from b3. With White's bishop on f4 your queen goes to d7. Later you can even let White take on b7 and win the pawn back. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4
+{ The knight on f3 is missing, but the bishop is happy on g4: it attacks the white queen. } 7. Qb3
+{ A very common idea: the pawn on b7 has lost its defender. } 7... Qd7
+{ With your knight on f6, d5 is safe and the queen only has to protect b7. The best square for that is c7, if it is free. Here White's bishop on f4 covers c7, so she goes to d7. }
+8. Nd2 e6 9. Ngf3 Bd6 10. Bxd6 Qxd6 { This gives White the pawn on b7, but not for long. } 11. Qxb7 Rb8
+{ Attack the queen. When it goes to a6, you castle, and the pawn on b2 is in danger. } 12. Qa6 O-O
+{ Now ...Rxb2 is possible soon, because the b-file belongs to you. Watch your knight on c6: White's queen looks at it. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-kf6-qc7"]
+[Line "The attack on b7 without the f4 bishop"]
+[Plan "exchange"]
+
+{ White attacks b7 again, but now c7 is free and your knight on f6 already protects d5. So the queen goes to c7. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. Bd3 Bg4 6. c3 Nf6 7. Qb3 Qc7
+{ It protects b7. The pawn on d5 is a trap for White: the knight on f6 simply takes the queen there. You also threaten to take on f3 and break White's pawns. }
+8. Be2 e6 9. O-O Bd6 { A dream setup. The queen and bishop together look at h2. } 10. h3 Bh5 11. Be3 a6 12.
+Nbd2 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-strike-e5"]
+[Line "The strike in the centre"]
+[Plan "exchange"]
+
+{ White takes g4 away from your bishop with h3. That costs a move, so you hit back in the centre with ...e5. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. h3
+{ Both f5 and g4 are now covered, so the bishop cannot come out in the usual way. } 6... e5
+{ The exception to the usual setup. With ...e5 the bishop gets free without ever leaving first. White has made a slow move, so you may open the centre. }
+7. dxe5 Nxe5 { The knight attacks the bishop on d3. You have one lone pawn on d5, but free pieces. } 8. Nf3
+Nxd3+ { Take the good bishop. } 9. Qxd3 Bd6
+{ Castle next and put a rook on e8. Your two bishops make up for the lone pawn. } 10. O-O O-O 11. Bg5 h6 12.
+Bxf6 Qxf6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-e4-fork"]
+[Line "The fork on e4"]
+[Plan "exchange"]
+
+{ White answers your strike in the centre with a natural developing move and loses a piece. It is an easy mistake to make, so be ready to punish it. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. h3 e5 7. Nf3 $4
+{ It looks natural, but the pawn on e5 can still run. } 7... e4
+{ A fork: the pawn attacks the bishop and the knight. White can save only one of them. } 8. Qe2
+{ White pins the pawn against your king. That does not save the piece. } 8... Qe7
+{ Unpin. The pawn on e4 is protected, and the fork is still there. } 9. Bc2 exf3 { You win a piece. } 10.
+Qxe7+ Bxe7 11. g3 O-O 12. Nd2 Bd6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-f4-setup"]
+[Line "The London bishop with everything developed"]
+[Plan "exchange"]
+
+{ White gets the ideal setup with pieces on d3 and f4. You answer with ...e6 and ...Bd6 and trade the strong bishop. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Nf3 e6 8. Nbd2 Bd6
+{ White's bishop on f4 looks at your kingside. Trade it. } 9. Bxd6 Qxd6 10. O-O O-O
+{ Everybody is developed. Now you start the pawns: ...Rab8, ...b5, ...b4. It is called the minority attack: two pawns attack three and leave White with a weak one. }
+11. Re1 h6 12. Qb3 Bf5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-check-b5"]
+[Line "The bishop check on b5"]
+[Plan "exchange"]
+
+{ White gives a check and then the bishop. You block with the knight and end up with a strong centre. } 1. e4
+c6 2. d4 d5 3. exd5 cxd5 4. Bb5+ Nc6
+{ Block with the knight, which wants to go there anyway. If Nf3 follows, play ...Bg4 as usual. } 5. Bxc6+
+bxc6 6. Nf3 Bg4 7. h3 Bxf3 8. Qxf3 e6
+{ All your centre pawns protect each other. Next ...Nf6, ...Bd6 and castle. } 9. O-O Bd6 10. Bf4 Ne7 11. Bxd6
+Qxd6 12. Nd2 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-pin-knights"]
+[Line "The pin without the king's knight"]
+[Plan "exchange"]
+
+{ White pins on b5 and keeps the other knight at home. Bring your own knight out first, and as soon as a white knight comes to f3, play ...Bg4. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Nc6 5. Bb5 Nf6
+{ There is nothing to pin on f3 yet. The knight protects d5, which White attacks. } 6. Nf3 Bg4 7. h3 Bxf3 8.
+Qxf3 e6 9. Bg5 Be7 { Break the pin at once. Castle next, and everything stands well. } 10. O-O Qa5 11. Rfd1
+O-O 12. Rab1 Ne4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-b5-threat"]
+[Line "The hidden fork on c7"]
+[Plan "exchange"]
+
+{ White's bishop on f4 and knight on c3 have an idea: Nb5 and then Nc7+. With the bishop on f5 you can answer it with one rook move. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nc3 Nc6 5. Bf4 Bf5
+{ Careful: the natural 5...Nf6 is a mistake here because of 6.Nb5! With the bishop off c8 your rook can go there and guard c7. }
+6. Nb5 Rc8 { Everything is covered. Next ...a6 kicks the knight. } 7. Nf3 a6 8. Nc3 e6 9. Be2 Nf6
+{ Now this square is safe. You have the full setup. } 10. O-O Be7 11. h3 O-O 12. Bd3 Be4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-be3-line"]
+[Line "The closed-in white bishop"]
+[Plan "exchange"]
+
+{ White protects d4 with the bishop from e3. Your bishop gets the free diagonal to f5. } 1. e4 c6 2. d4 d5 3.
+exd5 cxd5 4. Nc3 Nc6 5. Be3 Bf5 6. Bd3 Bxd3
+{ White's active bishop is gone. The one on e3 stands behind its own pawn. } 7. Qxd3 e6 8. Nf3 Nf6 9. Ne2 Bd6
+10. c3 Qc7 11. g3 b5 12. Bf4 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-c3-f4"]
+[Line "The early triangle"]
+[Plan "exchange"]
+
+{ White builds the triangle b2-c3-d4 and brings the bishop to f4 first. As long as d3 and f3 are empty, your bishop goes to f5. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c3 Nc6
+{ Nothing special to do. If the bishop goes to d3 or the knight to f3, you are back in lines you know. } 5.
+Bf4 Bf5 { White has not covered f5, so take the square. } 6. Nf3 e6 7. Be2 Bd6 8. Bxd6 Qxd6 9. O-O Nf6 10.
+Re1 h6 11. Nbd2 O-O 12. h3 Qc7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-f4-early"]
+[Line "The early London bishop"]
+[Plan "exchange"]
+
+{ White brings the bishop out before anything else. Nothing changes for you: knight to c6, then the bishop comes out. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bf4 Nc6 5. c3 Bf5 6. Nf3 e6 7. Bd3 Bxd3 8. Qxd3 Bd6
+{ Offer the next trade. The fewer pieces White has, the easier your game is. } 9. Bxd6 Qxd6 10. Nbd2 Qc7 11.
+O-O Nf6 12. Rfe1 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-h3-fourth"]
+[Line "The waiting pawn move"]
+[Plan "exchange"]
+
+{ White stops ...Bg4 on move four already. Then f5 is the square, and you have won a little time. } 1. e4 c6
+2. d4 d5 3. exd5 cxd5 4. h3 Nc6 5. Nf3 Bf5 6. c4 e6
+{ White attacks d5. Support it with the pawn, now that the bishop is outside. } 7. Nc3 Bb4
+{ Pin the knight that attacks d5. } 8. cxd5 Qxd5 9. Be2 Nge7 10. O-O Qa5 11. Qb3 O-O 12. a3 Bxc3 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-f-pawn"]
+[Line "The big pawn on f4"]
+[Plan "exchange"]
+
+{ White wants to attack with the f-pawn, but it weakens e4 and locks in White's own bishop. Your usual setup is even better here. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. f4 $6 Nc6 5. Nf3 Bg4 6. c3 e6 7. Be2 Bd6 8. O-O Nf6
+{ Your knight is heading for e4. No white pawn can ever chase it from there. } 9. Ne5 Bxe2 10. Qxe2 O-O 11.
+Rf3 Ne7 12. Rf1 Rc8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "exchange"]
+[Id "ex-be3-fourth"]
+[Line "The bishop to e3 at once"]
+
+{ White protects d4 before anything attacks it. Nothing changes for you. } 1. e4 c6 2. d4 d5 3. exd5 cxd5 4.
+Be3 { A shy square for this bishop. } 4... Nc6 5. Nf3 Bg4 { A knight on f3 means the bishop goes to g4. } 6.
+Be2 e6 7. O-O Nf6 8. Nbd2 Bd6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-main"]
+[Line "The Classical main line"]
+[Plan "classical"]
+
+{ The best-known line of the Caro-Kann. White chases your bishop with the h-pawn, you keep it with ...h6, trade it on d3 and get a rock-solid position. }
+1. e4 c6 2. d4 d5 3. Nc3 { White protects e4 and keeps the tension. 3.Nd2 leads to the same position. } 3...
+dxe4 { Take. After White takes back, your light-squared bishop gets a free path with a gain of time. } 4.
+Nxe4 Bf5 { The Classical Variation. The bishop is out before ...e6 and attacks the knight. } 5. Ng3
+{ The knight moves away and attacks your bishop. } 5... Bg6
+{ Keep the bishop. From g6 it looks down the long diagonal to c2. } 6. h4
+{ White threatens h5, which would trap your bishop. } 6... h6
+{ You must make a hole on h7 for it. Forgetting this move loses the bishop. } 7. h5 Bh7 8. Nf3 Nd7
+{ Before ...Ngf6, this knight covers e5 so that no white knight can settle there. } 9. Bd3 Bxd3
+{ White wants to trade your good bishop. Fine: the h5 pawn stays behind and can become weak in the ending. }
+10. Qxd3 e6 { Now the pawns close the light squares. Your bishop is gone, so ...e6 locks in nothing. } 11.
+Bf4 Ngf6 12. O-O-O Be7
+{ Castle short next and then play ...c5. That is your break in every line of this kind. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-calm"]
+[Line "The calm Classical"]
+[Plan "classical"]
+
+{ Most players at your level just develop with the knight to f3. You play ...Nd7, ...e6, ...Ngf6, ...Be7, castle, and then look for ...c5. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3
+{ A quiet move with one little idea: Ne5, to hit your bishop on g6. } 6... Nd7 { So cover e5 first. } 7. Bd3
+e6
+{ Let White decide whether to trade. If White takes on g6, you take back with the h-pawn and your rook gets an open file. }
+8. O-O Ngf6 9. Bxg6 hxg6 { The rook on h8 now looks at the white king. } 10. c4 Be7 11. Bf4 O-O 12. Qe2 Re8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-h4-knight"]
+[Line "The pawn attack with a slower follow-up"]
+[Plan "classical"]
+
+{ White starts with h4 and then develops. After the trade on d3 you play the same moves as in the main line. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6
+11. Bd2 Ngf6 12. O-O-O Be7 13. Ne4 { White centralises the knight. } 13... Nxe4 14. Qxe4 Nf6
+{ Your knight takes the good square and attacks the queen. Castle next, then ...c5. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-late-h4"]
+[Line "The late pawn attack"]
+[Plan "classical"]
+
+{ White starts with the h-pawn one move later. The answer does not change: make room on h7. } 1. e4 c6 2. d4
+d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3 Nd7 7. h4 h6
+{ The same hole for the bishop. As soon as you see h4, think of ...h6. } 8. Bd3 Bxd3 9. Qxd3 e6 10. Bd2 Ngf6
+11. O-O-O Be7 { Solid. White has castled long, so ...c5 or ...b5 also opens lines against that king. } 12.
+Ne4 Nxe4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-bishop-c4"]
+[Line "The bishop on c4"]
+[Plan "classical"]
+
+{ White aims at f7 and e6. Your pawn on e6 stops the bishop completely. } 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4.
+Nxe4 Bf5 5. Ng3 Bg6 6. Nf3 Nd7 7. Bc4 e6 { The bishop on c4 now looks at a wall. } 8. O-O Ngf6 9. Qe2 Be7
+{ White has pieces pointing at e6, but it is well protected. Castle, then ...c5. } 10. Rd1 O-O 11. Nh4 Qc7
+12. Nxg6 hxg6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-d3-offer"]
+[Line "The bishop offer that costs a pawn"]
+[Plan "classical"]
+
+{ White offers a bishop trade too early and forgets d4. The queen takes the pawn. } 1. e4 c6 2. d4 d5 3. Nc3
+dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Bd3 $2 { The bishop blocks the queen's protection of d4. } 6... Qxd4
+{ Free. Your bishop on g6 is protected by two pawns. } 7. Nf3
+{ White attacks the queen and hopes for quick development. } 7... Qd6
+{ The queen steps back to a safe square. Next ...Nf6 and ...e6, then trade pieces: you are a pawn up. } 8.
+O-O Bxd3 9. cxd3 e6 10. Re1 Nd7 11. d4 Ngf6 12. Nf5 Qc7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-early-c4"]
+[Line "The knight on d2, then the quick bishop"]
+[Plan "classical"]
+
+{ White plays the bishop to c4 before the knight. Meet it with ...e6 at once: your light-squared bishop is already outside. }
+1. e4 c6 2. d4 d5 3. Nd2
+{ The knight goes to d2 instead of c3. It changes nothing: you take, and the same position appears. } 3...
+dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Bc4 e6 7. Nf3 Nd7 8. O-O Ngf6 9. Re1 Bd6 10. Bd3 O-O 11. Bxg6 hxg6 12. Ne4
+Nxe4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-f7-sacrifice"]
+[Line "The knight takes on f7"]
+[Plan "classical"]
+
+{ White's knight goes to g5 and then crashes into f7. It looks scary, but it is just a lost piece. Stay calm, play ...e6 and hide the king. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng5
+{ This is common. The knight looks at f7 and hopes that you get nervous. } 5... h6
+{ Ask the knight where it is going. The better squares are far back. } 6. Nxf7 $2
+{ White takes a pawn and your right to castle, but pays a whole knight. } 6... Kxf7 7. Bc4+
+{ A check to keep the attack going. } 7... e6 { It blocks the check and protects your bishop on f5. } 8. Nf3
+Nd7 { Cover e5, where the white knight wants to give a check. } 9. O-O Bd6
+{ You have a piece for a pawn. Finish developing with ...Ngf6 and trade pieces when you can. } 10. Re1 Ngf6
+11. Nh4 Nd5 12. Nxf5 exf5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-f7-second-wave"]
+[Line "The knight joins the attack on f7"]
+[Plan "classical"]
+
+{ White gives the knight on f7 and brings the next one, which wants to give check on e5. Cover that square and trade pieces. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng5 h6 6. Nxf7 $2 Kxf7 7. Nf3 { The threat is Ne5+. } 7... Nd7
+{ The knight covers e5, so there is no check. } 8. Bd3 Bxd3 { With an extra piece every trade helps you. } 9.
+Qxd3 Ngf6
+{ Next ...e6, ...Bd6 and a rook to e8 or f8. Then the king walks to g8 and White has nothing for the piece. }
+10. Bd2 e6 11. g4 c5 12. O-O-O cxd4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-knight-retreat"]
+[Line "The knight goes back again"]
+[Plan "classical"]
+
+{ White's knight has moved four times and stands on f3. You simply have the better version of the Classical. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng5 h6 6. N5f3 e6 { White has lost time, you have not. } 7. Bd3
+Bxd3 8. Qxd3 Nf6 9. Ne2 Bd6 10. O-O O-O 11. Be3 Qc7 12. c4 c5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-d4-gift"]
+[Line "The pawn left on d4"]
+[Plan "classical"]
+
+{ White protects the knight on e4 with the bishop and leaves d4 without a guard. Take it, go back and be careful about one mating trick. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Bd3 $6
+{ It protects e4, but now the queen on d1 does not see d4 any more. } 5... Qxd4
+{ Take it. White gets some quick development, but a pawn is a pawn. } 6. Nf3 { With a gain of time. } 6...
+Qd8 { Back home, where no piece can attack her. } 7. Qe2
+{ Look out! White wants to jump to d6 with check. Your e-pawn is pinned by the queen and cannot take. } 7...
+Bxe4
+{ Remove the dangerous knight. The natural 7...Nd7 would be a disaster: 8.Nd6 is mate, because your own pieces block the king. }
+8. Bxe4 Nf6 9. O-O e6 { The danger is over and you keep the extra pawn. Next ...Be7 and castle. } 10. Bf4 Be7
+11. Rfd1 Nbd7 12. Ne5 Qc8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-smothered"]
+[Line "The smothered mate trap"]
+[Plan "classical"]
+
+{ White's queen on e2 pins your e-pawn. If you play the normal knight move, you are mated by a knight. Learn this picture once and it will never happen to you. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Qe2 $6
+{ The trap: White hopes for 5...Nd7. Then 6.Nd6 is mate! The e-pawn is pinned, and your own pieces take away all squares. }
+5... Qxd4 { The best answer. The queen leaves d8, so the king has a way out, and you win a pawn. } 6. Nf3 $2
+{ It attacks your queen, but the knight on e4 is attacked twice now. } 6... Qxe4
+{ Take it. If White trades queens, your bishop takes back on e4 and you are a knight up. } 7. Qxe4 Bxe4 8.
+Bf4 Bxf3 9. gxf3 Nf6 10. h4 e6 11. O-O-O Nbd7 12. h5 Rg8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-f3-support"]
+[Line "The knight held by the f-pawn"]
+[Plan "classical"]
+
+{ White holds the knight on e4 with the pawn. That opens the diagonal from h4 to White's king, and you can use it as in the Fantasy Variation. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. f3 e6
+{ Protect the bishop and open your queen's way to h4. Don't trade on e4 one move earlier: the check on h4 would not work so well. }
+6. Be3 { A natural move, but e4 is not as safe as it looks. } 6... Bxe4 { Now take! } 7. fxe4 Qh4+
+{ The same check as in the Fantasy. The pawn on e4 falls. } 8. g3 Qxe4
+{ You have won a pawn, and you attack the rook on h1 and the bishop on e3. } 9. Qe2 Nf6
+{ Develop. White has two bishops for the pawn, so play solid moves: ...Nbd7, ...Be7 and castle. } 10. Bg2 Qg6
+11. Nf3 Qh5 12. O-O-O Nbd7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-back-to-c3"]
+[Line "The knight walks back"]
+[Plan "classical"]
+
+{ White retreats to c3. The knight has moved twice for nothing, so you develop freely. } 1. e4 c6 2. d4 d5 3.
+Nc3 dxe4 4. Nxe4 Bf5 5. Nc3 Nf6 6. Nf3 e6 7. Bd3 Bxd3 { A fair trade that makes castling easy. } 8. Qxd3 Bd6
+9. O-O O-O { Next ...Nbd7 and then ...c5 or ...e5. } 10. Bg5 Nbd7 11. Rfe1 Qa5 12. Ne4 Nxe4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-c5-raid"]
+[Line "The raid on b7"]
+[Plan "classical"]
+
+{ White's knight jumps to c5 to attack b7. A pawn move wins time and the knight has to go back. } 1. e4 c6 2.
+d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Nc5 { It attacks b7. } 5... b6 { Chase it straight away. } 6. Nb3 e6
+{ The knight on b3 stands badly, and your pawns hold the centre. } 7. Nf3 Nf6 8. Bd3 Bxd3 9. Qxd3 Be7 10. Ne5
+O-O 11. Qg3 a5 12. a4 Nd5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-queen-f3"]
+[Line "The queen attacks the bishop"]
+[Plan "classical"]
+
+{ White protects e4 with the queen and looks at your bishop. The pawn move ...e6 answers everything. } 1. e4
+c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Qf3 { The queen looks at your bishop on f5 and, behind it, at f7. }
+5... e6 { The bishop is protected and the way to f7 is closed. } 6. c3 Nd7 7. Bd3 Ngf6 8. Nxf6+ Qxf6 9. Bxf5
+Qxf5 10. Qxf5 exf5 11. Nf3 Bd6 12. Ke2 O-O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "classical"]
+[Id "cl-queen-d3"]
+[Line "The queen behind the knight"]
+[Plan "classical"]
+
+{ White protects e4 with the queen from d3, right in the line of your bishop. Protect your bishop and White has to be careful. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Qd3 $6
+{ The queen and the knight stand on one line with your bishop. } 5... e6
+{ Now White has to worry: every time the knight moves, your bishop hits the queen. } 6. Nf3 Nd7 7. Be2 Ngf6
+8. Nxf6+ Nxf6 9. Qb3 Qc7 10. O-O h6 11. a4 Bd6 12. a5 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "panov"]
+[Id "ex-panov"]
+[Line "The Panov Attack"]
+[Plan "exchange"]
+
+{ The sharpest way to play against ...cxd5: White attacks your centre with c4. You put both knights on it, then the bishop goes to g4. If the queen comes to b3, you know a forced line. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 { White wants open lines. The pawn attacks d5. } 4... Nf6
+{ Protect d5 with the knight first. If you take on c4 at once, White's bishop gets a free move. } 5. Nc3 Nc6
+{ The second knight puts pressure on d4. } 6. Nf3 Bg4
+{ The rule works here too. The knight that protects d4 is pinned. } 7. cxd5 Nxd5
+{ Always take back with the knight. } 8. Qb3 { The critical move: it attacks b7 and d5. } 8... Bxf3
+{ Trade first. White's kingside pawns get broken. } 9. gxf3 e6
+{ Give up the pawn on b7. You get the one on d4 for it. } 10. Qxb7 Nxd4
+{ The knight threatens forks on c2 and f3. That is why White gives a check first. } 11. Bb5+ Nxb5 12. Qc6+
+Ke7
+{ Step out with the king. If you block with the queen, White takes your rook on a8. It looks odd, but the queens are about to be traded. }
+13. Qxb5 Qd7
+{ Offer the trade. In the ending White's pawns on f2, f3 and h2 are weak, and your king stands well in the centre. }
+*
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "panov"]
+[Id "ex-panov-quiet"]
+[Line "The Panov with a quiet bishop"]
+[Plan "exchange"]
+
+{ White develops calmly instead of attacking b7. You play ...e6, take on c4 when it costs White time, and attack the lone pawn on d4. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nf3 Nc6 6. Nc3 Bg4 7. Be2 e6 8. O-O dxc4
+{ Now is the moment: the bishop has already moved once and has to move again. } 9. Bxc4 Be7
+{ White has a lone pawn on d4. You castle, stop it from moving and attack it. } 10. d5 exd5 11. Nxd5 O-O 12.
+h3 Bh5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "panov"]
+[Id "ex-panov-recapture"]
+[Line "The Panov with the early trade"]
+[Plan "exchange"]
+
+{ White trades on d5 and develops. Your knight on d5 stands in front of White's lone pawn, and that is exactly where you want a piece. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6 5. c4 { The Panov idea one move later. } 5... Nf6
+{ Protect d5 first. The bishop goes to g4 on the next move. } 6. Nc3 Bg4 7. cxd5 Nxd5 8. Be2 e6 9. O-O Be7
+{ Solid. The pawn on d4 can never be protected by another pawn, and your knight on d5 blocks it. } 10. Qb3
+O-O 11. Qxb7 { White takes the pawn, but the queen has few squares now. } 11... Ndb4
+{ It protects the knight on c6 and takes a6 from the queen. ...Rb8 comes next, and White must find a good answer at once. }
+12. Bf4 Bd6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "panov"]
+[Id "ex-panov-pin"]
+[Line "The Panov with the pin"]
+[Plan "exchange"]
+
+{ White pins your knight on f6 to weaken d5. You close the centre with ...e6 and break the pin with ...Be7. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6 6. Bg5
+{ With the knight pinned, d5 is under real attack. } 6... e6
+{ The one case where ...e6 comes before the bishop moves: d5 needs help right now. } 7. cxd5 exd5
+{ And this opens the diagonal for the c8 bishop again. } 8. Nf3 Be7 9. Be2 O-O
+{ You are safe. The bishop can go to g4 or e6 now. } 10. O-O Re8 11. Ne5 Ne4 12. Bxe7 Rxe7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "panov"]
+[Id "ex-panov-push"]
+[Line "The pawn runs past"]
+[Plan "exchange"]
+
+{ White pushes past your centre with c5. The pressure on d5 is gone, so you break in the centre at once. } 1.
+e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. c5 $6 { White takes space but lets your centre off the hook. } 5...
+e5 { Strike immediately. d4 is the pawn that holds c5, so attack it. } 6. dxe5 Ne4
+{ Your knight jumps to a strong square and the pawn on c5 is going to fall. } 7. Nc3 Nxc3 8. bxc3 Bxc5
+{ You have the pawn back. White's pawns are scattered, and your pieces come out quickly. } 9. Bd3 Nc6 10. Nf3
+O-O 11. O-O Bg4 12. Bf4 f6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "panov"]
+[Id "ex-panov-swap"]
+[Line "The trade on move five"]
+[Plan "exchange"]
+
+{ White trades on d5 at once. Take back with the knight and bring the other pieces out. This is also what you do if White gives d5 no more attention. }
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. cxd5 Nxd5 6. Nc3 Nc6 7. Bc4 Be6
+{ The bishop protects the knight and says no to the attack on d5. It is a good square here, because White's bishop would like to take on d5. }
+8. Bb3 g6
+{ With the bishop on e6 the pawn cannot go to e6. So the other bishop goes to g7, where it attacks d4. } 9.
+Nf3 Bg7 10. O-O O-O 11. Re1 Qd7 12. Bg5 Rfd8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-main"]
+[Line "The Fantasy Variation"]
+
+{ White holds the centre with the f-pawn. You take and strike back with ...e5 at once, because f3 has weakened White's king. Then the bishop pins the knight on g4. }
+1. e4 c6 2. d4 d5 3. f3
+{ White wants a big pawn centre. The price is a weak diagonal from h4 to the king on e1. } 3... dxe4
+{ Take first. } 4. fxe4 e5 { The key move. It attacks d4 and opens the queen's way to h4. } 5. Nf3
+{ The best move: it stops the queen check on h4. } 5... Bg4
+{ Pin the knight at once. It has to guard h4 and d4. } 6. Bc4 { It looks at f7. } 6... Nd7
+{ Protect e5 and get ready for ...Ngf6. Don't take on d4 yet: White gets a fast attack for it. } 7. O-O Ngf6
+8. c3 Bd6 { Everything is protected. Castle next, and White's centre becomes a target. } 9. Qe1 O-O 10. Bg5
+Qb6 11. Nbd2 Bxf3 12. Nxf3 Rae8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-queen-check"]
+[Line "The punishing queen check"]
+
+{ White takes on e5 and gets hit by the queen check. If White blocks with the g-pawn, you win a rook. This is the trap to know by heart. }
+1. e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 e5 5. dxe5 $2 { Greedy. The diagonal to the white king is wide open. }
+5... Qh4+ { Now White has only bad choices. Don't trade queens on d1: this is much stronger. } 6. g3 $2
+{ The natural block loses a rook. } 6... Qxe4+ { Check, and the rook on h1 is attacked at the same time. } 7.
+Qe2 Qxh1 { A whole rook up. White has no real attack. } 8. Nf3 Bg4
+{ Develop and pin the knight that locks up your queen. White wants to play Bg2 one day and catch her, so keep that knight pinned. }
+9. Nbd2 Nd7 { Develop. Next ...Ngf6 or ...Ne7, then castle long. } 10. h3 Bxh3 11. Ng5 Bxf1 12. Nxf1 Nc5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-king-walk"]
+[Line "The king goes for a walk"]
+
+{ White answers the check by moving the king. You keep checking, win the pawn back and White can never castle. }
+1. e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 e5 5. dxe5 $2 Qh4+ 6. Ke2 $2
+{ The king avoids the loss of the rook, but it stands terribly. } 6... Qxe4+ { Take the pawn with check. } 7.
+Kd2 { If White blocks with the bishop on e3, it is pinned there and you attack it. } 7... Qxe5
+{ You are a pawn up, and White's king stands in the middle of the board. Develop with ...Nf6, ...Bc5 or ...Bd6, and castle. }
+8. Nf3 Qa5+ 9. Nc3 Bb4 10. Bc4 Nd7 11. Qe2+ Ne7 12. a3 Bxc3+ *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-king-d2"]
+[Line "The king hides on d2"]
+
+{ White's best try after the mistake. A second queen check wins the pawn on e4 in a clean way. } 1. e4 c6 2.
+d4 d5 3. f3 dxe4 4. fxe4 e5 5. dxe5 $2 Qh4+ 6. Kd2 { It protects neither e4 nor the king. } 6... Qf4+
+{ Another check first: it drives the king back and keeps e4 under attack. } 7. Ke1 Qxe4+ 8. Qe2 Bf5
+{ Keep the queen protected and hit c2. White has lost the right to castle and still has to defend. } 9. Qxe4
+Bxe4 10. c3 Nd7 11. Bf4 Ne7 12. Nd2 Bg6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-queen-hang"]
+[Line "The knight takes on e5"]
+
+{ White forgets that the knight was pinned to the queen. Take the queen. } 1. e4 c6 2. d4 d5 3. f3 dxe4 4.
+fxe4 e5 5. Nf3 Bg4 6. Nxe5 $4 { The knight was pinned: behind it stands the queen. } 6... Bxd1
+{ Just take. There is no trick, White has no mate on f7. } 7. Bc4 $6 { White dreams of Bxf7+ and a mate. }
+7... Bh5 { It protects f7 and saves the bishop. You are a queen up. } *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-dxe5-late"]
+[Line "The late grab on e5"]
+
+{ White takes on e5 after the knight has come to f3. You win the pawn back with natural moves. } 1. e4 c6 2.
+d4 d5 3. f3 dxe4 4. fxe4 e5 5. Nf3 Bg4 6. dxe5 Nd7
+{ Don't hurry. The pawn on e5 cannot be held easily, because the knight on f3 is pinned. } 7. Bf4 Ne7
+{ The knight goes to g6 and attacks e5 and the bishop. } 8. Nbd2 Ng6 9. Bg3 Bc5
+{ Your pieces are active, and the open diagonal stops White from castling short. } 10. h3 Bh5 11. e6 fxe6 12.
+Qe2 e5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-c3"]
+[Line "The slow pawn on c3"]
+
+{ White protects d4 and forgets the check on h4. The same punishment as before. } 1. e4 c6 2. d4 d5 3. f3
+dxe4 4. fxe4 e5 5. c3 $2 Qh4+ { The diagonal is open again, and e4 has no protection. } 6. g3 $2 Qxe4+
+{ Again a check that also attacks the rook on h1. } 7. Qe2 Qxh1 { Don't trade queens, take the rook. } 8.
+Qxe5+ { White gets a check and a pawn. } 8... Be7
+{ Block with the bishop. If the queen takes on g7, ...Bf6 attacks her and protects your rook. You are a rook up. }
+9. Bg5 f6 { The pawn attacks the bishop and the queen at once. } 10. Qe2 fxg5 11. Nd2 Nf6 12. Ngf3 g4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "fantasy"]
+[Id "fan-c3-late"]
+[Line "The centre held with c3"]
+
+{ White supports d4 and develops calmly. You do the same, with ...Nd7, ...Bd6 and ...Ngf6, and castle. } 1.
+e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 e5 5. Nf3 Bg4 6. c3 Nd7 7. Bd3 Bd6
+{ Keep the tension in the centre. White has to look after d4 all the time. } 8. O-O Ngf6 9. Nbd2 O-O 10. Nc4
+Bc7 11. Bg5 Re8 12. Bh4 Bxf3 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "cl-f3-gambit"]
+[Line "The Blackmar-Diemer style gambit"]
+
+{ White gives a pawn for fast development. Take it, bring your bishop to f5 and play ...e6. White has some activity, you have a pawn. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. f3 { White does not take back and offers a real gambit. } 4... exf3
+{ Take. It is a good pawn, and the position stays easy to handle. } 5. Nxf3 Nf6
+{ Develop first. Don't grab anything else. } 6. Bc4 Bf5 { The bishop is outside again, before ...e6. } 7. O-O
+e6 8. Ne5 { White looks at f7 and at your bishop on f5. } 8... Bg6
+{ Step out of the rook's line. The bishop also protects f7. } 9. Nxg6 hxg6
+{ White has two bishops, you have a pawn more and an open h-file. } 10. g3 b5 11. Bb3 a5 12. a4 b4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "cl-gambit-g4"]
+[Line "The gambit with the pawn storm"]
+
+{ White attacks with the knight and the g-pawn at the same time. The quiet knight retreat leaves two white pieces hanging in the air. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. f3 exf3 5. Nxf3 Nf6 6. Bc4 Bf5 7. Ne5 { The threat is to take on f7. } 7...
+e6 { It closes the bishop's diagonal, so f7 is safe. } 8. g4
+{ White attacks your bishop and wants to win it. } 8... Nfd7
+{ The key move. It attacks the knight on e5, and if White takes the bishop on f5, ...Qh4+ comes with a strong attack. }
+9. gxf5 Qh4+ 10. Kf1 Nxe5 { You get the piece back. White's king is wide open. } 11. Be2 Qh3+ 12. Ke1 Be7 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "cl-gambit-d3"]
+[Line "The gambit with the bishop on d3"]
+
+{ With the bishop on d3 the square f5 is covered. So your bishop goes to g4 and pins the knight. } 1. e4 c6
+2. d4 d5 3. Nc3 dxe4 4. f3 exf3 5. Nxf3 Nf6 6. Bd3 Bg4
+{ The old rule: knight on f3, bishop to g4. The pawn on d4 also loses a defender. } 7. O-O e6 8. h3 Bxf3 9.
+Qxf3 Qxd4+ { With check. Two pawns up! Now be careful and bring the queen back. } 10. Be3 Qe5 11. Ne4 Nbd7
+12. Bf4 Qh5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "cl-gambit-queen"]
+[Line "The queen takes on f3"]
+
+{ White takes back with the queen and leaves d4 without protection. Take a second pawn. } 1. e4 c6 2. d4 d5
+3. Nc3 dxe4 4. f3 exf3 5. Qxf3 $6 { It brings the queen out, but nobody guards d4 any more. } 5... Qxd4
+{ Take it. The queen also stands in the middle and stops White's attack. } 6. Be3 { With a gain of time. }
+6... Qb4 { Stay active: the queen attacks b2. } 7. O-O-O $2
+{ It protects b2, but look at the line from g4 to d1. } 7... Bg4
+{ The bishop attacks the queen, and behind her stands the rook on d1. White cannot save both. } 8. Qf2 Bxd1
+9. Nxd1 Nd7 { A rook and two pawns up. Develop with ...Ngf6 and ...e6. } 10. Kb1 Ngf6 11. Nf3 e6 12. a3 Qa5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "cl-bishop-gambit"]
+[Line "The bishop gambit"]
+
+{ White brings the bishop to c4 instead of taking back. Protect your extra pawn, and if White plays f3, you take. }
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Bc4 { White looks at f7 and wants f3 next. } 4... Nf6
+{ It protects e4 and stops ideas with the queen on f3 or h5. } 5. f3 exf3 { The same gambit as before. } 6.
+Nxf3 Bf5 7. O-O e6 8. Bg5 Be7 { White pins, you unpin and castle. The extra pawn stays. } 9. Bd3 Bxd3 10.
+Qxd3 Nbd7 11. Kh1 O-O 12. Qe2 h6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-bd3"]
+[Line "The bishop protects e4"]
+
+{ White protects e4 with the bishop. You take and attack that bishop with the knight, which gives you free development. }
+1. e4 c6 2. d4 d5 3. Bd3 dxe4 { Take: the bishop has to move a second time. } 4. Bxe4 Nf6
+{ And now a third time. } 5. Bf3 Bf5
+{ You are already ahead in development. The bishop is out, ...e6 follows. } 6. Ne2 e6 7. O-O Bd6
+{ Then ...Nbd7, castle and ...c5 or ...e5. } 8. Re1 Nbd7 9. a4 O-O 10. Nd2 Bc7 11. Nc4 h6 12. b3 Qb8 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-bd3-knight"]
+[Line "The bishop gives itself up"]
+
+{ White develops and lets you take the bishop on e4. Take it, and the rest looks like the Classical, only better. }
+1. e4 c6 2. d4 d5 3. Bd3 dxe4 4. Bxe4 Nf6 5. Nc3 Nxe4 { The two bishops are yours. } 6. Nxe4 Bf5
+{ The same square as always, with a gain of time. } 7. Ng3 Bg6 8. Nf3 Nd7 9. O-O e6
+{ The Classical setup, but White's good bishop is gone. } 10. Bg5 Be7 11. Bxe7 Qxe7 12. Qe2 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-bd3-back"]
+[Line "The bishop goes back again"]
+
+{ White's bishop returns to d3 and hides the pawn on d4 from its own queen. It is the same gift as in the Classical: take it and go home. }
+1. e4 c6 2. d4 d5 3. Bd3 dxe4 4. Bxe4 Nf6 5. Bd3 $6
+{ Three bishop moves already, and now the queen does not protect d4. } 5... Qxd4
+{ Free. There is no check on b5 to win your queen, because your pawn stands on c6. } 6. Nf3 Qd8
+{ Home again with a pawn more. } 7. O-O Bg4 { Pin the knight, then ...e6 and ...Nbd7. } 8. h3 Bxf3 9. Qxf3 e6
+10. Nc3 Bd6 11. Rd1 Nbd7 12. Ne4 Nxe4 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-nf3"]
+[Line "The Tennison style gambit"]
+
+{ White lets you take on e4 and jumps to g5 to win the pawn back. Protect it and keep it. This position also comes from the course without 2.d4, by 2.Nf3 d5 3.d4. }
+1. e4 c6 2. d4 d5 3. Nf3 $6 { White leaves e4 without protection. } 3... dxe4
+{ Take it. The knight has to move again. } 4. Ng5 { It attacks e4 and looks at f7. } 4... Nf6
+{ Protect the pawn. } 5. Bc4 { Now White threatens to take on f7. } 5... e6
+{ f7 is safe again. You are a pawn up. } 6. Nc3 Bb4 { Pin the knight that attacks e4. } 7. O-O Bxc3 8. bxc3
+h6 { Send the last attacker home. } 9. Nh3 Qa5 10. Qe1 c5 11. f3 cxd4 12. cxd4 Nc6 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-nf3-e5"]
+[Line "The knight jumps to e5"]
+
+{ White's knight goes to e5. Attack it at once with your own knight. } 1. e4 c6 2. d4 d5 3. Nf3 $6 dxe4 4.
+Ne5 Nd7 { Ask the knight. White has no comfortable answer and is a pawn down. } 5. Nxd7 Bxd7
+{ Take back with a developing move. Next ...Nf6 protects e4. } 6. Nc3 Nf6 7. Be3 Bf5 8. g3 e6 9. Bg2 Qb6 10.
+Rb1 Qa6 11. Qe2 Qxe2+ 12. Nxe2 h5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-nf3-e5-bishop"]
+[Line "The bishop aims at f7"]
+
+{ White supports the knight on e5 with threats against f7. Take the knight, then the queen gives a check that wins the pawn on e5. }
+1. e4 c6 2. d4 d5 3. Nf3 $6 dxe4 4. Ne5 Nd7 5. Bc4 { The threat is a capture on f7. } 5... Nxe5
+{ Take the attacker. } 6. dxe5 Qa5+
+{ The trick to remember: a check that also attacks the pawn on e5. Don't trade queens on d1. } 7. Nc3 Qxe5
+{ Two pawns up. } 8. Qe2 Nf6 9. Bd2 g6 10. O-O-O Bg7 11. f4 Qh5 12. Qe3 b5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-nf3-d2"]
+[Line "The knight goes back to d2"]
+
+{ White wants to win e4 back slowly and leaves d4 hanging. Take that as well. } 1. e4 c6 2. d4 d5 3. Nf3 $6
+dxe4 4. Nfd2 $6 { Now the knight blocks the queen's view of d4. } 4... Qxd4 { A second pawn. } 5. Nc3 Nf6
+{ Protect e4. White has only a little development for two pawns. } 6. Ndxe4 Qxd1+
+{ You are a pawn up, so a queen trade is good for you. } 7. Kxd1 Nxe4 8. Nxe4 Bf5 9. Bd3 e6 10. Ke2 Nd7 11.
+Rd1 Be7 12. Be3 O-O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-c4"]
+[Line "The gambit with the c-pawn"]
+
+{ White forgets that the d4 and c4 pawns don't protect e4. Take it and hold it for a while. } 1. e4 c6 2. d4
+d5 3. c4 $6 { It attacks d5, but you are the one to take first. } 3... dxe4 4. Nc3 Nf6
+{ Protect the pawn with a developing move. } 5. f3 exf3 6. Nxf3 Bf5
+{ The usual picture: bishop out, then ...e6, and White has to prove something for the pawn. } 7. Bd3 Bxd3 8.
+Qxd3 e6 9. O-O Be7 10. Bf4 O-O 11. Kh1 Nbd7 12. h3 Qa5 *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-be3"]
+[Line "The bishop gambit on e3"]
+
+{ White gives up e4 and hopes for a fast attack after f3. Take, protect with the knight, take again. } 1. e4
+c6 2. d4 d5 3. Be3 $6 { Nothing protects e4. } 3... dxe4 4. Nd2 Nf6 { Protect the pawn. } 5. f3 exf3 6. Ngxf3
+Bf5 { A pawn up with an easy game: ...e6, ...Nbd7, ...Bd6 and castle. } 7. Nh4 Be6 8. c3 g6 9. Bc4 Bxc4 10.
+Nxc4 Qd5 11. Qe2 Bg7 12. O-O O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-qf3"]
+[Line "The early queen"]
+
+{ White protects e4 with the queen. You take and attack her with your knight. } 1. e4 c6 2. d4 d5 3. Qf3 dxe4
+4. Qxe4 Nf6 { A free developing move, because the queen has to run. } 5. Qd3 g6
+{ The queen covers f5. So prepare it with the g-pawn: the f8 bishop goes to g7, and ...Bf5 comes next with an attack on the queen. }
+6. Nf3 Bf5 7. Qb3 Qb6 8. Bc4 e6 9. O-O Nbd7 10. c3 h6 11. Nbd2 Bg7 12. Nh4 O-O *
+
+[Event "Caro-Kann course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-c3"]
+[Line "The pawn that protects the wrong thing"]
+
+{ White supports d4, but e4 is the one that needed help. Take it. } 1. e4 c6 2. d4 d5 3. c3 $2
+{ It protects d4, but you attack e4. } 3... dxe4 { A pawn for free. } 4. Bc4 Nf6 { Protects the pawn on e4. }
+5. Ne2 e6 { You are a pawn up, and f7 is closed off. } *

@@ -1,0 +1,1840 @@
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-idea"]
+[Line "The whole idea in one game"]
+[Drill "no"]
+
+{ Against the Sicilian you do not need the big theory of the Open Sicilian. You develop the knight, put the bishop on b5 as in your Ruy Lopez, give Black doubled pawns and castle early. Click through this once, then start the drills. }
+1. e4 c5
+{ The Sicilian. Black stops d4 without copying your e-pawn: if you play d4, Black trades their c-pawn for it. }
+2. Nf3
+{ Always the same second move. Now look at what Black does next. After ...Nc6 or ...d6 your bishop goes to b5. After ...e6 or ...g6 you play c3 and then d4, to build a big centre. }
+2... Nc6 { The most common answer. The knight watches d4 and e5. } 3. Bb5
+{ The Rossolimo. The same bishop move as in your Ruy Lopez, with the same idea: you attack the knight that guards the centre, and you are ready to castle at once. The rule: take on c6 straight away, but castle first if Black answers with ...d6, ...e5 or ...Qc7. }
+3... g6 4. Bxc6
+{ Take. A pawn has to take back, so Black gets two pawns on the c-file. They cannot protect each other, and Black loses the knight that watched the centre. You gave a bishop for a knight, which is fine because you are quicker in development. }
+4... bxc6
+{ The b-pawn took. Then your plan is: castle, rook to e1, and open the centre with e5 or with c3 and d4. } 5.
+O-O
+{ Castle first. Your king is safe, and Black still has to bring out a bishop and a knight before Black can do the same. }
+5... Bg7 6. Re1 { The rook stands behind your e-pawn. That protects the pawn and prepares e5. } 6... d6 7. h3
+{ A quiet, useful move. Without it, ...Bg4 would pin your knight to the queen. Do it when Black has played ...d6 and Black's bishop can go to g4. }
+7... Nf6 8. e5
+{ This push is the reason for the rook on e1. The pawn hits the knight and opens the e-file while Black's king is still in the middle. }
+8... dxe5 9. Nxe5
+{ Look at the picture: your knight is strong on e5 and attacks c6, your rook works on the e-file, and Black has weak pawns on c5 and c6. This is what you want in every line. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-perfect"]
+[Line "Everything goes right"]
+
+{ Black asks your bishop a question, you take, and after two more natural moves Black is already in big trouble. Remember: rook to e1 first, then e5 as soon as the knight stands on f6. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 a6
+{ Black asks the bishop what it wants. The answer is easy: it wants the knight. } 4. Bxc6
+{ Always take when ...a6 comes and a pawn has to take back. Do not go back with Ba4: here ...b5 and then ...c4 can trap the bishop. }
+4... bxc6 5. O-O
+{ The b-pawn took, so castle and then put the rook on e1. The move ...a6 did nothing for Black's development, so you are far ahead. }
+5... d6 6. Re1 { Protects e4 and gets ready for e5. } 6... Nf6 $2
+{ Looks normal, but it is a real mistake: the knight steps right in front of your e-pawn. } 7. e5 $1
+{ The pawn attacks the knight. If the knight moves away, you take on d6 and open lines against Black's king. }
+7... dxe5 8. Nxe5
+{ Now c6 and c5 are both weak, and the pawn on e7 cannot move without opening the file to the king. } 8...
+Qd5 { Black attacks your knight, and Black hopes to win time. } 9. Nc3 $1
+{ Just develop. If the queen takes on e5, your rook takes the queen. So she has to move again. } 9... Qd6 10.
+Qf3
+{ Attacks c6. Your knights, rook and queen all work together. Black has moved their queen twice and the king is still in the middle. }
+10... Qc7 11. d3 e6 12. Bg5 h5 13. h3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-loose-pawn"]
+[Line "The pawn that was not protected"]
+
+{ When Black takes back with the d-pawn and you have d3 on the board, the move ...e5 just loses a pawn. Know this one: it can happen in several lines. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6
+{ The d-pawn took. Now Black's bishop on c8 is free and the d-file is open, so you keep the position closed: d3, h3 and then develop calmly. }
+5. d3 { Protects e4 once and for all. After this your knight is free to take things on e5. } 5... e5 $2
+{ Very natural, but the knight that used to protect this pawn is gone. } 6. Nxe5 $1
+{ Take it. In the Ruy Lopez you learned that ...Qd4 wins such a pawn back, because it attacks the knight and the pawn on e4. Here e4 is protected by d3, so the trick does not work. }
+6... Qd4 7. Nf3
+{ Step back and attack the queen. She has to move again, and you simply keep the extra pawn. } 7... Qd8 8.
+O-O { A clear extra pawn and a safe king. Now develop, and trade pieces when you can. } 8... Bd6 9. Nc3 Ne7
+10. Be3 Ng6 11. Nd2 Qc7 12. h3 O-O 13. Nc4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-open-file"]
+[Line "The rook wins the queen"]
+
+{ Black plays ...e5 as in a normal open game. You castle, take, and win the e-pawn. If Black grabs your e-pawn in return, the open e-file wins Black's queen. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 e5 { Black takes the square d4 under control. Here the rule says: castle first. }
+4. O-O
+{ If you take at once, Black takes back and answers Nxe5 with ...Qd4, which hits your knight and your e-pawn. After castling that no longer works, because your rook is ready for the e-file. So now you really threaten to win the pawn. }
+4... Nf6 { Black attacks e4 and forgets their own pawn. } 5. Bxc6 $1 { Remove the protector of e5. } 5...
+dxc6 6. Nxe5 { The pawn is yours. } 6... Nxe4 $4
+{ Taking the pawn back opens the e-file with Black's king on it. } 7. Re1
+{ The knight on e4 is attacked. Look what happens when it runs away. } 7... Nf6 $4 8. Nxc6+ $1
+{ The knight jumps away and the rook gives check behind it. At the same time the knight attacks the queen. Black has to deal with the check, so the queen is lost. }
+8... Be7 9. Nxd8
+{ You have won the queen. Remember the picture: rook on e1, your knight on e5, Black's king on e8. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-greedy-queen"]
+[Line "The greedy queen"]
+
+{ Black attacks your bishop with the queen and then eats the e-pawn. You get the open e-file and a new attack on the queen with every move. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Qb6
+{ The queen attacks your bishop, and nothing protects it. So castling would lose a piece here! } 4. Bxc6
+{ The simple answer: take. } 4... Qxc6
+{ No doubled pawns this time, but the queen is out early and will be chased around. She attacks e4. } 5. O-O
+$1 { Castle and offer the pawn. If Black does not take it, you continue with d4 or e5. } 5... Qxe4 $6
+{ The pawn tastes good, but only the queen is developed. } 6. Re1
+{ First gain of time. The queen has to leave the e-file. } 6... Qc6 7. d4 $1
+{ Open everything. The player who is ahead in development wants open lines. } 7... cxd4 $2 8. Nxd4
+{ Second gain of time: the knight attacks the queen and has a perfect square. } 8... Qc5 9. Nc3
+{ Bring the next piece. Material is only one pawn, but you have four pieces ready against one queen. } 9...
+e6 10. Be3 $1
+{ Now there is a nasty threat: the knight can jump away from d4, and then your bishop attacks the queen. }
+10... Nf6 $2 11. Nxe6 $1
+{ The knight takes and uncovers the bishop on e3. Black can take the knight, but the queen falls. } 11...
+fxe6 12. Bxc5 { The queen is won. This all came from one eaten pawn. } 12... Bxc5 13. Re5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-h-file-trap"]
+[Line "The poisoned bishop that you may eat"]
+
+{ In the ...d6 line Black sometimes leaves their bishop on g4 and hopes that you take it, so that the h-file opens. Here you can take it, if you know the square for your knight. }
+1. e4 c5 2. Nf3 d6 { Now ...Nc6 has not been played, but the bishop goes to the same square. } 3. Bb5+
+{ Check. Black has to block it: with the bishop, with a knight to d7, or with the knight to c6. } 3... Nc6
+{ This is the Rossolimo again: the same position as after 2...Nc6 3.Bb5 d6. } 4. O-O
+{ After ...d6 you castle first. Black often plays ...Bd7 next, and then a bishop can take back on c6. So there is nothing to hurry for. }
+4... Bg4 { A pin: your knight stands in front of your queen. } 5. h3 { Ask the bishop at once. } 5... h5 $4
+{ The trap. If you take, the h-file opens towards your king. You may have seen this against your Ruy Lopez too. Here Black is much too slow. }
+6. hxg4 hxg4 7. Nh2 $1
+{ This is the square to know. The knight closes the h-file in front of your king and attacks the pawn on g4. Black has only one piece on the h-file and no queen nearby. }
+7... Qd7 8. Qxg4
+{ You are a whole piece up. The queens may come off, which suits you even more. But remember that this works because Black has no queen near the h-file. }
+8... e6 9. Bxc6 bxc6 10. d3 Nf6 11. Qe2 Be7 12. f4 O-O-O 13. Nd2 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-lost-knight"]
+[Line "The knight with no way home"]
+
+{ Against 2...e6 you play c3 and want d4. If Black attacks e4 with the knight, chase it. If it jumps forward, it is lost. }
+1. e4 c5 2. Nf3 e6 { With this pawn on e6 there is no knight on c6 to attack, so you change the plan. } 3. c3
+{ Prepares d4. If Black takes on d4, you take back with the c-pawn and have two pawns side by side in the centre. }
+3... Nf6 { Black attacks e4 at once, because the pawn on c3 took the best square from your knight. } 4. e5
+{ Do not protect, push. The knight has to move again. } 4... Ne4 $4
+{ Going forward is wrong: on this square nothing protects it. The right square is d5. } 5. d3 $1
+{ A small pawn move, and the knight has nowhere to go. Squares like g5, c3 and f2 are all covered. } 5... Ng5
+$2 6. Bxg5
+{ The knight was protected by the queen, but if she takes, your knight on f3 takes her. You have won a piece for nothing. }
+6... Qc7 7. Bf4 Nc6 8. Bg3 b5 9. Nbd2 Ne7 10. d4 Nf5 11. dxc5 Bxc5 12. Bd3 Bb7 13. Bxf5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-knight-jump"]
+[Line "Punishing the early knight jump"]
+
+{ Black jumps to d4 to trade pieces. You trade, castle and get a lead in development. If Black then plays ...e5 and ...Bc5, your queen comes to h5 with two threats. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Nd4 { The knight avoids the trade on c6 and attacks your bishop. } 4. Nxd4
+{ Take it, always. After the trade nothing attacks your bishop any more. } 4... cxd4
+{ Black has spent two knight moves and now has a doubled pawn that needs care. } 5. O-O
+{ Castle first! The natural move d3 is a terrible mistake here: ...Qa5 is check and attacks the bishop on b5, and the bishop is lost. After castling there is no check, and d3 is fine. }
+5... e5 6. d3 { Now it is safe. Next you want f4, to break up Black's pawns. } 6... Bc5 $6 7. Qh5 $1
+{ Two targets: the pawn on e5 and the pawn on f7. Black cannot protect both comfortably. } 7... Qe7 8. f4 $1
+{ Open the f-file for your rook. All your pieces look at the black king. } 8... exf4 9. Bxf4
+{ Your bishop is out too, while Black's knight, light bishop and both rooks are still at home. } 9... Nf6 10.
+Qf3 O-O 11. Nd2 d6 12. Bg5 $1
+{ Now the knight on f6 is pinned to the queen, and your queen and rook on the f-file attack it too. } 12...
+Bb4 13. Nc4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-g6"]
+[Id "ros-g6-main"]
+[Line "The bishop goes to g7"]
+[Plan "rossolimo"]
+
+{ The most common line. Black puts the bishop on g7 and develops the knight to f6. You answer with e5 and bring the queen to h4. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 g6
+{ Black wants the bishop on g7, where it looks along the long diagonal towards your queenside. } 4. Bxc6 bxc6
+5. O-O Bg7 6. Re1 Nf6 { Normal development, but now the knight can be hit. } 7. e5
+{ Push whenever the knight stands on f6. The pawn also closes the long diagonal, so the bishop on g7 bites on it. }
+7... Nd5 { The best square. } 8. c4 { Chase it once more. This also gives you control of d5. } 8... Nc7 9. d4
+{ Open the centre while Black is not castled yet. } 9... cxd4 10. Qxd4
+{ The queen protects e5 and is ready to go to h4, near the black king. } 10... O-O 11. Qh4
+{ From here the queen looks at h7. Your next moves are Nc3 and Bh6, to trade the bishop that protects Black's king. }
+11... f6 12. Nc3 Ne6 13. Ne4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-g6"]
+[Id "ros-g6-e5"]
+[Line "The wall on e5"]
+[Plan "rossolimo"]
+
+{ Black stops your e5 by putting their own pawn there. Then you use the other break: c3 and d4. } 1. e4 c5 2.
+Nf3 Nc6 3. Bb5 g6 4. Bxc6 bxc6 5. O-O Bg7 6. Re1 e5
+{ A wall against e5. But this pawn also stands in the way of their own bishop on g7. } 7. c3
+{ If one door is closed, take the other one. You prepare d4. } 7... Ne7 { Black plans to castle. } 8. d4
+{ Now the centre opens anyway. } 8... cxd4 9. cxd4 exd4 10. Nxd4
+{ The square d6 is a hole now: no black pawn can guard it any more, so your pieces can go there. } 10... O-O
+11. Nc3 { Every piece finds an easy square. Next: Bf4 towards d6. } 11... Rb8 12. Nb3 d5 13. Bf4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-g6"]
+[Id "ros-g6-d6"]
+[Line "The careful pawn on d6"]
+[Plan "rossolimo"]
+
+{ Black plays ...d6 and ...e5 to keep everything closed. First stop the pin with h3, then break with c3 and d4. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 g6 4. Bxc6 bxc6 5. O-O Bg7 6. Re1 d6 7. h3 e5 8. c3
+{ The same plan as always when a black pawn stands on e5: c3 and d4. } 8... Ne7 9. d4
+{ You attack both c5 and e5. Black has to decide something, and every trade opens lines for you. } 9... cxd4
+10. cxd4 exd4 11. Nxd4 c5 12. Nb5 O-O 13. N1c3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-g6"]
+[Id "ros-g6-nh6"]
+[Line "The knight on the edge"]
+[Plan "rossolimo"]
+
+{ Black does not want to be hit by e5, so Black brings the knight to h6. You get the full centre for free. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 g6 4. Bxc6 bxc6 5. O-O Bg7 6. Re1 Nh6
+{ From here the knight cannot be chased by e5. But it does nothing for the centre, so you take the centre. }
+7. c3 { Prepares d4. } 7... O-O 8. d4 cxd4 9. cxd4
+{ Two pawns side by side in the centre: this is what you dream of. } 9... d5 { Black has to stop them. } 10.
+e5 { Close it. Your pawn on e5 shuts in the bishop on g7, and the knight on h6 has few squares. } 10... Bg4
+11. Nbd2 { This protects the knight on f3. Now h3 will ask the bishop. } 11... f6 12. h3 Bxf3 13. Nxf3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-g6"]
+[Id "ros-g6-dxc6"]
+[Line "The d-pawn takes back"]
+[Plan "rossolimo"]
+
+{ When the d-pawn takes, keep the position closed. The setup is always the same: d3, h3, Nc3, Be3, Qd2 and then trade the bishop on g7 with Bh6. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 g6 4. Bxc6 dxc6
+{ The d-pawn took. Black has two bishops and they love open positions, so do not hurry with d4. } 5. d3
+{ Solid. The pawn on e4 is safe and your bishop on c1 can come out. } 5... Bg7 6. h3
+{ Stops ...Bg4. Your knight is the piece that holds the centre, so do not let it be pinned or traded. } 6...
+Nf6 7. Nc3 { Now easy development. } 7... O-O 8. Be3
+{ Attacks c5. Black has to spend a move on its protection. } 8... b6 9. Qd2
+{ Queen and bishop on one line, pointing at h6. } 9... e5 10. Bh6
+{ Offer the trade. Without the bishop on g7 the dark squares around Black's king are weak. } 10... Re8 11.
+Bxg7 Kxg7 12. a4 a5 13. Qe3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-g6"]
+[Id "ros-g6-dxc6-e5"]
+[Line "The d-pawn takes, then a wall"]
+[Plan "rossolimo"]
+
+{ Black builds a wall with ...e5, protected by the bishop on g7. Attack c5, then trade that bishop. } 1. e4
+c5 2. Nf3 Nc6 3. Bb5 g6 4. Bxc6 dxc6 5. d3 Bg7 6. h3 e5
+{ Here the pawn is protected by the bishop on g7, so you cannot just take it. } 7. Be3
+{ Hits c5 and develops. } 7... b6 8. Qd2 { Again queen and bishop on one line. } 8... Ne7 9. Bh6
+{ Trade the bishop that guards e5 and the king. If Black castles now, you take on g7 and Black's king has fewer defenders. }
+9... Bf6 10. Qc3 Be6 11. a4 a5 12. h4 Qd6 13. Na3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-e6"]
+[Id "ros-e6-main"]
+[Line "The French set-up"]
+[Plan "rossolimo"]
+
+{ Black wants ...d5. Let Black: do not trade pawns on d5, because that would repair Black's doubled pawns. Close the centre with e5 instead. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 e6
+{ Black wants ...Nge7, so that a knight can take back on c6. Do not give Black the time. } 4. Bxc6
+{ Take now, while only a pawn can take back. } 4... bxc6 5. O-O d5
+{ Black's centre looks big, but the pawns on c5 and c6 cannot protect each other. } 6. Re1
+{ Protects e4. Do not take on d5: Black takes back with the c-pawn or e-pawn and Black's weak pawns are healthy again. }
+6... Nf6 7. e5
+{ Again: knight on f6, push. The centre is closed now, and in a closed position your knights are as good as Black's bishops. }
+7... Nd7 8. d3
+{ Solid. Later you play c4 or b3 to fix the pawns on c5 and c6, and then attack c5 with a knight from a4 and a bishop from a3. }
+8... Be7 9. c4 O-O 10. Nc3
+{ Everything is protected, and c4 keeps the pawn on c5 where you want it: in reach. } 10... f5 11. exf6 Nxf6
+12. Ne5 Qe8 13. f4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-e6"]
+[Id "ros-e6-ne7"]
+[Line "The knight to g6"]
+[Plan "rossolimo"]
+
+{ Black brings the knight to e7 and g6. You keep the centre and put pressure on the pawn on c5. } 1. e4 c5 2.
+Nf3 Nc6 3. Bb5 e6 4. Bxc6 bxc6 5. O-O d5 6. Re1 Ne7 { The knight goes to g6, where e5 does not hit it. } 7.
+b3 { Your bishop goes to a3, where it attacks the weak pawn on c5. } 7... Ng6 8. Ba3
+{ The pawn on c5 is the weak point in Black's position, and it will stay weak for the whole game. } 8... Be7
+9. Nc3 { The knight comes to a4 next and attacks c5 once more. Still no trade on d5. } 9... O-O 10. Na4 e5
+11. d3 Bg4 12. h3 Bxf3 13. Qxf3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-e6"]
+[Id "ros-e6-knight-first"]
+[Line "The knight steps into e5"]
+[Plan "rossolimo"]
+
+{ Black develops the knight to f6 before Black has played ...d5. You know the answer. } 1. e4 c5 2. Nf3 Nc6
+3. Bb5 e6 4. Bxc6 bxc6 5. O-O Nf6 6. e5 { The knight has only one good square. } 6... Nd5 7. Re1
+{ Protects e5 and keeps the other pieces free. Black's pawns on c6, d7 and e6 lock in Black's bishop on c8. }
+7... c4 8. b3 cxb3 9. axb3 Be7 10. d4 c5 11. dxc5 Bxc5 12. c4 Nb4 13. Nc3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-e6"]
+[Id "ros-e6-dxc6"]
+[Line "The bishop behind the pawn"]
+[Plan "rossolimo"]
+
+{ If Black takes with the d-pawn here, Black's bishop on c8 stays locked in behind e6. You can play e5 and enjoy more space. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 e6 4. Bxc6 dxc6
+{ An unhappy mix: the pawn on e6 closes the way for the bishop that the d-pawn has just freed. } 5. d3
+{ As always after the d-pawn takes. You do not need h3 here, because the bishop cannot reach g4. } 5... Nf6
+6. e5 { The push gains space, and the bishop on c8 has no future. } 6... Nd5 7. O-O
+{ Safe king first. Do not chase with c4 here: the knight jumps to b4 and attacks your pawn on d3. Next bring your knight from b1 to d2 and e4. }
+7... Be7 8. Qe2 { Now d3 is protected, so c4 can come. } 8... O-O 9. c4 Nb4 10. Rd1 f5 11. exf6 Bxf6 12. a3
+Na6 13. Ne5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-d5"]
+[Line "The centre pawn attacks you"]
+[Plan "rossolimo"]
+
+{ The main line of the ...a6 chapter. Black strikes with ...d5. You protect e4 with the rook and keep your better pawns. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. O-O d5 6. Re1
+{ Protect e4 with the rook. If Black takes on e4, Black's c-pawns stay weak for ever and your rook stands well on the e-file. }
+6... dxe4 7. Rxe4 Nf6 8. Re1
+{ Go back and keep the file. Look at Black's pawns: a6, c6 and c5 all stand alone. You can attack them for the rest of the game. }
+8... e6 9. d3 { Next: the knight from b1 to d2 and c4. From there it eyes e5 and a5. } 9... Nd5 10. Nc3 Be7
+11. Na4 O-O 12. b3 f6 13. Ba3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-d5-e6"]
+[Line "The solid centre"]
+[Plan "rossolimo"]
+
+{ Black protects d5 with ...e6. Play against the pawn on c5: knight to c3 and a4. } 1. e4 c5 2. Nf3 Nc6 3.
+Bb5 a6 4. Bxc6 bxc6 5. O-O d5 6. Re1 e6 7. d3 { Solid. Do not take on d5, that repairs Black's pawns. } 7...
+Nf6 8. e5 { With the knight on f6 you push, as always. } 8... Nd7 9. c4 $5
+{ This stops the pawn on c5 from ever moving, so it stays a target. } 9... Be7 10. Nc3 O-O 11. Bf4 Nb6 12.
+Rc1 a5 13. Qd2 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-d6-e5"]
+[Line "The wall behind d6"]
+[Plan "rossolimo"]
+
+{ Black plays ...d6 and ...e5. When a black pawn stands on e5, your answer is c3 and d4. } 1. e4 c5 2. Nf3
+Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. O-O d6 6. Re1 e5 { Black stops the push e5 for good. } 7. c3
+{ The other break: d4 is next. } 7... Ne7 8. d4 { You attack e5 and c5 at the same time. } 8... Ng6 9. dxc5
+{ Now Black has to take back and is left with two weak pawns, one behind the other. } 9... dxc5 10. Be3
+{ Attack c5 at once. The plan: queen to a4 or knight to d2 and c4, everything against the c-pawns. } 10...
+Be7 11. Qxd8+ Kxd8 12. Nbd2 Kc7 13. Nb3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-bg4"]
+[Line "The annoying pin"]
+[Plan "rossolimo"]
+
+{ Black pins your knight. Ask the bishop with h3 at once. If it takes, your queen gets a good square. } 1. e4
+c5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. O-O d6 6. Re1 Bg4 7. h3 Bxf3
+{ Black gives up a bishop for your knight, so Black's bishop pair is gone. } 8. Qxf3
+{ Now you have the better pawns and Black has nothing in return. } 8... e6 9. d3
+{ Next: the knight to d2 and c4. The bishop on c1 will find a square later. } 9... Ne7 10. Qg4 Ng6 11. f4 Qh4
+12. Qxh4 Nxh4 13. Nd2 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-e6"]
+[Line "The small centre"]
+[Plan "rossolimo"]
+
+{ Black plays ...e6 and waits. You castle, put the rook on e1, push e5 and then chase Black's knight with the h-pawn. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. O-O e6 6. Re1 Ne7 { Black heads for g6. } 7. d3
+{ Quiet and strong enough. Black's king needs a few more moves, and Black's c-pawns stay weak. } 7... Ng6 8.
+e5 { Takes the squares f6 and d6 away from Black's pieces. } 8... Be7 9. h4 $5
+{ Your next move is h5, to chase the knight away. If Black eats the pawn, you trade on h4 and your queen comes to g4 with two threats: the bishop on h4 and the pawn on g7. }
+9... f6 10. Nbd2 O-O 11. exf6 Bxf6 12. h5 Nh4 13. h6 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-g6"]
+[Line "The long diagonal"]
+[Plan "rossolimo"]
+
+{ After ...a6 Black still wants their bishop on g7. You play as in the chapter with ...g6, only Black has lost a move. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. O-O g6 6. Re1 Bg7 7. h3
+{ Useful: no pin on g4. You wait to see where the knight goes. } 7... Nf6 8. e5
+{ It went to f6, so you push. } 8... Nd5 9. c4 Nc7 10. d4
+{ The well-known plan: chase the knight, then open the centre. } 10... cxd4 11. Qxd4 d5 12. Qh4 O-O 13. Nc3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-nf6"]
+[Line "The knight walks into the push"]
+[Plan "rossolimo"]
+
+{ Black brings the knight to f6 right after the trade. That is even earlier than usual, and you push at once. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. O-O Nf6 $6 6. e5 $1
+{ No need for the rook on e1 first: the pawn is protected by your knight. } 6... Nd5 7. c4 { Chase it. } 7...
+Nc7 8. d4 { You have a big centre, and Black has not developed a single bishop. } 8... cxd4 9. Qxd4 g6 10.
+Nc3 Ne6 11. Qh4 a5 12. Bh6 Bxh6 13. Qxh6 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-a6"]
+[Id "ros-a6-dxc6"]
+[Line "The free bishop"]
+[Plan "rossolimo"]
+
+{ The d-pawn takes and the bishop comes to g4. Ask it with h3. After the trade you have a healthy pawn structure and a good queen. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. d3 Bg4 { The bishop uses the open way at once. } 6. h3
+{ Ask it. } 6... Bxf3 { Black gives away the bishop pair, Black's only advantage. } 7. Qxf3
+{ All your pawns are healthy, Black's are doubled, and Black has no bishop pair to show for it. So trading pieces is good for you. }
+7... Nf6 8. O-O { Next bring the knight to d2. Later push your f-pawn when you are ready. } 8... e6 9. Nd2
+{ No pawn weaknesses and an easy game. } 9... Be7 10. Qe2 Nd7 11. e5 O-O 12. a4 b5 13. f4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-main"]
+[Line "The bishop on d7"]
+[Plan "rossolimo"]
+
+{ The main line. Black protects c6 with the bishop. You build up as in the Ruy Lopez: rook to e1, c3, bishop back to f1, d4. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7
+{ Now a bishop would take back on c6, so there are no doubled pawns to win. You change the plan. } 5. Re1
+{ Protects e4 and makes room on f1 for the bishop. } 5... Nf6 6. c3
+{ Prepares d4, just as in the Ruy Lopez. } 6... a6 7. Bf1
+{ Here the bishop goes home. It is safe behind the rook, and you keep both bishops. } 7... Bg4
+{ Black pins the knight, because Black wants to stop d4. } 8. h3 { Ask the bishop, as always. } 8... Bxf3 9.
+Qxf3 { Now you have two bishops and no weaknesses. Continue with d3, the knight to d2, and take your time. }
+9... e6 10. d3 Be7 11. Nd2 O-O 12. Qg3
+{ The queen looks at the black king, and the knight can go back to f3. } 12... Rc8 13. Nf3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-e6"]
+[Line "Pawns into the centre"]
+[Plan "rossolimo"]
+
+{ Black stays small with ...e6. You get your centre with c3 and d4. When Black hits it with ...d5, close it with e5. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. Re1 Nf6 6. c3 e6 7. d4 { The centre is yours. } 7... cxd4 8. cxd4
+d5 { Black has to do something against your two pawns. } 9. e5
+{ Pushes the knight away and gives you more space. } 9... Ne4 10. Nbd2
+{ Ask the knight on e4 to trade. Black's bishop on d7 is locked in behind their own pawns. } 10... Nxd2 11.
+Bxd2 a6 12. Bxc6 Bxc6 13. Re3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-e5"]
+[Line "The wall in the centre"]
+[Plan "rossolimo"]
+
+{ Black holds the centre with ...e5. You still play c3 and d4. } 1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5.
+Re1 Nf6 6. c3 e5 7. d4 { It works even here: Black's king is in the middle, and the e-file will open. } 7...
+cxd4 8. cxd4 exd4 9. Nxd4 { Black's pawn on d6 is weak now: no other pawn can protect it. } 9... Be7 10. Nc3
+{ Develop towards d5. Next Bf4 attacks d6 a second time. } 10... O-O 11. Bf4 a6 12. Bc4 Rc8 13. Nxc6 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-a6-bd7"]
+[Line "The question after the bishop move"]
+[Plan "rossolimo"]
+
+{ Black asks your bishop before you have played c3. There is no pawn to take back on c6, so the bishop goes to f1, not to a4. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bd7 5. Re1 a6 6. Bf1 $1
+{ Only now you see why the rook went to e1 first. Do not play Ba4: ...b5 and ...c4 catch the bishop. It is the same trap as in the Ruy Lopez, the Noah's Ark trap. }
+6... Bg4 7. h3 Bxf3 8. Qxf3 { You have the two bishops, and nobody attacks you. } 8... Nf6 9. d3
+{ Keep it safe first: d3, c3, and then the knight goes to d2. No hurry. } 9... e6 10. c3 Be7 11. Nd2 O-O 12.
+Qg3 Rc8 13. Nf3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-a6"]
+[Line "The question too early"]
+[Plan "rossolimo"]
+
+{ Black plays ...a6 before ...Bd7. Then a pawn has to take back, so you take, and the e5 push comes with great effect. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O a6 5. Bxc6+ { A pawn has to take back, so take. } 5... bxc6
+{ You know this position from the ...a6 chapter. } 6. Re1 g6 $6 7. e5 $1
+{ Black is not ready. If Black takes, your knight lands on e5 and attacks c6. } 7... Bg7 8. exd6
+{ Opens the e-file, where your rook already waits for Black's king. } 8... Qxd6 9. d3 Nf6 10. Nbd2 Be6 11. h3
+Bd5 12. Qe2 O-O 13. Qxe7 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-nf6"]
+[Line "The knight before the bishop"]
+[Plan "rossolimo"]
+
+{ Black develops the knight to f6 first and then asks with ...a6. That order gives you a big advantage. } 1.
+e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Nf6 { Attacks e4. } 5. Re1 { Protect it with the rook. } 5... a6 $2
+{ The wrong moment. Correct is ...Bd7. } 6. Bxc6+ $1
+{ Take, and then punish Black with e5, just as in the first chapter. } 6... bxc6 7. e5 $1 Nd5
+{ Black does not take, but the pawn on d6 is in trouble. } 8. d4 $1
+{ Open the centre, because Black's king is still there. } 8... cxd4 9. Qxd4
+{ The queen comes to a strong square and cannot be chased by a knight from c6, because that knight is gone. }
+9... e6 10. Qg4 { The queen goes to the side where Black has few pieces and attacks g7. } 10... dxe5 11. Nxe5
+Qc7 12. Nc3 Nf6 13. Qg3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-bg4"]
+[Line "The bishop pin"]
+[Plan "rossolimo"]
+
+{ Black pins the knight. You ask with h3, take back with the queen, and take on c6 when a pawn has to take back. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O Bg4 5. h3 Bxf3 6. Qxf3
+{ Nice: your queen is out and Black has no bishop pair. } 6... e6 7. Bxc6+
+{ There is no bishop left for d7, so a pawn must take back. Take now. } 7... bxc6 8. d3
+{ Both sides have one bishop less, but Black has the weak pawns. The knight goes to d2 and c4. } 8... Ne7 9.
+Qg4 { This makes it hard for the bishop on f8 to come out, because it has to protect g7. } 9... g6 10. Be3
+Bg7 11. Nd2 O-O 12. Rab1 Nc8 13. Qg3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-bh5"]
+[Line "The bishop goes back"]
+[Plan "rossolimo"]
+
+{ Black keeps the pin with ...Bh5. You do not need g4: play in the centre with c3 and d4. } 1. e4 c5 2. Nf3
+Nc6 3. Bb5 d6 4. O-O Bg4 5. h3 Bh5 6. Re1 { Continue as normal: the rook goes to e1, then c3 and d4. } 6...
+e5 7. c3 { The normal plan. The pin does not stop it. } 7... Ne7 8. d4
+{ You break in the centre while Black's king is still there. } 8... Bxf3 9. Qxf3
+{ Your queen takes part in the attack, and f7 is a target. } 9... exd4 10. cxd4 Qa5 11. Bxc6+ Nxc6 12. Bd2
+Qd8 13. d5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-d6"]
+[Id "ros-d6-e5-early"]
+[Line "The pawn on e5 at once"]
+[Plan "rossolimo"]
+
+{ Black builds the wall before Black develops. Rook to e1, c3 and d4, and when ...a6 comes a pawn has to take back, so you take. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 d6 4. O-O e5 5. Re1 { The same moves as always: rook to e1, then c3 and d4. } 5...
+Nf6 6. c3 Be7 7. d4 { The centre opens and Black's pawns on c5 and e5 are both attacked. } 7... cxd4 8. cxd4
+O-O 9. d5 $1 { Now close it: the knight has to move, and you have more space. } 9... Nb8 10. h3 Ne8 11. Be3
+f5 12. exf5 Bxf5 13. Nc3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nd4"]
+[Id "ros-nd4-a6"]
+[Line "The question after the trade"]
+[Plan "rossolimo"]
+
+{ Black asks the bishop. It goes to c4, looks at f7, and you play d3 and f4. } 1. e4 c5 2. Nf3 Nc6 3. Bb5 Nd4
+4. Nxd4 cxd4 5. O-O a6 6. Bc4 { The best diagonal: the bishop looks at f7. } 6... e6 { Closes the diagonal. }
+7. d3 { Protects e4 and opens the way for your other bishop. } 7... b5 8. Bb3 Bb7 9. f4
+{ The usual plan here: push the f-pawn and attack on the kingside. Black has castled nowhere yet. } 9... Qc7
+10. a4 Bd6 11. Kh1 Ne7 12. f5 exf5 13. Qh5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nd4"]
+[Id "ros-nd4-g6"]
+[Line "The bishop protects d4"]
+[Plan "rossolimo"]
+
+{ Black protects Black's pawn on d4 with the bishop from g7. You attack it with c3. } 1. e4 c5 2. Nf3 Nc6 3.
+Bb5 Nd4 4. Nxd4 cxd4 5. O-O g6 6. d3 Bg7 7. c3
+{ Attack the pawn on d4. If Black takes, your knight gets the good square c3. If Black does not, you take. }
+7... dxc3 8. Nxc3 { Not with the pawn: the knight develops at the same time. } 8... e6 9. d4 a6 10. Be2 Ne7
+11. h4 d5 12. h5 dxe4 13. Nxe4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nd4"]
+[Id "ros-nd4-nf6"]
+[Line "The knight in front of the e-pawn"]
+[Plan "rossolimo"]
+
+{ The second black knight comes to f6 and gets hit by e5. } 1. e4 c5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 cxd4 5.
+O-O Nf6 6. e5 { Again the same push. } 6... Nd5 7. c3 $1 { Now d4 is under fire and your queenside opens. }
+7... dxc3 8. Nxc3
+{ The knight attacks d5. After the trade you have all lines open and Black has not developed one piece. }
+8... Nxc3 9. dxc3 e6 10. Re1 Qc7 11. Qg4 h5 12. Qg5 Qd8 13. Qg3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nd4"]
+[Id "ros-nd4-e6"]
+[Line "The quiet pawn move"]
+[Plan "rossolimo"]
+
+{ Black plays ...e6 and ...Ne7. You keep building with d3 and attack on the kingside, where Black has few pieces. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 cxd4 5. O-O e6 6. d3 Bc5 { Black protects d4. } 7. f4
+{ Your f-pawn moves forward, with the rook behind it. } 7... Ne7 8. f5 $5
+{ Straight ahead. If the pawns are traded, the way to f7 opens. } 8... exf5 9. exf5 Qb6 10. Ba4 O-O 11. f6
+Nd5 12. fxg7 Kxg7 13. Qh5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-queen"]
+[Id "ros-qc7-a6"]
+[Line "The queen on c7"]
+[Plan "rossolimo"]
+
+{ The queen protects c6. You castle, and when ...a6 comes you take. The queen on c6 is a target for your centre. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Qc7
+{ The queen would take back on c6 without doubled pawns. So castle first and wait for ...a6. } 4. O-O a6 5.
+Bxc6 { The question came, so take. Black's queen has moved, Black's king is far from castling. } 5... Qxc6 6.
+Re1 { The queen was attacking e4. Now it is protected, and d4 comes next. } 6... e6 7. d4
+{ Open the centre: your knight and rook are ready, and Black has only the queen out. } 7... cxd4 8. Nxd4
+{ With gain of time: the knight attacks the queen. } 8... Qc7 9. Nc3
+{ Easy moves from here: bishop to e3 or f4, then the other rook to a central file. Black still has to find a safe place for Black's king. }
+9... Nf6 $2 10. e5 $1
+{ As always when the knight comes to f6. The pawn is protected by the rook, so the queen cannot take it for free. }
+10... Ng8 11. Qf3 Qc4 12. Rd1 Ne7 13. b3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-queen"]
+[Id "ros-qc7-nf6"]
+[Line "The queen and the knight"]
+[Plan "rossolimo"]
+
+{ Black develops the knight to f6. Rook to e1, and then e5 comes. } 1. e4 c5 2. Nf3 Nc6 3. Bb5 Qc7 4. O-O Nf6
+5. Re1 { Protects e4, and now e5 is a threat. } 5... a6 6. Bxc6 Qxc6 7. e5 $1
+{ The knight has to move, and d4 will follow. } 7... Nd5 8. c4 { Chase the knight again. } 8... Nc7 9. d4
+{ You have a big centre, Black has moved only their queen and one knight. } 9... cxd4 10. Nxd4 Qxc4 11. b3
+Qc5 12. Ba3 Qa7 13. Nc3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-queen"]
+[Id "ros-qc7-e6"]
+[Line "The queen and the small pawn"]
+[Plan "rossolimo"]
+
+{ Black plays ...e6 and ...Nf6. You push e5, take on c6 and gain space with c4. } 1. e4 c5 2. Nf3 Nc6 3. Bb5
+Qc7 4. O-O e6 5. Re1 Nf6 6. e5 Nd5 7. Bxc6 { Now take: the knight on c6 was attacking your pawn on e5. } 7...
+Qxc6 8. c4 { The knight must leave the centre. } 8... Nc7 9. Nc3
+{ Your pieces come to good squares one after another. Black's bishop on c8 has no way out yet. } 9... b5 10.
+b3 Bb7 11. Ne4 Qa6 12. d3 Bxe4 13. Rxe4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-queen"]
+[Id "ros-qc7-d6"]
+[Line "The queen and the d-pawn"]
+[Plan "rossolimo"]
+
+{ Black protects everything with ...d6 as well. Castle, rook to e1, take when ...a6 comes, then d4. } 1. e4
+c5 2. Nf3 Nc6 3. Bb5 Qc7 4. O-O d6 5. Re1 a6 6. Bxc6+ Qxc6 7. d4 $1
+{ Do not wait. Black has no piece in play except the queen. } 7... cxd4 8. Nxd4
+{ With an attack on the queen. } 8... Qc7 9. Nc3
+{ Development with every move. The jump to d5 is in the air and would hit the queen again. } 9... e6 10. Nf5
+Qc6 11. Bg5 h6 12. Bh4 g5 13. Bg3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-queen"]
+[Id "ros-qb6-quiet"]
+[Line "The queen on b6 stays careful"]
+[Plan "rossolimo"]
+
+{ Black does not eat the pawn on e4. Then you push e5 when the knight comes to f6, and otherwise you play d4. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Qb6 4. Bxc6 Qxc6 5. O-O Nf6 6. e5 $1
+{ Pushes the knight away and takes the danger from e4. } 6... Nd5 7. c4 { Chase the knight first. } 7... Nc7
+8. d4
+{ Now open the centre. Do not worry about the pawn on c4: if the queen eats it, you develop with attacks on her. Black has only the queen and one knight in play, and their king is in the middle. }
+8... cxd4 9. Nxd4 Qxc4 10. Na3 Qd5 11. Bf4 b6 12. Ndb5 Kd8 13. Nxc7 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-queen"]
+[Id "ros-qb6-d6"]
+[Line "The early queen and the centre"]
+[Plan "rossolimo"]
+
+{ After ...d6 or ...e6 you play d4 at once. If Black takes twice, your pieces come out with attacks on the queen. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Qb6 4. Bxc6 Qxc6 5. O-O d6 6. d4 $1 { You do not protect e4, you attack. } 6...
+cxd4 7. Nxd4 Qxe4 $6 { Black eats it after all. } 8. Nc3
+{ Attacks the queen. You are far ahead: this is worth more than the pawn. } 8... Qg4 9. Qd3
+{ Keep the queens on: you are the one who attacks. The threats are Nd5 and Ndb5, both aiming at c7. } 9...
+Bd7 10. Re1 Nf6 11. Ncb5 Kd8 12. Qb3 e5 13. h3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-queen"]
+[Id "ros-qb6-dxc6"]
+[Line "A pawn takes back"]
+[Plan "rossolimo"]
+
+{ Black takes back with the d-pawn instead of the queen. Then play your closed setup: d3 and h3. } 1. e4 c5
+2. Nf3 Nc6 3. Bb5 Qb6 4. Bxc6 dxc6 5. d3 { The known setup against the d-pawn. } 5... Bg4 6. h3
+{ Ask the bishop. } 6... Bh5 7. Nbd2
+{ The knight protects its friend on f3 and goes on to c4, where it attacks the queen on b6. } 7... Qc7 8. g4
+Bg6 9. Nc4 Nf6 10. Qe2 Nd7 11. e5 e6 12. Bf4 Be7 13. O-O-O *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nf6"]
+[Id "ros-nf6-bxc6"]
+[Line "The knight meets the pawn"]
+[Plan "rossolimo"]
+
+{ Black attacks e4 with the knight. Take on c6, and if the b-pawn takes back, push e5 at once. } 1. e4 c5 2.
+Nf3 Nc6 3. Bb5 Nf6 { Attacks e4. You do not need to protect it: first take on c6. } 4. Bxc6 bxc6 5. e5
+{ Again the push against the knight on f6. } 5... Nd5 6. O-O g6 7. c4 { Chase the knight. } 7... Nc7 8. d4
+{ The same plan as in the chapter with ...g6. Know one, and you know both. } 8... cxd4 9. Qxd4 Bg7 10. Qh4
+{ The queen goes to the kingside and makes castling uncomfortable for Black: Bh6 is coming. } 10... h6 11.
+Nc3 Ne6 12. b3 g5 13. Qe4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nf6"]
+[Id "ros-nf6-ng4"]
+[Line "The knight jumps to g4"]
+[Plan "rossolimo"]
+
+{ Instead of d5, the knight attacks your pawn from g4. Send it to the edge. } 1. e4 c5 2. Nf3 Nc6 3. Bb5 Nf6
+4. Bxc6 bxc6 5. e5 Ng4 $6 6. h3 { Just ask it. The knight cannot take on e5 or f2 without being lost. } 6...
+Nh6 7. O-O
+{ Now you have the centre and the knight stands badly on the edge. When the bishop from c1 looks at h6, taking the knight can also spoil Black's pawns. }
+7... e6 8. d3 Nf5 9. Nbd2 Be7 10. Ne4 O-O 11. c4 f6 12. exf6 Bxf6 13. Nxc5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nf6"]
+[Id "ros-nf6-dxc6"]
+[Line "The loose pawn again"]
+[Plan "rossolimo"]
+
+{ The d-pawn takes back and you protect e4 with d3. Remember that ...e5 now simply loses a pawn. If Black plays ...g6 instead, you get the setup from the chapter with ...g6: h3, Nc3, Be3, Qd2. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 Nf6 4. Bxc6 dxc6 5. d3
+{ Protects e4. It also sets a small trap: now ...e5 loses a pawn. } 5... e5 $2 6. Nxe5
+{ Just take it. The pawn on d3 protects e4, so there is no trick with ...Qd4. } 6... Bd6 7. Nf3
+{ Go back to safety. You are a healthy pawn up. } 7... Bg4 8. h3 { The usual question. } 8... Bxf3 9. Qxf3
+O-O 10. O-O Bc7 11. Nd2 Qe7 12. Nc4 b5 13. Ne3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-nf6"]
+[Id "ros-nf6-bg4"]
+[Line "The knight and the pin"]
+[Plan "rossolimo"]
+
+{ Black brings knight and bishop out quickly. Ask the bishop with h3 and finish your development. } 1. e4 c5
+2. Nf3 Nc6 3. Bb5 Nf6 4. Bxc6 dxc6 5. d3 Bg4 6. h3 Bxf3 { Most players take. } 7. Qxf3
+{ Your queen comes out and Black is left with doubled pawns and no bishop pair. } 7... g6 8. O-O Bg7 9. Nd2
+b6 10. Qe2 e5 11. Nc4 Nh5 12. g3 O-O 13. a4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-rare"]
+[Id "ros-e5-a6"]
+[Line "The Ruy Lopez that wins a pawn"]
+[Plan "rossolimo"]
+
+{ Black plays as if this were your Ruy Lopez. But you have castled already, so the pawn on e5 really is loose. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 e5 4. O-O a6 $2 5. Bxc6 $1 dxc6 6. Nxe5 { This wins a pawn. } 6... Qd4
+{ The famous trick from the Ruy Lopez: the queen attacks your knight and e4. } 7. Nf3 $1
+{ Go back and attack her. She may take on e4. } 7... Qxe4 $4 8. Re1
+{ The queen stands on the same file as her king and cannot leave it. The best she can do is take your rook, and then you have won a queen for a rook. This is why you castled first. }
+8... Qxe1+ 9. Qxe1+ Be6 10. d3 Bd6 11. Ng5 O-O-O 12. Be3 Re8 13. Nc3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-rare"]
+[Id "ros-e5-bd6"]
+[Line "The safer defence of e5"]
+[Plan "rossolimo"]
+
+{ Black gives up the pawn but develops quickly. Go straight back to f3 with the knight: the natural Nc4 runs into a bishop sacrifice on h2. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 e5 4. O-O Nf6 5. Bxc6 dxc6 6. Nxe5 Bd6
+{ The bishop attacks your knight and looks at h2. } 7. Nf3 $1
+{ Protects h2. Be careful: after Nc4 Black can take on h2 with check and then play ...Ng4 check, with a dangerous attack. }
+7... Bc7 8. d3 { You are a pawn up. Finish development, play h3 against ...Bg4, and trade pieces. } 8... Bg4
+9. h3 Bh5 10. Re1 Nd7 11. Nbd2 f6 12. Nc4 Qe7 13. Ne3 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-rare"]
+[Id "ros-d5"]
+[Line "The quick centre strike"]
+[Plan "rossolimo"]
+
+{ Black strikes in the centre at once. Take the pawn. If the queen takes back, she is attacked by your knight. }
+1. e4 c5 2. Nf3 Nc6 3. Bb5 d5 { Free pawns come first, before any rule. } 4. exd5 Qxd5 5. Nc3
+{ Develops and attacks the queen, and she has no quiet square. } 5... Qd6 6. O-O
+{ Your king is safe and the e-file belongs to you. } 6... Nf6 7. Bxc6+ Qxc6 8. d4
+{ Open the centre, because Black has not castled. } 8... Bg4 9. d5 $1 { Push, and the queen has to move. }
+9... Qd7 10. h3 { Now the bishop has to decide. } 10... Bh5 11. Re1 h6 12. Be3 O-O-O 13. Bxc5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ros-rare"]
+[Id "ros-b6"]
+[Line "The hidden bishop"]
+[Plan "rossolimo"]
+
+{ Black wants the bishop on b7. Take on c6: only the d-pawn can take back. } 1. e4 c5 2. Nf3 Nc6 3. Bb5 b6 4.
+Bxc6 { Take before the bishop comes to b7 and protects the knight. } 4... dxc6 5. d3
+{ The known setup after the d-pawn takes. } 5... Bg4 6. h3 Bh5 7. Nbd2
+{ The knight goes to c4 later and keeps f3 protected. } 7... e6 8. g4 Bg6 9. Qe2 Bd6 10. Nc4 Bc7 11. h4 h5
+12. Nfe5 Ne7 13. Bg5 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-classical"]
+[Line "The solid set-up"]
+[Plan "moscow"]
+
+{ Black trades bishops, takes back with the knight and builds a small wall. Your plan never changes: castle, rook to e1, then c3 and d4. }
+1. e4 c5 { Black fights for the centre from the side: the c-pawn watches d4. } 2. Nf3 d6
+{ A careful pawn. It stops you from pushing e5 later. } 3. Bb5+
+{ Check! Not the most aggressive move, but easy to play: the bishop trades itself, you castle at once and there is little for Black to attack. }
+3... Bd7 { The most popular answer. Black blocks the check and offers a trade. } 4. Bxd7+
+{ Take. Black's light-squared bishop is gone, so the light squares (d5, f5) will be easier for your knights. }
+4... Nxd7 { The knight takes back. The other way is with the queen. } 5. O-O
+{ King safe after only five moves. Now you can think about the centre. } 5... Ngf6 { Hits your pawn on e4. }
+6. Re1 { Protects e4 and puts the rook where it will be useful later. } 6... e6 7. c3
+{ The key pawn move of the whole course. After d4 you can take back on d4 with a pawn and own the centre. }
+7... Be7 8. d4 { There it is: two pawns side by side. } 8... cxd4 9. cxd4
+{ Always with the pawn, so that e4 and d4 stand together. } 9... d5
+{ Black hits back at once, before your centre gets too strong. } 10. e5
+{ Do not trade. The pawn on e5 takes space and chases the knight from f6. } 10... Ne4 11. Nbd2
+{ Asks the strong knight on e4 to leave. } 11... Nxd2 12. Bxd2 O-O 13. Re3
+{ The rook can swing to b3 or d3. You have more space, and Black's knight has to look for a good square. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-castle"]
+[Line "Black castles and waits"]
+[Plan "moscow"]
+
+{ Black leaves the centre alone and castles. Then you push e5 yourself, and c4 chases the knight. } 1. e4 c5
+2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Nxd7 5. O-O e6 { Only another move order. You do exactly the same. } 6. Re1
+Ngf6 7. c3 Be7 8. d4 O-O 9. e5
+{ Black did not touch the centre, so you go forward. The knight on f6 has to move. } 9... Nd5
+{ A nice square, but only for one move. } 10. c4 { The pawn chases it again. } 10... Nb4 11. exd6
+{ Open the position now, while the knight on b4 stands a bit lost. } 11... Bxd6 12. a3
+{ Asks the knight one more time. } 12... Nc6 13. dxc5
+{ Clears the centre. Do this before you develop the knight, otherwise Black takes on d4. } 13... Bxc5 14. Nc3
+{ All pieces come out easily. The game is roughly level, and your moves are easy to find. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-dragon"]
+[Line "The bishop to g7"]
+[Plan "moscow"]
+
+{ Black puts Black's bishop on g7 and aims at d4. You build the big centre before Black is ready, and then roll forward with e5. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Nxd7 5. O-O g6
+{ The bishop will go to g7 and look at d4. Nothing attacks e4 yet, so you can skip Re1 and build at once. }
+6. c3 { Makes a wall against the bishop that comes to g7. } 6... Bg7 7. d4
+{ You are quick enough: both centre pawns are up. } 7... cxd4 8. cxd4 Ngf6 { Hits e4. } 9. Nc3
+{ Protects e4 and develops. The c3 square is free because your c-pawn has gone to d4. } 9... O-O 10. h3
+{ A small useful move: no black piece can come to g4. } 10... a6 11. Re1 b5
+{ Black looks for play on the queen's side and forgets the centre. } 12. e5
+{ Now! The rook stands behind this pawn. } 12... dxe5 13. dxe5
+{ The knight on f6 is attacked. It cannot take on e5: Nxe5 trades there and wins a piece for you. After the knight goes back you have much more space. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-e5"]
+[Line "Black closes the centre with e5"]
+[Plan "moscow"]
+
+{ Black puts a pawn on e5 to stop your d4. You play it anyway, then lock the centre with d5 and enjoy the space. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Nxd7 5. O-O e5 $6
+{ Black stops e5 for ever, but the square d5 is now weak: no black pawn can ever guard it. } 6. c3
+{ You prepare d4 all the same. } 6... Ngf6 7. Re1 Be7 8. d4 { Your pawn attacks c5 and e5 at the same time. }
+8... O-O 9. d5
+{ Lock the centre. Black's bishop on e7 is stuck behind its own pawns, and you have more room everywhere. }
+9... Re8 10. a4 { Stops ...b5, the only way for Black to get some play. } 10... a6 11. c4
+{ Closes the door on the queen's side too. } 11... Bf8 12. Nc3
+{ A comfortable game. Next: bring your bishop out, then prepare b4 to open the queen's side, where you have more space. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-queen"]
+[Line "The queen takes back"]
+[Plan "moscow"]
+
+{ Black takes on d7 with the queen, so that the knight can go to c6. You use the same moves in the same order. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 { Now the knight keeps the good square c6. } 5. O-O
+{ Same as always. If the queen jumps to g4 and hits e4, just play Re1. } 5... Nc6 6. Re1
+{ Protect e4 first, then c3 and d4. } 6... Nf6 7. c3 e6 8. d4 cxd4 9. cxd4 d5 { The usual counter-strike. }
+10. e5 Ne4 11. Nbd2 { The same answer as against ...Nxd7: ask the knight on e4 to leave. } 11... Nxd2 12.
+Bxd2 Be7 13. a3
+{ Keeps a black knight away from b4. The position is close to equal, but your space makes it easier to play: next b4, or bring the rook to e3. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-queen-e5"]
+[Line "The queen and the wall"]
+[Plan "moscow"]
+
+{ Black puts a pawn on e5 behind the knight. Play c3 and d4 again. If Black trades everything on d4, your knight gets a dream square on f5. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. O-O Nc6 6. Re1 e5
+{ Holds the centre, but it leaves holes on d5 and f5. There is no light-squared bishop left to guard them. }
+7. c3 Nf6 8. d4 { Strike. } 8... cxd4 9. cxd4 exd4 { Black gives up Black's wall. } 10. Nxd4 Be7 $6 11. Nf5
+{ The knight attacks the bishop on e7 and the pawn on g7. This is why the bishop trade on move 4 was good for you: no black bishop can trade off your knight. }
+11... O-O 12. Nc3 { The second knight looks at d5. } 12... Rfe8 13. Bg5
+{ Every white piece is active, and the pawn on d6 is weak for the rest of the game. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-queen-g6"]
+[Line "The queen and the g7 bishop"]
+[Plan "moscow"]
+
+{ Black combines the queen on d7 with a bishop on g7. Build the centre, then push d5 when a knight stands on c6. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. O-O Nf6 6. Re1 g6 7. c3 Bg7 8. d4 O-O 9. h3
+{ Takes g4 away from the queen and the knight. } 9... cxd4 10. cxd4 Nc6 11. Nc3 Rac8 12. d5
+{ The knight on c6 is hit. Pushing this pawn with an attack on a knight is a good thing to look for in every line. }
+12... Ne5 13. Nxe5 { Trade. Black then has two pawns on the e-file. } 13... dxe5 14. Be3
+{ Attacks the pawn on a7. The pawn on d5 is strong and well protected. You are better. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-nd7"]
+[Line "The knight blocks"]
+[Plan "moscow"]
+
+{ Black blocks the check with a knight and keeps Black's bishop. When ...a6 comes, your bishop goes home to f1, and c3 and d4 follow. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7
+{ Black does not want a trade. But the knight stands in the way of their own bishop on c8. } 4. O-O Nf6 5.
+Re1 { Covers e4 and makes room on f1 for the bishop. } 5... a6 { Asks your bishop. } 6. Bf1
+{ It goes home. That is no loss of time: from here it is safe, and Black used a move for ...a6. } 6... e6 7.
+c3 Be7 8. d4 { The same big centre again. } 8... O-O 9. e5
+{ Black castled without fighting for the centre, so you push. } 9... Ne8 { A sad square. } 10. Bd3
+{ Now the bishop comes out again and looks at h7. } 10... b5 11. a4
+{ Attacks the pawn chain before it gets going. } 11... c4 12. Bc2 { Still aiming at h7. } 12... Bb7 13. Nbd2
+{ The knight goes to e4 or f1-g3. You play on the king's side, Black on the queen's side. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-nd7-a6"]
+[Line "The early question"]
+[Plan "moscow"]
+
+{ Black asks your bishop at once with ...a6. Trade it and open the centre with d4 before Black has any piece out. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Nd7 4. O-O a6
+{ Your bishop cannot go to f1 now, because the rook is still there. So take. } 5. Bxd7+
+{ Simple. Black gets two bishops, you get faster development. } 5... Bxd7 6. d4
+{ You already castled and Black has only one piece out: open the centre. } 6... cxd4 7. Qxd4
+{ The queen is safe here, because Black has no knight for c6 any more. } 7... e5
+{ Chases the queen but leaves a big hole on d5. } 8. Qd3 Nf6 9. Bg5
+{ Pins the knight. The plan is simple: remove the pieces that guard d5. } 9... Be7 10. Bxf6 Bxf6 11. Nc3 O-O
+12. Nd5 { The dream knight. No black pawn can ever chase it, and the bishop on f6 stares at its own pawn. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-blunder"]
+[Line "The queen blocks the check"]
+[Plan "moscow"]
+
+{ Black sometimes blocks the check with the queen. That simply loses her for a bishop. } 1. e4 c5 2. Nf3 d6
+3. Bb5+ Qd7 $4 { The queen is pinned to her king. She cannot run away. } 4. Bxd7+
+{ Take her. You win a queen for a bishop. } 4... Bxd7 5. d4
+{ When you are far ahead, open the centre, develop and trade pieces. } 5... cxd4 6. Qxd4 Nc6 7. Qd1
+{ Nothing fancy: the queen goes home, you castle next and win with the extra queen. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "mos"]
+[Id "mos-rossolimo"]
+[Line "The knight comes to c6"]
+[Plan "moscow"]
+
+{ Black blocks with the knight on c6. This is the same position as 2...Nc6 and then ...d6 in the Rossolimo chapters, so here you only learn the next move. }
+1. e4 c5 2. Nf3 d6 3. Bb5+ Nc6 { Now you are in the Rossolimo with ...d6. } 4. O-O
+{ Castle first, do not take yet. How it goes on is in the chapter "The solid pawn". } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-french-trade"]
+[Line "A French with a trade"]
+[Plan "e6"]
+
+{ Black trades on d4 and then plays ...d5. Push e5, and you are in the Advance French with one pair of pawns gone. }
+1. e4 c5 2. Nf3 e6 3. c3 Nc6 { Three games in ten. Black waits with ...d5. } 4. d4 { The big centre. } 4...
+cxd4 { Three out of four players trade at once. } 5. cxd4 d5 { The best move and the most common one. } 6. e5
+{ Push, as always against ...d5. This is the Advance French after ...cxd4. Go on as in your French course. If the bishop checks on b4, block with the knight on c3. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-french-late"]
+[Line "A French one move later"]
+[Plan "e6"]
+
+{ Black plays ...d5 without trading first. Push e5 and you are back in your French course. } 1. e4 c5 2. Nf3
+e6 3. c3 Nc6 4. d4 d5 5. e5
+{ Again exactly the Advance French. The rule is simple: when Black plays ...d5, you answer e5. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-nf6"]
+[Line "The knight attacks e4"]
+[Plan "e6"]
+
+{ Black attacks e4 with the knight. Protect it with yours, and when ...d5 comes, push e5 with a big space advantage. }
+1. e4 c5 2. Nf3 e6 3. c3 Nc6 4. d4 cxd4 5. cxd4 Nf6 6. Nc3
+{ Protects e4. Your pawns stand side by side in the middle and stay there. } 6... d5 7. e5
+{ Attacks the knight. } 7... Ne4 8. Bd3
+{ Attacks it again. If Black takes on c3, you take back towards the centre. } 8... Nxc3 9. bxc3
+{ Your centre is even stronger now, because c3 supports d4. } 9... Be7 10. O-O O-O 11. Re1
+{ The rook can later go to e3 and join the attack. } 11... b6 12. Qc2
+{ Queen and bishop on one line: they threaten to take on h7 with check. } 12... g6 $6
+{ Stops it, but makes holes around the king. } 13. Bh6
+{ The bishop sits in the hole and attacks the rook. You have a strong attack. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-pin"]
+[Line "The pawn that costs the king"]
+[Plan "e6"]
+
+{ Black checks on b4 and wins a pawn on c3. Then Black castles into the famous bishop sacrifice on h7. } 1.
+e4 c5 2. Nf3 e6 3. c3 Nc6 4. d4 cxd4 5. cxd4 Bb4+ { A check. Black wants to pin your knight and attack e4. }
+6. Nc3 { Block with the knight. } 6... Nf6 7. Bd3 { Protects e4 and gets ready to castle. } 7... d5 8. e5 Ne4
+{ The knight on c3 is attacked twice now. } 9. O-O
+{ Castle anyway! You offer the pawn on c3, because you will be faster. } 9... Nxc3 10. bxc3 Bxc3
+{ Black took the pawn, but their bishop is far away from Black's king. } 11. Rb1
+{ Out of the bishop's line, and onto an open file. } 11... O-O $4
+{ The natural move loses. With ...h6 Black could stop the sacrifice; then play Ba3, and Black's king cannot castle. }
+12. Bxh7+ $1
+{ The famous sacrifice, called the Greek gift. Remember what it needs: bishop to h7, knight to g5, queen to h5, and a pawn on e5 that keeps a defender away from f6. }
+12... Kxh7 13. Ng5+ $1 { Check. If the king goes to g6, play Qd3+ and later take the bishop on c3. } 13...
+Kg8 14. Qh5 { Threatens mate on h7. The best defence is to give the queen for the knight. } 14... Re8 $4
+{ Makes a hole for the king, but there is no time. } 15. Qxf7+ Kh8 16. Qh5+
+{ Back with check, and now the way out over f7 is open for you, not for Black. } 16... Kg8 17. Qh7+ Kf8 18.
+Qh8+ Ke7 19. Qxg7# { Mate. The knight on g5 and the pawn on e5 take away the last squares. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-pin-castle"]
+[Line "The bishop sacrifice on h7"]
+[Plan "e6"]
+
+{ Black pins, then castles too early. Push e5 to chase the knight from f6, and the sacrifice on h7 works. }
+1. e4 c5 2. Nf3 e6 3. c3 Nc6 4. d4 cxd4 5. cxd4 Bb4+ 6. Nc3 Nf6 7. Bd3 O-O $6
+{ The king walks to the side where your bishop is looking. } 8. e5 $1
+{ The guard of h7 must leave f6. If it goes back to e8, you can also sacrifice. } 8... Nd5 9. Bxh7+ $1
+{ Bishop takes, knight to g5, queen to h5. } 9... Kxh7 10. Ng5+ { Check. } 10... Kg8 11. Qh5
+{ Mate on h7 is the threat. The computer likes Qd3+ even more here, but this is the pattern to remember, and it wins too. If the knight goes back to f6, your pawn takes it. }
+11... Qxg5 { The only way to stop the mate: Black gives the queen. } 12. Bxg5
+{ You have a queen and Black has two small pieces for her. Your king is safe, Black's is not. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-d6"]
+[Line "The small wall"]
+[Plan "e6"]
+
+{ Black builds a low wall with ...d6 and ...e6. You put your pieces behind the big centre and break with d5. }
+1. e4 c5 2. Nf3 e6 3. c3 Nc6 4. d4 cxd4 5. cxd4 d6 { Solid but passive: you keep both centre pawns. } 6. Nc3
+{ The ideal square, free since the c-pawn left. } 6... Nf6 7. Bd3 { The bishop looks at the king's side. }
+7... Be7 8. O-O O-O 9. Re1 { Behind the pawn that wants to move. } 9... a6 10. h3
+{ Stops ...Bg4 and ...Ng4. With a strong centre you can afford quiet moves. } 10... b5 11. a3
+{ Keeps the pawn and the knight away from b4, where they would disturb you. } 11... Bb7 12. Bf4
+{ All pieces are out. Now there are two pushes in the air: e5 and d5. } 12... Rc8 13. d5
+{ The pawn attacks the knight on c6 and opens the middle, while all your pieces are ready. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-fianchetto"]
+[Line "The pawn that hits everything"]
+[Plan "e6"]
+
+{ After ...e6 and ...g6 the knight on c6 has no good square left. Push d5, take back, and push again. } 1. e4
+c5 2. Nf3 e6 3. c3 Nc6 4. d4 cxd4 5. cxd4 g6 $2
+{ The bishop cannot help in time. The same answer works against ...Nge7. } 6. d5 $1 { Attacks the knight. }
+6... exd5 7. exd5 { Attacks it again. This is why you want pawns side by side. } 7... Nce7 $2
+{ Now the second push wins a piece. Against ...Nb4 play a3, and the knight must go to the edge. } 8. d6 $1
+{ The pawn attacks the knight again. If it goes to c6 or f5, there is Qe2+ and Black must block with a piece on e7, where your pawn takes it. }
+8... Bg7 9. dxe7 Nxe7 10. Bc4 { You are a knight up. Now just develop. } 10... O-O 11. O-O d5 12. Bb3
+{ The bishop keeps an eye on d5. The rest is easy. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-nc6"]
+[Id "e6-kick"]
+[Line "Chasing the knight around"]
+[Plan "e6"]
+
+{ Black plays both knights out before trading. Your pawns chase them: e5, c4, d5 and d6, each with an attack. }
+1. e4 c5 2. Nf3 e6 3. c3 Nc6 4. d4 Nf6 $6 { Attacks e4, but your pawn is ready to move. } 5. e5
+{ Hits the knight. } 5... Nd5 6. c4 { And again. If it goes back to e7, d5 comes in the same way. } 6... Nb6
+$6 7. d5 $1 { Now the other knight is attacked. } 7... exd5 8. cxd5 Ne7 $4
+{ It looks safe. If Black takes on e5 instead, take back; after ...Qe7 protect your knight with Qe2 and you stay a piece up. }
+9. d6 { The knight has to move again, and Black's bishop and queen cannot come out. } 9... Nc6 10. Nc3
+{ The pawn on d6 cuts Black's position in two. You simply develop, Black cannot. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-d5"]
+[Id "e6-french"]
+[Line "Back to the French"]
+[Plan "e6"]
+
+{ Black plays ...e6 and ...d5. You push e5 and then d4, and you have the Advance French that you already know. }
+1. e4 c5 2. Nf3 e6 { A small move that prepares ...d5. } 3. c3
+{ No check on b5 here, because there is nothing to pin. You prepare d4 directly. } 3... d5
+{ The best answer: Black attacks e4. } 4. e5 { Push. Now d4 comes next and you have the French pawn chain. }
+4... Nc6 5. d4
+{ This is exactly the Advance French: the same position as after 1...e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3. Go on as in your French course: against ...Qb6 play a3, against ...Bd7 play Be2. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-d5"]
+[Id "e6-french-queen"]
+[Line "The French with the queen first"]
+[Plan "e6"]
+
+{ Black brings the queen to b6 before the knight. After d4 and ...Nc6 it is the French main line, and there you play a3. }
+1. e4 c5 2. Nf3 e6 3. c3 d5 4. e5 Qb6 { Aims at b2 and d4. The most common side step. } 5. d4
+{ You play it anyway. } 5... Nc6 { Three black pieces now look at d4. } 6. a3
+{ The French main line. The idea is b4, to win space and drive the pressure away. Your French course continues from here. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-d5"]
+[Id "e6-d4"]
+[Line "The pawn steps past"]
+[Plan "e6"]
+
+{ Black pushes the d-pawn past yours. Put your bishop on e4, trade it for the knight and give Black doubled pawns. }
+1. e4 c5 2. Nf3 e6 3. c3 d5 4. e5 d4 { Black wants to cramp you. But the pawn no longer guards e4. } 5. Bd3
+{ It looks strange in front of the d-pawn, but the bishop is only on its way to e4, the square Black gave you. }
+5... Nc6 6. O-O Nge7 { Black wants to win the pawn on e5 with ...Ng6. } 7. Be4 Ng6 { Two knights attack e5. }
+8. Bxc6+ { Take one attacker away. } 8... bxc6 { Now Black has doubled pawns on the c-file. } 9. d3
+{ Lets your bishop and knight out. Black cannot take on e5: the knight on g6 is its only attacker now, and your knight takes back. }
+9... Be7 10. c4
+{ Locks the centre. Black's bishop on c8 has nothing to do, and Black's c-pawns can never move again. } 10...
+O-O 11. Nbd2 f6 12. Re1
+{ Your pieces are all protecting e5. A slow game, about equal, with an easier plan for you. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-d5"]
+[Id "e6-c4"]
+[Line "The pawn runs to c4"]
+[Plan "e6"]
+
+{ Black pushes ...c4 to stop your d4. You play d4 anyway: the capture on the way gives you free development. }
+1. e4 c5 2. Nf3 e6 3. c3 d5 4. e5 c4 $6 { Black wants to stop d4 for ever. It does not work. } 5. d4
+{ If Black leaves it, you have the big centre and no pressure on it, because the c-pawn no longer attacks d4. Then b3 comes next. }
+5... cxd3 { Taking in passing (en passant). } 6. Bxd3
+{ You got a bishop out for free. Black has no piece out at all. } 6... Nc6 7. O-O Nge7 8. Bf4
+{ Protects e5, your most important pawn. } 8... Ng6 9. Bg3 { Keep this bishop: it holds e5. } 9... Be7 10.
+Re1 { One more guard for e5. } 10... O-O 11. Nbd2 Bd7 12. Nb3 { Heads for d4. } 12... a6 13. h4
+{ The attack starts: h5 will chase the knight that defends the king. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-d5"]
+[Id "e6-qb6"]
+[Line "Trading the bad bishop"]
+[Plan "e6"]
+
+{ Black wants to trade Black's bad bishop through d7 and b5. Let Black, and use the time to develop. } 1. e4
+c5 2. Nf3 e6 3. c3 d5 4. e5 Qb6 5. d4 Bd7
+{ The bishop wants to go to b5 and trade itself. On its home square it is locked in by its own pawns. } 6.
+Be2 { Develop calmly and get ready to castle. } 6... Bb5 7. Bxb5+ { Trade at once. } 7... Qxb5
+{ The queen stops you from castling for a moment: she looks at f1. } 8. Na3
+{ Hits the queen with a new piece. } 8... Qd7 9. Nc2
+{ The knight guards d4, the pawn that Black attacks in every French. } 9... cxd4 10. cxd4 Nc6 11. O-O Nge7
+12. Bd2
+{ Everything is protected and you have more space. Next: rook to e1, and look for play on the king's side. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-rest"]
+[Id "e6-kan"]
+[Line "The pawns on a6 and b5"]
+[Plan "e6"]
+
+{ Black plays on the side with ...a6 and ...b5. You take the whole centre, castle and push e5. } 1. e4 c5 2.
+Nf3 e6 3. c3 a6
+{ Prepares ...b5 and stops your pieces from using that square. But it does nothing against d4. } 4. d4
+{ You get the centre for free. } 4... cxd4 5. cxd4 b5 { The bishop will go to b7 and attack e4. } 6. Bd3
+{ Protects e4 in advance. } 6... Bb7 7. O-O Nf6 8. Re1 { A second guard for e4. } 8... Be7 9. Nc3 O-O 10. e5
+{ Chases the knight away from the king. } 10... Nd5 11. Nxd5 Bxd5 12. Be4
+{ Trade the good bishop on d5. It is Black's best piece. } 12... Bxe4 13. Rxe4
+{ The rook can go to g4 or h4 and attack the king. You are better. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-rest"]
+[Id "e6-kan-late"]
+[Line "The pawns run past"]
+[Plan "e6"]
+
+{ Black plays ...b5 and ...c4 without trading. Your centre is safe now, so play in the middle and against the king. }
+1. e4 c5 2. Nf3 e6 3. c3 a6 4. d4 b5 5. Bd3 { Protect e4 before the bishop comes to b7. } 5... Bb7 6. O-O c4
+{ Attacks your bishop, but takes the pressure off d4. That is a good trade for you. } 7. Bc2
+{ From here the bishop still guards e4 and looks at h7. } 7... Nf6 8. Re1 Be7 9. e5
+{ Chases the knight, and opens the bishop's road to h7. } 9... Nd5 10. Nbd2 { On the way to e4. } 10... O-O
+11. Ne4 { A great square, close to d6 and to the black king. Black is short of space. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-rest"]
+[Id "e6-kan-d5"]
+[Line "The poisoned pawn on d4"]
+[Plan "e6"]
+
+{ A French where Black spent a move on ...a6. Black takes the pawn on d4 with the queen and loses her to a check on b5. }
+1. e4 c5 2. Nf3 e6 3. c3 a6 4. d4 d5 5. e5 { Always push against ...d5. } 5... Nc6 6. Bd3
+{ Here the bishop may go to d3. Black used a move for ...a6, so you can be more active than in the normal French. }
+6... cxd4 7. cxd4 Qb6 { Two pieces attack d4. It looks as if the pawn is lost. } 8. Nc3
+{ You leave it there on purpose. If Black plays the careful ...Bd7 first, the trick is gone: then move the bishop to c2, so that your queen protects d4. }
+8... Nxd4 $4 9. Nxd4 Qxd4 $4 { Black has won a pawn, for one move. } 10. Bb5+ $1
+{ Check! The bishop steps off the d-file, and your queen attacks Black's queen. } 10... axb5 11. Qxd4
+{ You have won the queen for a bishop and a pawn. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-rest"]
+[Id "e6-kan-qc7"]
+[Line "The queen comes to c7"]
+[Plan "e6"]
+
+{ Black brings the queen to c7 and pins your knight. Black castles, and the sacrifice on h7 decides again. }
+1. e4 c5 2. Nf3 e6 3. c3 a6 4. d4 cxd4 5. cxd4 Qc7 { The queen looks at c3 and e5. } 6. Nc3 Bb4
+{ Pins your knight and attacks it twice with the queen. } 7. Bd2
+{ Solid: the knight is protected and the pin is over. } 7... Nf6 8. Bd3 O-O $4
+{ Into the same trap as in the lines with ...Nc6. } 9. e5 $1 { Chases the guard of h7. } 9... Nd5 $2 10.
+Bxh7+ $1 { Bishop, knight, queen: the same three moves. } 10... Kxh7 11. Ng5+
+{ Check. Now the queen needs only one move. } 11... Kg8 $2 12. Qh5
+{ Mate on h7 is coming and Black has nothing that stops it for long. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-rest"]
+[Id "e6-alapin-nf6"]
+[Line "The knight on d5"]
+[Plan "e6"]
+
+{ Black attacks e4 with the knight at once. Push e5, take the centre and play a3 so that the knight cannot jump to b4. }
+1. e4 c5 2. Nf3 e6 3. c3 Nf6 { Attacks e4 straight away. } 4. e5
+{ The answer is always the same: push and hit the knight. If it goes to e4, play d3 and it has no way back. }
+4... Nd5 5. d4 { Build the centre behind it. } 5... cxd4 6. cxd4 Nc6 7. a3
+{ A key little move. Without it a black knight comes to b4 and hunts your bishop. } 7... d6
+{ Black attacks the pawn on e5. } 8. Bd3 dxe5 9. dxe5 Qc7 { Now e5 is attacked twice. } 10. O-O
+{ Let Black take it. } 10... Nxe5 11. Nxe5 Qxe5 12. Bb5+ $1
+{ Check before anything else. Black must block, and Black's king loses the right to castle. } 12... Bd7 13.
+Bxd7+ Kxd7 14. Re1
+{ The rook hits the queen and the black king is stuck in the open centre. That is worth more than a pawn. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-rest"]
+[Id "e6-alapin-d6"]
+[Line "The double attack on c6"]
+[Plan "e6"]
+
+{ Black castles quickly and develops Black's knight to c6 without cover. Your queen attacks h7 and c6 at once. }
+1. e4 c5 2. Nf3 e6 3. c3 Nf6 4. e5 Nd5 5. d4 cxd4 6. cxd4 d6 { Black attacks your chain at once. } 7. a3
+{ The same useful move: no visitors on b4. } 7... Be7 8. Bd3 dxe5 9. dxe5 O-O 10. O-O Nc6 11. Re1
+{ Protects e5. } 11... b6 $6 { The knight on c6 loses its only guard. } 12. Qc2 $1
+{ One queen move, two targets: the pawn on h7 and the knight on c6. Protecting the knight with ...Bb7 costs Black the pawn on h7. }
+12... g6 $4 13. Qxc6 { A whole knight for nothing. Look for moves that attack two things. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e6-rest"]
+[Id "e6-small"]
+[Line "The rook in the corner"]
+[Plan "e6"]
+
+{ Black hides behind small pawns. When ...b6 is on the board, the long diagonal to the rook on a8 is open, and you use it. }
+1. e4 c5 2. Nf3 e6 3. c3 d6 { Very careful. You get the full centre. } 4. d4 cxd4 5. cxd4 Nf6 6. Nc3 Be7 7.
+Bd3 O-O 8. O-O b6 { The bishop wants to go to b7. For one move the diagonal to a8 is empty. } 9. e5 $1
+{ Strike at once, before the bishop is on b7. } 9... dxe5 10. dxe5 Nfd7 $4
+{ The knight has to move, but this square loses. After ...Nd5 trade there and you are only a little better. }
+11. Be4 { Attacks the rook on a8. It cannot run, and the bishop on c8 is locked in by its own knight. } 11...
+Nc6 12. Bxc6 { You have won a knight, and the rook is still attacked. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "g6"]
+[Id "g6-nc6"]
+[Line "The bishop looks at d4"]
+
+{ Black aims Black's bishop and knight at d4. Your pawn on d4 answers by stepping forward to d5 with an attack. }
+1. e4 c5 2. Nf3 g6 { The bishop goes to g7 and looks down the long line at d4 and b2. } 3. c3
+{ The best answer to that bishop: a pawn wall, and d4 comes next. } 3... Bg7 4. d4
+{ Black did nothing against it, so you take the centre. } 4... cxd4 5. cxd4
+{ Two pawns in the middle, and the c3 square is free for your knight. } 5... Nc6 { Attacks d4. } 6. Nc3 d6 7.
+h3 { Without ...Bg4 Black cannot put real pressure on d4. } 7... Nf6 8. d5 $1
+{ The right moment: the knight on c6 has to move. } 8... Ne5
+{ If you trade here, Black's bishop comes to life. There is something better. } 9. Nd4
+{ Step back! Now f4 is a threat: the pawn would chase the knight away. } 9... O-O 10. Be2
+{ Prepares castling. Be patient with f4. } 10... a6 11. O-O Qc7 12. f4
+{ Now it comes. The knight must retreat. } 12... Ned7 13. Be3
+{ You have much more space. Later push e5 or f5. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "g6"]
+[Id "g6-nc6-e6"]
+[Line "The hole on d6"]
+
+{ Black plays both ...g6 and ...e6. That leaves a hole on d6, and your d-pawn marches straight into it. } 1.
+e4 c5 2. Nf3 g6 3. c3 Nc6 { Another order, but the same plan for you. } 4. d4 cxd4 5. cxd4 Bg7 6. Nc3
+{ Protects e4 and gets ready for d5. } 6... e6 $6
+{ With pawns on e6 and g6, the dark squares d6 and f6 are weak. } 7. d5 { Attack the knight at once. } 7...
+exd5 8. exd5 { The pawn attacks again, and the e-file is open towards Black's king. } 8... Nce7 $2
+{ Blocks their own king in. ...Ne5 was better; then trade knights and push d6 anyway. } 9. d6 $1
+{ A pawn deep in the enemy camp. Black's queen's side cannot develop any more. } 9... Nc6 10. Nb5
+{ Threatens a check on c7 that wins the rook. } 10... Kf8 11. Bc4 { Aims at f7, next to the king. } 11... Nh6
+$2 12. O-O { Black's king is exposed and Black's bishop on c8 is locked in. You are winning. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "g6"]
+[Id "g6-d6"]
+[Line "The big centre against the dragon bishop"]
+
+{ Black develops quietly. You get the dream centre, put every piece behind it and only then move forward. }
+1. e4 c5 2. Nf3 g6 3. c3 Bg7 4. d4 cxd4 5. cxd4 d6 6. Nc3 Nf6 7. h3
+{ Keeps the bishop away from g4, so your knight on f3 can protect d4 in peace. } 7... O-O 8. Be3
+{ Another guard for d4. } 8... a6 9. Bd3 { And a guard for e4. } 9... b5 10. O-O Bb7 11. a3
+{ Stops ...b4, which would chase the knight that protects e4. } 11... Nbd7 12. Re1
+{ The dream position: both pawns are protected and all your pieces are out. The plan is e5, or d5 when it gains time. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "g6"]
+[Id "g6-e6"]
+[Line "Attack with the h-pawn"]
+
+{ Black blocks their own bishop and weakens the dark squares. Close the centre and run with the h-pawn. } 1.
+e4 c5 2. Nf3 g6 3. c3 Bg7 4. d4 cxd4 5. cxd4 e6 $6 { The bishop on g7 will soon bite on a wall. } 6. Nc3 Ne7
+7. Bd3 d5 8. e5
+{ Now the centre is closed and the g7 bishop sees nothing. A closed centre means: attack on the side. } 8...
+O-O 9. h4 $1
+{ You have not castled, so the rook on h1 already stands behind this pawn. The threat is h5 to open the file. }
+9... Nbc6 10. h5 Nf5 11. Bxf5 { Takes the defender. } 11... exf5 12. hxg6
+{ The h-file is open and your rook looks at the black king. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "g6"]
+[Id "g6-d5"]
+[Line "The late centre strike"]
+
+{ Black strikes with ...d5 after the trade on d4. Push e5: Black's bishop on g7 now looks at a pawn wall. }
+1. e4 c5 2. Nf3 g6 3. c3 Bg7 4. d4 cxd4 5. cxd4 d5 6. e5
+{ Do not take: Black's queen would get a good square. The pawn on e5 shuts the bishop on g7 out. } 6... Bg4
+{ Pins your knight, the guard of d4. } 7. Bb5+
+{ A check that disturbs Black. The bishop is also outside your pawn chain, where it is useful. } 7... Nc6 8.
+Bxc6+ { Weakens Black's pawns and removes an attacker of d4. } 8... bxc6 9. Nbd2
+{ Protects the knight on f3, so that your queen is free. } 9... e6 10. h3 { Asks the bishop. } 10... Bxf3 11.
+Nxf3 { You take back with the second knight and keep a healthy position. } 11... Ne7 12. O-O
+{ The pawns on c6 and a7 are weak. Bring a rook to the c-file. You are better. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "g6"]
+[Id "g6-early-d5"]
+[Line "The queen comes out too early"]
+
+{ Black strikes with ...d5 at once. Trade, play d4 and develop your pieces with attacks on the queen. } 1. e4
+c5 2. Nf3 g6 3. c3 d5 { Black does not wait for your centre. } 4. exd5
+{ Here you take, because the queen has to come out. } 4... Qxd5 5. d4 { You still get your pawn to d4. } 5...
+cxd4 6. cxd4 { One lonely pawn, but it gives you space and free lines for your pieces. } 6... Bg7 7. Nc3
+{ Hits the queen and wins time. } 7... Qa5 8. Bc4 { Aims at f7. } 8... Nf6 9. O-O O-O 10. Re1
+{ On the open file, looking at e7. } 10... Nc6 11. d5 { The pawn runs forward and attacks the knight. } 11...
+Ne5 $4 12. Nxe5 { It was not protected. A knight for free. } 12... Qc5 { Attacks your bishop. } 13. Bb3
+{ It moves away and still guards d5. You keep the extra piece. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "g6"]
+[Id "g6-nc6-d5"]
+[Line "The pawn on d5 with an attack"]
+
+{ Black plays ...Nc6 and then ...d5. Trade, hit the queen, then push the d-pawn against the knight. } 1. e4
+c5 2. Nf3 g6 3. c3 Nc6 4. d4 cxd4 5. cxd4 d5 $6
+{ Tries to stop your centre, but Black's pieces are not ready. } 6. exd5 Qxd5 7. Nc3 { Attack on the queen. }
+7... Qd8 8. d5 $1 { Attack on the knight. Two moves with tempo in a row. } 8... Nb8
+{ Back to where it started. ...Ne5 loses a knight: you just take it. } 9. Bb5+ { Check, one more piece out. }
+9... Bd7 10. Bxd7+ { Trade the only piece that Black has out. } 10... Nxd7 11. O-O
+{ Your king is safe. Black still needs three moves for that, and your d-pawn cuts Black's position in two. }
+11... Bg7 12. d6 $1
+{ Push again before Black castles. The pawn may not be ignored, and if ...exd6 comes, the rook gives check on e1. You are far ahead in development. }
+*
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side-a6"]
+[Id "side-okelly"]
+[Line "The waiting move"]
+
+{ The O'Kelly. Black makes a small waiting move, and you build the same big centre as always. } 1. e4 c5 2.
+Nf3 a6
+{ The O'Kelly Variation. Black hopes for the usual d4 at once, because then ...e5 gives Black easy play. So play c3 first. }
+3. c3 { The pawn on a6 does not help against this plan at all. } 3... Nc6 4. d4 cxd4 5. cxd4 d6 6. h3
+{ Keeps the bishop away from g4, where it would attack your centre. } 6... Nf6 7. Nc3 e6 8. Bd3
+{ The normal squares: knight on c3, bishop on d3, then castle. From here it is the same game as in the lines with ...e6. }
+8... Be7 9. O-O O-O 10. Re1 b5 11. a3 Bb7 12. Bf4 *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side-a6"]
+[Id "side-okelly-e6"]
+[Line "The pawn chases the knight"]
+
+{ Black trades on d4 and plays ...e6. Then the d-pawn chases the knight and wins a piece. } 1. e4 c5 2. Nf3
+a6 3. c3 Nc6 4. d4 cxd4 5. cxd4 e6 $6 { Gives you the trick. } 6. d5 $1 { Attacks the knight. } 6... exd5 7.
+exd5 { Again. } 7... Nce7 $2
+{ The check on b4 first was the better defence. Then block with the knight on c3 and stay on top. } 8. d6
+{ And again! If the knight goes back to c6, Qe2+ wins a piece in the same way as here. } 8... Nf5 9. Qe2+
+{ Check. Whatever Black puts on e7, your pawn takes it. } 9... Nge7 10. dxe7
+{ You are a knight up. Next: queen to c2 to let the bishop out, then castle. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side-a6"]
+[Id "side-okelly-transpose"]
+[Line "Two small pawns"]
+
+{ Black plays both ...a6 and ...e6. This is the same position as in the ...e6 chapter, so use the same moves. }
+1. e4 c5 2. Nf3 a6 3. c3 e6 { Now you are in the lines with ...e6. } 4. d4 cxd4 5. cxd4 d6 6. Nc3 Nf6 7. Bd3
+Be7 8. O-O O-O 9. Re1 b5 10. e5 $1 { Black has not finished Black's development, so open the centre now. }
+10... dxe5 11. dxe5 { The knight on f6 is attacked. } 11... Nfd7 12. Be4
+{ Attacks the rook on a8. Black must answer that, and you win time. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side-a6"]
+[Id "side-okelly-d5"]
+[Line "The O'Kelly centre strike"]
+
+{ Black plays ...d5 at once. Take, play d4 and develop. The move ...a6 did not help Black. } 1. e4 c5 2. Nf3
+a6 3. c3 d5 4. exd5 { Take here. After e5 the bishop would come to g4 and Black would be fine. } 4... Qxd5 5.
+d4 Nf6 6. Be2 { Simple development. Castling comes first. } 6... e6 7. O-O cxd4 8. cxd4 Be7 9. Nc3
+{ The knight attacks the queen and you win a move. } 9... Qd8 10. Bf4
+{ Pieces to active squares: that is the point of having the pawn on d4. } 10... O-O 11. Rc1
+{ The open c-file belongs to you. } 11... Nc6 12. Bd3
+{ Looks at h7. About equal, but you have the more active pieces. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side-a6"]
+[Id "side-okelly-d6"]
+[Line "The pin that forgets b7"]
+
+{ Black develops the bishop to g4 and leaves b7 alone. Your queen goes to b3 and takes the pawn. } 1. e4 c5
+2. Nf3 a6 3. c3 d6 4. d4 cxd4 5. cxd4 Nf6 6. Nc3 Bg4 $6 { When this bishop leaves c8, always look at b7. } 7.
+Qb3 $1 { Attacks b7 and steps out of the pin. } 7... Bxf3 $6 8. Qxb7
+{ Do not hurry to take back on f3. This pawn comes first, because you still win the bishop back: if it takes on e4, take it with the knight, not with the queen. }
+8... Nbd7 9. gxf3 { Now take. You are a pawn up, and the two bishops are strong in this open position. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-nf6"]
+[Line "The Nimzowitsch"]
+
+{ Black copies the Alekhine Defence and invites your e-pawn. Push it, trade on d5 and use your lead in development. }
+1. e4 c5 2. Nf3 Nf6 { The Nimzowitsch Variation: the knight provokes your pawn. } 3. e5
+{ Accept the invitation. } 3... Nd5 4. Nc3 { Challenges the knight at once. This is quicker than c3. } 4...
+e6 5. Nxd5 exd5 { Black's d-pawns are now doubled and need care. } 6. d4
+{ Opens the centre while you are ahead. } 6... Nc6 7. Be2 { Calm and good: castle first. } 7... d6 8. O-O
+dxe5 9. Nxe5 Nxe5 10. dxe5 { Black has a lonely pawn on d5, you have a strong one on e5. } 10... Be7 11. f4
+{ Supports e5 and prepares f5. } 11... O-O 12. f5
+{ Takes squares away from the bishop on c8 and starts the attack on the king. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-nf6-swap"]
+[Line "The knights go off"]
+
+{ Black trades knights on c3. Take back with the d-pawn: your bishops are free and you castle long. } 1. e4
+c5 2. Nf3 Nf6 3. e5 Nd5 4. Nc3 Nxc3 5. dxc3 { With the d-pawn! Both bishops and the queen are free at once. }
+5... Nc6 6. Bf4 { Protects e5. } 6... e6 7. Bd3 { Development with an eye on h7. } 7... Qc7 8. Qe2
+{ Protects e5 again and makes room to castle long. } 8... b6 9. O-O-O
+{ King safe and the rook is on the open d-file. } 9... Bb7 10. h4
+{ Black's king cannot castle short without meeting this attack. } 10... O-O-O 11. Rhe1
+{ All your pieces are placed well, and Black's d-pawn can hardly move. You are better. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-d5"]
+[Line "The queen goes home"]
+
+{ Black opens with ...d5 at once. Win time against Black's queen, trade queens and jump in with the knights. }
+1. e4 c5 2. Nf3 d5 $6 { Too early: Black's queen will be chased. } 3. exd5 Qxd5 4. Nc3
+{ Attack her with a new piece. } 4... Qd8 5. d4 { Open the centre: you have two pieces out, Black has none. }
+5... cxd4 6. Qxd4 { It is fine to trade queens when you are ahead in development. } 6... Qxd4 7. Nxd4
+{ Threatens Nb5 and then a fork on c7. } 7... a6 $2
+{ Stops the knight from going to b5, but there is a second road. } 8. Nd5 $1
+{ Threatens a check on c7 that wins the rook, and Nb6 too. } 8... Ra7 9. Be3
+{ Now every move of the knight on d4 opens an attack on the rook. Nb5 is one threat, Nb6 another. } 9... e6
+10. Nb6 { Attacks the bishop on c8, and the rook on a7 is boxed in. You are winning. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-d5-check"]
+[Line "The queen checks on e6"]
+
+{ The queen gives a check, and later she takes the pawn on b2. Then your knights catch her. } 1. e4 c5 2. Nf3
+d5 3. exd5 Qxd5 4. Nc3 Qe6+ $6 { A check, but the queen will be chased again. } 5. Be2 Nf6 6. d4
+{ Opens lines for all your pieces. } 6... cxd4 7. Nxd4 { Hits the queen. } 7... Qb6 8. Be3
+{ Now every move of the knight on d4 attacks the queen from behind. The pawn on b2 is bait. } 8... Qxb2 $4 9.
+Ndb5 $1 { Threatens a check on c7 and also Rb1, which traps the queen. } 9... Na6 10. Rb1
+{ She has no square left. Black loses the queen for a rook. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-d5-nf6"]
+[Line "The pawn stays yours"]
+
+{ Black does not take back on d5. Check on b5, trade bishops and hold the pawn with c4. } 1. e4 c5 2. Nf3 d5
+3. exd5 Nf6 $6 { Black wants to take with the knight. } 4. Bb5+
+{ A check first. It wins time to keep the pawn. } 4... Bd7 5. Bxd7+ Qxd7 6. c4
+{ The pawn on d5 is protected. You are a pawn up. } 6... e6 { Black tries to open the centre. } 7. Qe2
+{ Pins the pawn on e6: it may not take on d5, because it stands in front of its king. } 7... Be7 8. dxe6 Qxe6
+9. Qxe6 fxe6 10. d4 { Opens the game, and the pawn on e6 has no friends. } 10... cxd4 11. Nxd4
+{ Attacks e6. You are better in a simple position without queens. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-b6"]
+[Line "The bishop bait"]
+
+{ Black prepares ...Bb7. Here you may play d4 at once. If Black plays ...e6, a wild attack with both knights follows. }
+1. e4 c5 2. Nf3 b6 { The bishop wants to go to b7 and attack e4. } 3. d4
+{ Here you do not need c3. Black has no knight on c6, so nothing disturbs you after the trade. } 3... cxd4 4.
+Nxd4 Bb7 5. Nc3 { Protects e4. } 5... e6 $6 { A natural move, but it opens a road to d6. } 6. Ndb5 $1
+{ Threatens a check on d6. } 6... d6 7. Bf4 { Attacks d6 again. } 7... e5
+{ It looks as if the bishop must go. } 8. Nd5 $1
+{ It stays! The threat is a check on c7. If Black does not take, move the bishop back to e3 with a big advantage. }
+8... exf4 $4 9. Nbc7+ { Check. If the queen takes, your other knight takes her. } 9... Kd7 $4 10. Qg4+
+{ Check, and the king must walk into the open. } 10... Kc6 11. Bb5+
+{ Check again. Black gets mated in a few moves, whatever Black does. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-b6-d5"]
+[Line "The wedge"]
+
+{ Black leaves your pawn on d4 alone. Push it to d5, and later even to d6. } 1. e4 c5 2. Nf3 b6 3. d4 Bb7 $6
+{ Attacks e4 and allows your next move. } 4. d5 { Shuts the bishop on b7 out of the game. } 4... e6 5. Nc3
+{ Protects both pawns. } 5... exd5 6. exd5 Nf6 $2 { Attacks d5, but walks into it. } 7. d6 $1
+{ The pawn cannot be taken: after ...Bxd6 your queen just takes the bishop. } 7... Nc6 8. Qe2+
+{ Check. Black must put something on e7. } 8... Be7 9. dxe7
+{ You win the bishop for a pawn. Next: Bg5 or Be3, and castle. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-e5"]
+[Line "The free pawn"]
+
+{ Black defends nothing and gives you the pawn on e5. Take it, give the check and trade pieces. } 1. e4 c5 2.
+Nf3 e5 $2 { It looks like a normal ...e5, but no knight on c6 protects the pawn. } 3. Nxe5 { Just take it. }
+3... d6 { Chases the knight. } 4. Bb5+ $1
+{ A check before the knight moves. That is much better than going back at once. } 4... Nd7 5. Nxd7
+{ You are a pawn up, so trades help you. } 5... Bxd7 6. Bxd7+ Qxd7 7. O-O
+{ A healthy extra pawn and a safe king. } 7... Nf6 8. d3 Be7 9. Nc3
+{ The knight has a fine square waiting on d5. } 9... O-O 10. Bf4
+{ Attacks d6. Develop, trade more pieces and win the endgame with the extra pawn. } *
+
+[Event "Against the Sicilian course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-e5-qe7"]
+[Line "The queen on the wrong file"]
+
+{ Black wins the pawn back with the queen, but she stays in front of her own king. The rook and the bishop punish it. }
+1. e4 c5 2. Nf3 e5 $2 3. Nxe5 Qe7 { Attacks your knight, and then the pawn on e4. } 4. Nf3
+{ Go back calmly. Black may take on e4. } 4... Qxe4+ 5. Be2 { Block the check and prepare to castle. } 5...
+d5 6. O-O { Now the rook comes to e1 and looks at the queen. } 6... Nf6 7. Re1 Be7 $4
+{ Blocks the wrong thing. The queen had to run. } 8. Bb5+ $1
+{ The bishop moves away with check, and the rook attacks the queen. She is lost. } 8... Kf8 9. Rxe4
+{ Queen for a rook. The rule: do not leave your queen on the same open file as your king. } *

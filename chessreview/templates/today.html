@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% set page = "today" %}
+{% block title %}Today · Chess Review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='today.css') }}">{% endblock %}
+{% block main %}
+<main class="op-main" id="today"><h1 id="title">Today</h1><div id="engine-card" hidden></div><div id="body"><p class="muted">One moment…</p></div></main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='welcome.js') }}"></script>
+<script src="{{ url_for('static', filename='today.js') }}"></script>{% endblock %}

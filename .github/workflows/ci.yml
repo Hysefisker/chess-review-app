@@ -1,0 +1,145 @@
+# Tests the app, builds the downloads, and installs them the way a stranger would.
+# Every push: Linux, and Windows with the newest Python. Everything else (Mac minutes count ten times, Windows twice):
+# only on main, before a release, or when started by hand.
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:        # release.yml
+    inputs:
+      full:
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}-${{ github.workflow }}
+  cancel-in-progress: true
+
+env:
+  CHESS_REVIEW_NO_UPDATE_CHECK: "1"
+
+jobs:
+  plan:
+    # a pull request from this repository is already tested by its push
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      full: ${{ steps.plan.outputs.full }}
+      tests: ${{ steps.plan.outputs.tests }}
+    steps:
+      - id: plan
+        env:
+          FULL: ${{ inputs.full || github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main' }}
+        run: |
+          tests='{"os":"ubuntu-latest","python":"3.10"},{"os":"ubuntu-latest","python":"3.13"},{"os":"windows-latest","python":"3.13"}'
+          if [ "$FULL" = true ]; then
+            tests="$tests"',{"os":"windows-latest","python":"3.10"},{"os":"macos-latest","python":"3.10"},{"os":"macos-latest","python":"3.13"}'
+          fi
+          echo "full=$FULL" >> "$GITHUB_OUTPUT"
+          echo "tests=[$tests]" >> "$GITHUB_OUTPUT"
+
+  tests:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.tests) }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Stockfish, for the engine tests
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq stockfish
+          echo /usr/games >> "$GITHUB_PATH"
+      - run: python -m pip install -e ".[dev]"
+      - run: python -m pytest -q
+
+  live:
+    # do Chess.com and Lichess still answer the way the app expects? Never fails the run: they can be down
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -e .
+      - run: python tools/check_live.py
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: shellcheck install.sh packaging/*.sh
+      - run: python packaging/build.py --out dist --cache "$RUNNER_TEMP/downloads"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release
+          path: dist
+          compression-level: 0
+          retention-days: 5
+          if-no-files-found: error
+      - name: Install on Linux
+        run: sh packaging/test_unix.sh dist
+
+  windows:
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release
+          path: dist
+      - name: Install on Windows
+        shell: powershell       # Windows PowerShell 5.1, the one every Windows has
+        env:
+          CHESS_REVIEW_NO_UPDATE_CHECK: ""      # the test updates it
+        run: .\packaging\test_windows.ps1 dist
+
+  mac:
+    needs: [plan, build]
+    if: needs.plan.outputs.full == 'true'
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release
+          path: dist
+      - name: Install on a Mac
+        run: sh packaging/test_unix.sh dist

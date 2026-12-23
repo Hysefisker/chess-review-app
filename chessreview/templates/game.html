@@ -1,0 +1,66 @@
+{% extends "base.html" %}{% set page = "games" %}
+{% block title %}Game review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='review.css') }}">{% endblock %}
+{% block data %}data-game-id="{{ game_id }}" data-default-depth="{{ default_depth }}" data-human="{{ 1 if human_available else 0 }}"{% endblock %}
+{% block main %}
+<main class="op-main review">
+  <header class="op-head">
+    <div class="titles"><h1 id="title">Loading…</h1><span id="sub" class="op-sub"></span></div>
+    <div class="head-right">
+      <nav class="chips" id="tabs" aria-label="What to show" hidden>
+        <button class="chip" data-tab="points">Turning points</button><button class="chip" data-tab="moves">Every move</button><button class="chip" data-tab="lines">Engine lines</button>
+      </nav>
+      <details id="more"><summary class="chip">More</summary>
+        <div class="more-card op-card">
+          <div id="modes-box"><b>How strict</b><div id="review-modes" class="op-seg"></div><p id="mode-help" class="small muted"></p></div>
+          <label class="op-check" id="arrows-box"><input type="checkbox" id="arrows" checked> Arrows on the board</label>
+          <div class="btns"><button class="btn ghost sm" data-nav="flip">Flip the board</button><button class="btn ghost sm" id="again">Analyse again</button>
+            <a class="btn ghost sm" id="original" target="_blank" rel="noopener" hidden></a></div>
+          <div id="human-missing" hidden><p class="small muted">This game has no human view yet: how players at your rating would play each position.</p>
+            <button id="human-btn" class="btn ghost sm">Add human view</button> <span id="human-msg" class="small muted"></span></div>
+          <p class="small muted" id="players"></p>
+          <p class="small muted">Keys: ← → step or change turning point, Home and End, N and P your next and previous mistake, F flips the board, Esc leaves a line.
+            Accuracy says how close your moves came to the best ones. Every site counts it a little differently.</p>
+        </div>
+      </details>
+    </div>
+  </header>
+  <section id="ribbon-box" hidden>
+    <div id="ribbon" title="Click to go to that move"></div>
+    <div class="caption small muted"><span id="cap-course"></span><span id="cap-scale"></span></div>
+  </section>
+  <div class="cols">
+    <section class="boardcol">
+      <div class="boardrow">
+        <div class="op-evalbar" id="evalbar" hidden><div class="op-evalfill" id="evalfill"></div><span class="op-evalnum" id="evaltext"></span></div>
+        <div class="op-board" id="board"></div>
+      </div>
+      <div id="under" class="small"></div>
+      <div class="op-controls nav" id="nav">
+        <button data-nav="first" title="Start (Home)" aria-label="Start">⏮</button>
+        <button data-nav="prev" title="Back (←)" aria-label="Back">◀</button>
+        <button data-nav="next" title="Forward (→)" aria-label="Forward">▶</button>
+        <button data-nav="last" title="End (End)" aria-label="End">⏭</button>
+        <button data-nav="mistake" title="Your next mistake (N)">Next mistake</button>
+      </div>
+      <div id="variation-bar" hidden></div>
+    </section>
+    <section class="panel">
+      <div id="engine-card" hidden></div>
+      <div id="analyze-panel" class="op-card first" hidden>
+        <h2 id="analyze-title">Not analysed yet</h2>
+        <p class="muted" id="analyze-text">Stockfish, the free chess engine, finds the moves that decided the game and what you could have played. You can already play through the game.</p>
+        <div class="row"><button id="analyze-btn" class="btn">Analyse this game</button>
+          <label class="small muted">How deep <select id="depth"><option value="{{ default_depth - 5 }}">Quick</option><option value="{{ default_depth }}" selected>Normal</option><option value="{{ default_depth + 4 }}">Thorough</option></select></label></div>
+        <div class="progress" id="progress" hidden><div id="progress-fill"></div></div>
+        <p id="analyze-msg" class="small muted" role="status"></p>
+      </div>
+      <div id="panel"></div>
+      <div id="moves" class="op-card"></div>
+      <div id="course"></div>
+      <details id="summary" class="op-card"><summary><h3>Accuracy and counts</h3></summary><div id="summary-body"></div></details>
+    </section>
+  </div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='game.js') }}"></script>{% endblock %}

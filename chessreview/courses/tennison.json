@@ -1,0 +1,161 @@
+{
+ "order": 6,
+ "title": "Tennison Gambit",
+ "group": "extra",
+ "against": "1...d5",
+ "share": 10.5,
+ "picture": "e4 d5 Nf3 dxe4 Ng5",
+ "about": "The trick weapon against 1...d5: give a pawn, aim at f7, win fast games. The solid answer, 2.exd5, is in Part 5.",
+ "avoid": [
+  {
+   "chapter": "d4",
+   "moves": "2...d4",
+   "text": "pushes past"
+  },
+  {
+   "chapter": "declined",
+   "moves": "2...e6, 2...c6, 2...Nf6",
+   "text": "say no"
+  }
+ ],
+ "color": "white",
+ "start": "1.Nf3 d5 2.e4",
+ "intro": [
+  "The Tennison Gambit is 1.Nf3 d5 2.e4 (or 1.e4 d5 2.Nf3): White gives the e-pawn to get at f7 quickly. The f7 square is guarded only by the black king, and nearly every trick in this opening lands there.",
+  "Against best play it is a real gambit: Stockfish rates White about half a pawn to a pawn worse after 2...dxe4. In practice many natural Black moves lose at once.",
+  "You choose how to play it. The solid way is 3.Ng5 with 4.Bc4: the strongest moves, and still full of traps. The ICBM gambit is 3.Ng5 with 4.d3: the most famous trick, but Black is fine with 4...Bg4 or 4...exd3 and a calm move. The Ne5 trick is 3.Ne5: a surprise that can end in mate on move 7, and loses material if Black sees through it."
+ ],
+ "plans": {
+  "main": {
+   "title": "The solid way",
+   "move": "3.Ng5 and 4.Bc4",
+   "choice": null,
+   "map": "Nf3 d5 e4 dxe4 Ng5",
+   "names": {
+    "Nf6": "Black defends the pawn",
+    "Qd5": "The queen defends"
+   },
+   "tips": {
+    "Nf6": "You go 4.Bc4. Only 4...e6 holds.",
+    "Bf5": "4.Nc3, then win the pawn back.",
+    "f5": "4.Bc4 aims at f7.",
+    "e5": "4.Nxe4 and you are fine."
+   }
+  },
+  "icbm": {
+   "title": "The ICBM gambit",
+   "move": "3.Ng5 and 4.d3",
+   "choice": 6,
+   "map": "Nf3 d5 e4 dxe4 Ng5 Nf6 d3",
+   "names": {
+    "exd3": "Black takes the pawn"
+   },
+   "tips": {
+    "exd3": "What you hope for: the trap needs 5...h6 next.",
+    "h6": "Take on e4 and swap the queens: about equal."
+   }
+  },
+  "ne5": {
+   "title": "The Ne5 trick",
+   "move": "3.Ne5",
+   "choice": 4,
+   "map": "Nf3 d5 e4 dxe4 Ne5",
+   "names": {
+    "Nc6": "The knight attacks"
+   },
+   "tips": {
+    "Nc6": "What you hope for: 4.Qh5 and the Bf7 mate."
+   }
+  }
+ },
+ "basics": {
+  "intro": {
+   "show": 5,
+   "text": "Give a pawn, jump to g5, and aim everything at f7."
+  },
+  "old-trap": {
+   "show": 13,
+   "text": "The famous one: a bishop check pulls the king away and wins the queen."
+  },
+  "ne5-mate": {
+   "show": 13,
+   "text": "Offer the queen, and mate on move 7 if Black takes it."
+  },
+  "nf6-nc6": {
+   "show": 11,
+   "text": "Bishop takes f7, knight to e6, and the queen has nowhere to go."
+  },
+  "nf6-bf5": {
+   "show": 9,
+   "text": "The knight lands on f7 and hits queen and rook at once."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here: the basics",
+   "moves": "When everything goes right",
+   "intro": "Five short lessons to begin with: how the gambit works, its two famous tricks (the ICBM gambit and the Bf7 mate), and the two patterns that win most often, the queen trap and the knight fork. Learn these first. The other chapters show what to do when Black plays something else."
+  },
+  {
+   "id": "nf6",
+   "title": "Black defends well",
+   "moves": "3...Nf6 4.Bc4 e6",
+   "intro": "3...Nf6 keeps the extra pawn and develops. After 4.Bc4 the only good answer is 4...e6, and then White wins back the e4 pawn with Nc3."
+  },
+  {
+   "id": "nf6t",
+   "title": "Black slips up",
+   "moves": "3...Nf6 4.Bc4, not 4...e6",
+   "intro": "Almost every natural move other than 4...e6 loses here. The punishments are the ones from the basics: Bxf7+ followed by Ne6, or Nxf7 forking queen and rook."
+  },
+  {
+   "id": "e5",
+   "title": "Black gives the pawn back",
+   "moves": "3...e5",
+   "intro": "Black returns the pawn to develop fast and grab the centre. White takes on e4 and gets a normal position."
+  },
+  {
+   "id": "bf5",
+   "title": "The bishop defends",
+   "moves": "3...Bf5",
+   "intro": "Stockfish's choice for Black: the bishop guards e4. White develops with Nc3 and wins the pawn back or opens lines with d3."
+  },
+  {
+   "id": "f5",
+   "title": "A pawn defends",
+   "moves": "3...f5",
+   "intro": "3...f5 holds e4 but weakens the e6 square and the diagonal to the king. 4.Bc4 aims straight at it, and many replies lose on the spot."
+  },
+  {
+   "id": "other",
+   "title": "Other third moves",
+   "moves": "3...Nc6, 3...e6, 3...h6 and more",
+   "intro": "3...Nc6, 3...e6, 3...h6, 3...Qd5, 3...Qd4, 3...c6, 3...g6, 3...Bg4?, 3...Qd6, 3...f6, 3...Nh6, 3...e3 and 3...Bd7: what to do against each."
+  },
+  {
+   "id": "d4",
+   "title": "Black pushes past",
+   "moves": "2...d4",
+   "intro": "Black doesn't take the pawn and gains space instead. 3.c3 attacks the d4 pawn right away and gives White the better game."
+  },
+  {
+   "id": "declined",
+   "title": "Black says no",
+   "moves": "2...e6, 2...c6, 2...Nf6 and more",
+   "intro": "Black ignores the gambit. These positions are normal openings in which White is fine or better."
+  },
+  {
+   "id": "icbm",
+   "title": "When the ICBM doesn't work",
+   "moves": "3...Nf6 4.d3",
+   "intro": "The ICBM gambit (4.d3) needs Black to take on d3 and then play ...h6. This is what to do when that doesn't happen. The best answers leave you 0.7 to 1.4 pawns down, so know them before you play for the trick."
+  },
+  {
+   "id": "ne5",
+   "title": "When the Bf7 mate doesn't work",
+   "moves": "3.Ne5",
+   "intro": "What to do when Black doesn't fall for the Ne5 trick: one way to win, several calm answers, the refutation, and a safe version for you."
+  }
+ ]
+}

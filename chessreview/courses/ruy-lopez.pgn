@@ -1,0 +1,2028 @@
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-idea"]
+[Line "The idea of the Ruy Lopez"]
+[Drill "no"]
+
+{ The whole opening in one picture. Learn four things: castle early, support the centre with c3 and d3 (or d4), put the rook on e1, and bring the queen's knight round to g3. This game is only for looking at, not for drilling. }
+1. e4 { You take space in the centre and open the way for your bishop and your queen. } 1... e5 2. Nf3
+{ You develop a piece and attack the pawn on e5 at the same time. } 2... Nc6
+{ Black defends the pawn. Remember this knight: it is the only guard of e5, and it is what the whole opening is about. }
+3. Bb5
+{ The Ruy Lopez, also called the Spanish Opening. Your bishop bothers the guard of e5. You do not win the pawn at once, but Black has to think about it on every move, and you are ready to castle. }
+3... a6 4. Ba4 Nf6 5. O-O Be7 6. d3 b5 7. Bb3 d6 8. c3 O-O 9. Re1 h6
+{ A useful quiet move: Black keeps your pieces out of g5. } 10. Nbd2 Re8 11. Nf1 Bf8
+{ Black has set up solidly too. Now look at what your pieces are doing. } 12. Ng3
+{ The dream position. King safe, centre firmly supported by c3 and d3, rook on e1, bishop on b3 looking at f7, both knights near Black's king. Next you can play h3 and then d4, when you decide to open the game. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-pin"]
+[Line "The pinned knight on c6"]
+
+{ The trick you will use most often. When your bishop on b5, the knight on c6 and Black's king stand on one open line, that knight cannot move. So push a pawn at it. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 d6 $6
+{ This looks natural, but it opens the line from your bishop on b5 to Black's king. The knight on c6 is now pinned: it may not move. }
+5. d4
+{ You take the centre and attack the bishop on c5 with tempo. Tempo means that Black has to spend a move on the answer. }
+5... Bb6 $2 { The bishop walks out of the attack and Black forgets about the knight. } 6. d5 $1
+{ The pawn attacks a knight that is not allowed to move. You are winning a piece. } 6... a6
+{ Black attacks your bishop in return. It doesn't help. } 7. Ba4 { Keep the pin. The knight still hangs. }
+7... Nf6 8. dxc6
+{ A whole knight for one pawn. Remember the picture: bishop on b5, Black pawn on d6, then d4 and d5. } 8...
+O-O 9. Nbd2 Ng4 10. O-O *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-discovered"]
+[Line "The greedy Berlin player"]
+
+{ Black takes your e-pawn, then takes your bishop as well. The rook on the open e-file makes that greed very expensive. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 { The Berlin Defence. Black develops and attacks your pawn on e4. } 4. O-O
+{ You castle and let the pawn go. If Black takes it, your rook comes to e1, opposite Black's king. } 4...
+Nxe4 { Black accepts. } 5. Re1
+{ The rook attacks the knight, and behind it stand the pawn on e5 and the king on e8. You will get the pawn back with an easy game. }
+5... Nd6 { The best square for the knight: it attacks your bishop on b5. } 6. Nxe5 $1
+{ Ignore the attack on your bishop! You take back the pawn and hide a nasty threat: as soon as this knight moves away, your rook gives check. }
+6... Nxb5 $4 { Black takes the free bishop. It is not free. } 7. Nxc6+ $1
+{ The knight steps off the e-file, so the rook gives check. The knight itself attacks the queen on d8. Black can only deal with one of the two. }
+7... Be7 8. Nxd8
+{ You have won the queen. A check from a piece behind the one that moves is called a discovered check. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-tarrasch"]
+[Line "The Tarrasch trap"]
+
+{ A famous trap from the 1890s. Every Black move looks healthy, and still Black loses material. The key: your rook on e1 looks down the e-file at everything that lands on e4 and e7. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d6
+{ The Steinitz Defence. It guards e5 a second time, but it shuts in the bishop on f8 and pins the knight on c6 to the king. }
+4. d4 { Strike at once, while the knight on c6 is pinned. } 4... Bd7
+{ Black breaks the pin and keeps the pawn on e5. } 5. Nc3
+{ A simple developing move. It protects e4, and that is important for the threat that follows. } 5... Nf6 6.
+O-O { Safety first. Now your threat on e5 is getting real, because your king is no longer on the e-file. }
+6... Be7 7. Re1
+{ The rook protects e4 once more. That creates a real threat: take on c6 and then win the pawn on e5. } 7...
+O-O $2
+{ The most natural move in the world, and the mistake. Black had to give up the centre with ...exd4 first. }
+8. Bxc6 $1 { Remove the guard of e5. } 8... Bxc6 9. dxe5 dxe5 10. Qxd8
+{ Swap the queens so that Black's rook has to leave its place. } 10... Raxd8 11. Nxe5
+{ You have won a pawn. But can Black not win it back on e4? } 11... Bxe4
+{ It looks as if Black gets everything back. } 12. Nxe4 Nxe4 13. Nd3 $1
+{ The point. The knight on e4 is pinned against the bishop on e7: if it moves, your rook takes the bishop. Now f3 is coming to win it. }
+13... f5 14. f3 Bc5+ $6 { Black slips out of the pin with a check. It looks clever. } 15. Nxc5 Nxc5 16. Bg5
+{ Attack the rook. The bishop is heading for e7. } 16... Rd5 17. Be7
+{ Now the other rook is attacked, and so is the knight on c5. } 17... Re8 18. c4 $1
+{ The final touch. If the rook leaves d5, the knight on c5 falls. If Black takes on e7, you take on d5. You win at least a rook for a bishop. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-nd4-fork"]
+[Line "The bishop sacrifice on f7"]
+
+{ After 3...Nd4 Black's position is full of small holes. One careless developing move and you win a pawn and chase the king by force. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nd4
+{ Bird's Defence. The knight jumps away and attacks your bishop. Black hopes that you will be confused. } 4.
+Nxd4 { Take it. Black has to recapture with the pawn, so Black gets doubled pawns and has no piece in play. }
+4... exd4 5. O-O { Castle first. There is no hurry, Black has nothing to attack. } 5... Bc5 6. Bc4
+{ The bishop has nothing left to do on b5. On c4 it looks at f7, the weakest point in Black's camp. } 6...
+Ne7 $2 { A natural move that loses at once. The bishop on c5 has no protection, and that is what you use. }
+7. Bxf7+ $1 { Pull the king out. } 7... Kxf7 8. Qh5+
+{ Check, and on the same row the queen looks at the loose bishop on c5. } 8... g6 9. Qxc5
+{ You have your piece back, you are a pawn up, and Black's king can no longer castle. } 9... Nc6 10. Qd5+ *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-late-a6"]
+[Line "The question that comes too late"]
+
+{ Straight after 3.Bb5 the move ...a6 is good. One move later it often loses the pawn on e5. Learn the difference, it gives you many free pawns. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5
+{ The Classical Defence. The bishop goes to an active square, but the pawn on e5 still has only one guard. }
+4. c3 { You prepare d4, which will hit the bishop on c5. } 4... a6 $6
+{ One move too late. The pawn on e5 has only the knight on c6 to protect it. } 5. Bxc6 $1
+{ Take the guard away. After an immediate 3...a6 this wins nothing, because Black gets the pawn back with ...Qd4. Here your pawn on c3 covers d4, so that trick is gone. }
+5... dxc6 6. Nxe5 { A clean pawn. } 6... Bd6 { Black attacks your knight. } 7. Nf3
+{ Just step back. You are a pawn up and you only need to develop. Next comes d4. } 7... Nf6 $2
+{ Natural, and a second mistake. } 8. e5 $1
+{ A fork: one pawn attacks the bishop and the knight. Remember this little push. } 8... Bxe5 9. Nxe5
+{ You have won a piece for a pawn. Now bring your own pieces out calmly. } 9... O-O 10. d4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-centre-rolls"]
+[Line "The centre rolls over Black"]
+
+{ Against ...a6 you go back with the bishop, castle, and play c3 and d4. If Black swaps on d4, your two centre pawns start to run. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 Bc5 6. O-O Nf6 7. c3 O-O 8. d4 exd4 9. cxd4 Bb6 10. e5 Nd5 $4
+{ The knight looks active here, but nothing protects it: the pawn on d7 stands in the queen's way. } 11. Bxd5
+{ A free knight. The pawns on d4 and e5 have taken all the good squares away from Black. When you see ...Bc5, think of c3, d4 and e5. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-knight-tour"]
+[Line "The knight tour"]
+[Plan "a6"]
+
+{ The normal game against 3...a6, and the setup you will use again and again: castle, d3, c3, Re1, and then the knight from b1 walks to g3. Remember the reason: the centre is safe, so you have time to bring every piece towards Black's king. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 { The most common answer. Black asks your bishop to decide. } 4. Ba4
+{ Step back and keep the bishop. The knight on c6 still feels it, and the bishop will later go to b3 or c2. }
+4... Nf6 { Black develops and attacks your pawn on e4. } 5. O-O
+{ Castle first. If Black takes on e4, the open e-file will work for your rook, because Black's king is still in the middle. }
+5... b5 6. Bb3 { Now the bishop looks at f7, the weakest point next to Black's king. } 6... Be7
+{ Solid. Black wants to castle. } 7. d3
+{ This guards e4 once and for all. It also avoids long, sharp lines that Black may know better than you. }
+7... d6 8. c3
+{ A small move with two jobs: it gives your bishop a hiding place on c2, and it prepares d4 for later. } 8...
+O-O 9. Re1 { The rook backs up e4 and frees the f1 square for your knight. } 9... Na5
+{ Black wants to swap a knight for your good bishop. } 10. Bc2
+{ This is why you played c3. Keep the bishop: it will aim at h7 later. } 10... c5 11. Nbd2
+{ The tour starts: b1, d2, f1, g3. } 11... Qc7 12. Nf1 Nc6 13. Ng3
+{ The knight has arrived. From here it can jump to f5, close to Black's king. Next come h3, and then d4 when your pieces are ready. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-early-castle"]
+[Line "The free pawn on e5"]
+[Plan "a6"]
+
+{ Black castles too early and forgets the pawn on e5. Because you played d3, your own e4 pawn is safe, so you can simply take on c6 and then win the pawn. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7
+{ Black leaves out ...b5. Your bishop still attacks the knight on c6. Remember that. } 6. d3
+{ Now e4 is guarded, and that creates a real threat: take on c6, then take the pawn on e5. } 6... O-O $2
+{ Natural, but a mistake. Only the knight on c6 guards e5. } 7. Bxc6 $1
+{ Remove the guard. This is the one time you happily give up this bishop: you get a pawn for it. } 7... dxc6
+8. Nxe5 { A clean extra pawn. } 8... Qd4
+{ Black attacks the knight and hopes to win the pawn back on e4. But your pawn on d3 holds e4. } 9. Nf3
+{ Step back and hit the queen. You are a pawn up with a safe position. Next: Re1, h3 and Nc3. } 9... Qd8 10.
+Re1 c5 11. h3 Re8 12. Nc3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-solid-pin"]
+[Line "The harmless pin"]
+[Plan "a6"]
+
+{ Black pins your knight with ...Bg4. In the d3 setup this pin does not hurt, because you are in no hurry to play d4. Your knight tour chases the bishop away. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. d3 d6
+{ The careful move. Black protects e5, so taking on c6 no longer wins a pawn. } 7. c3 O-O 8. Re1 Bg4
+{ The pin looks annoying, but nothing is attacking the pinned knight a second time. } 9. Nbd2
+{ Carry on with the plan. This knight also protects f3. } 9... b5 10. Bb3 Na5 11. Bc2 c5 12. h3
+{ Now ask the bishop where it wants to go. } 12... Bh5 13. Nf1
+{ Next comes Ng3 with an attack on the bishop. If Black takes on f3, you have the two bishops and your queen is well placed there. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-failed-marshall"]
+[Line "The Marshall that does not work"]
+[Plan "a6"]
+
+{ Some players know the Marshall Attack, a famous pawn sacrifice with ...d5. Against your d3 setup it is just a lost pawn. Remember to put the rook on e1 first, before c3. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 Be7 7. d3 O-O
+{ Now ...b5 is in, so taking on c6 is no longer possible. } 8. Re1
+{ Rook first, c3 second. With the rook on e1 the break ...d5 does not work. } 8... d5 $6
+{ The Marshall idea. Black gives up e5 for an attack. } 9. exd5 Nxd5 10. Nxe5
+{ Take it. In the real Marshall you have already played c3, which weakens d3. Here there is no such hole. }
+10... Nxe5 11. Rxe5 { You have won a pawn. The rook also attacks the knight on d5. } 11... Nf6 12. Bg5
+{ Develop and put pressure on the knight on f6. Next comes Nd2, and your bishop on b3 keeps an eye on f7. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-bb7"]
+[Line "The bishop on b7"]
+[Plan "a6"]
+
+{ Black puts the bishop on b7 and looks at your e4 pawn. The pawn is protected well, so you keep going with the same setup. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 Be7 7. d3 d6 8. c3 O-O 9. Re1 Bb7
+{ The bishop looks at e4, but from b7 it no longer guards f5. That is a good square for your knight later. }
+10. Nbd2 Re8 11. Nf1 { The same road as always. Next stop: g3. } 11... Na5 12. Bc2 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-d6-pin"]
+[Line "The early pin"]
+[Plan "a6"]
+
+{ Black pins your knight early, before castling. Build your centre with c3, then carry on with the usual plan. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. Re1
+{ Guard e4 with a developing move. If Black plays ...b5, your bishop goes to b3 as always. } 6... Bg4
+{ Black pins the knight and dreams of ...Nd4. } 7. c3
+{ Stop ...Nd4. That jump is the only thing that makes this pin strong. } 7... Be7 8. d3
+{ Keep it simple. With e4 safe the pin does nothing. } 8... b5 9. Bb3 O-O 10. Nbd2 h6 11. h3 Bh5 12. Nf1 Re8
+13. Ng3
+{ The knight attacks the bishop and looks at f5. If Black swaps on f3, your queen takes back and points at the king. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-d6"]
+[Line "The quiet pawn move"]
+[Plan "a6"]
+
+{ Black plays ...d6 before developing the bishop. Guard e4 with the rook, then follow the usual plan: Nbd2, Nf1 and Ng3. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 d6
+{ Black protects e5 and now really attacks your pawn on e4. } 7. Re1 Be7 8. c3 O-O 9. d3
+{ Back in the setup you know. } 9... Na5 10. Bc2 c5 11. Nbd2 Nc6 12. Nf1 Re8 13. Ng3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-main"]
+[Id "a6-main-early-d5"]
+[Line "The rushed centre strike"]
+[Plan "a6"]
+
+{ Black pushes ...d5 before castling. Take the pawn, then open the centre while Black's king is still there. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 d5 $6
+{ Brave, but too early: Black's king is still in the middle and the e5 pawn is weak. } 7. exd5 Nxd5
+{ Now e5 has only one guard, the knight on c6. } 8. Nxe5 $1
+{ Take the pawn. The knight on d5 is attacked by your bishop, so Black has two worries at once. } 8... Nxe5
+9. Qe2 { A key move. You pin the knight on e5 to the king and will win it back. } 9... Be6 10. Qxe5
+{ Material is safely back, and you are a pawn up. } 10... Qd6 11. Re1 Qxe5 12. Rxe5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-back"]
+[Line "Back to familiar roads"]
+[Plan "a6"]
+
+{ Black plays ...b5 on move four. That changes little: your bishop goes to b3, you castle, and most games come back to the lines you know. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 { Black chases the bishop at once. } 5. Bb3
+{ The same square as always. } 5... Nf6 6. O-O
+{ Yes, castle here too. We are back in the main position, only by another road. } 6... Be7 7. d3 d6 8. c3 Bg4
+9. h3 { Here you can ask the question at once. } 9... Bh5 10. Re1 O-O 11. Nbd2
+{ The usual setup. The knight goes to f1 and g3, where it will also attack the bishop on h5. } 11... Na5 12.
+Bc2 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-bc5"]
+[Line "The bishop comes out first"]
+[Plan "a6"]
+
+{ Black plays ...b5 and ...Bc5 without attacking e4. Castle, then c3 and d4. } 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6
+4. Ba4 b5 5. Bb3 Bc5 { Black aims at f2 before bringing out the knight. } 6. O-O
+{ King safe first, as always. Even if Black now plays ...Nf6, you are back in lines you know. Then c3 and d4 will hit the bishop. }
+6... d6 7. c3 { The same recipe as in the other lines with ...Bc5. } 7... Bg4 8. h3
+{ Ask the bishop at once. } 8... Bh5 9. d4 { Hit the other bishop. } 9... Bb6 10. a4
+{ A useful extra: you attack b5, and the rook on a1 joins the game without moving. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-bc5-nf6"]
+[Line "Both bishops first"]
+[Plan "a6"]
+
+{ Black brings out both bishops and leaves the king in the middle. You build the big centre with c3 and d4, and your pawns chase Black's pieces. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 Bc5 6. O-O Bb7
+{ Black looks at e4, but neither the king nor the knight on g8 has moved. } 7. c3 Nf6 8. d4 $1
+{ Attack the bishop. The pawn on e4 is not your problem now, speed is. } 8... exd4 9. e5 $1
+{ Do not take back yet. First chase the knight. } 9... Ne4 10. Bd5 $1
+{ Now your bishop attacks the knight on e4, and the knight has hardly any safe squares. } 10... f5 11. exf6
+Nxf6 12. Bg5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-legal"]
+[Line "Legal's trap"]
+[Plan "a6"]
+
+{ Black pins your knight with ...Bg4 and keeps the bishop on h5. Then comes one of the most famous tricks in chess: the knight takes on e5 and lets the queen go. If Black takes the queen, you win it back and keep two extra pawns. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 d6 6. O-O Bg4
+{ A pin. But your bishop on b3 already looks at f7, and that makes a difference. } 7. h3 { Ask the bishop. }
+7... Bh5 $2 { It keeps the pin, and it loses. } 8. Nxe5 $1
+{ The pinned knight moves anyway! It is now your queen that attacks the bishop on h5. } 8... Bxd1 $2
+{ Greedy. } 9. Bxf7+ { Check. } 9... Ke7 10. Nxc6+
+{ Check again, and this knight also attacks the queen on d8. } 10... Kxf7 11. Nxd8+
+{ There is your queen back, with check. } 11... Rxd8 12. Rxd1
+{ Count: all the pieces are equal again, but you have won two pawns, and Black's king has lost its shelter. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-legal-declined"]
+[Line "Legal's trap, queen left alone"]
+[Plan "a6"]
+
+{ Black sees the trick and does not take your queen. You are still a pawn up with a strong attack. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 d6 6. O-O Bg4 7. h3 Bh5 $2 8. Nxe5 $1 dxe5 { The best defence. } 9.
+Qxh5
+{ You took a pawn and swapped a knight for the bishop. Now the queen and the bishop both aim at f7. That is a mate threat. }
+9... Qf6 10. Nc3 { The knight heads for d5, where it attacks the queen and the pawn on c7. } 10... Qg6 11.
+Qxg6 hxg6 12. Nd5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-swap-f3"]
+[Line "The mate threat on f7"]
+[Plan "a6"]
+
+{ Black swaps the bishop for your knight on f3. Your queen lands on a wonderful square and threatens mate at once. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 d6 6. O-O Bg4 7. h3 Bxf3 8. Qxf3
+{ You threaten mate on f7: queen and bishop work together. } 8... Nf6
+{ The natural defence. Watch out for the careless ...Nd4: it attacks your queen, but Qxf7 is mate. } 9. c3
+{ Take the d4 square away, so that Black's knight cannot attack your queen and bishop together. } 9... Na5
+10. Bc2 { Keep both bishops. In the long run they are often stronger than bishop and knight. } 10... c5 11.
+d3 Be7 12. Nd2 O-O 13. Rd1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-noahs-ark"]
+[Line "Noah's Ark: how to stay dry"]
+[Plan "a6"]
+
+{ Noah's Ark is an old trap for you, not for Black: the pawns on b5, c5 and c4 lock up your bishop on b3. It happens when your queen takes back on d4. The rule: take back on d4 with the knight. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 Na5 { Black goes for your bishop at once. } 6. O-O
+{ Let Black take it if they want. You are ahead in development. } 6... d6 7. d4
+{ Good here: Black has used many moves on pawns and on the knight. } 7... exd4 8. Nxd4 $1
+{ With the knight, not the queen! The queen on d4 invites ...c5, which attacks it. After that ...c4 shuts in your bishop. }
+8... c5 { Black tries the trap: ...c4 comes next. } 9. Bd5 $1
+{ Out of the net in time, with an attack on the rook on a8. } 9... Rb8 10. Nb3 $1
+{ The knight leaves with a question for the knight on a5. Your bishop is free and Black's king is still at home. }
+10... Nf6 11. Nxa5 { Swap off the knight that was hunting your bishop. } 11... Qxa5 12. Nc3
+{ Your bishop owns the board, and d6 is a weak pawn. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-noahs-ark-shown"]
+[Line "Noah's Ark: the trap itself"]
+[Plan "a6"]
+[Drill "no"]
+
+{ Only to look at: this is how White loses a bishop. The mistake is to play d4 too early and then take back with the queen. In your lines you castle first. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. d4
+{ Playable, but dangerous if you do not know the trap. That is why you castle first in this course. } 5... b5
+6. Bb3 Nxd4 7. Nxd4 exd4 8. Qxd4 $4 { The losing move. } 8... c5 { The queen is attacked and has to move. }
+9. Qd5 { This looks clever: it threatens mate on f7 and attacks the rook on a8. } 9... Be6
+{ Both threats are stopped, and the queen is attacked again. } 10. Qc6+ Bd7 11. Qd5 c4
+{ The door closes. The bishop on b3 has no square left. Black wins it for a pawn. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-bishop-swap"]
+[Line "The knight takes your bishop"]
+[Plan "a6"]
+
+{ Black spends three knight moves to win your bishop. You get an open a-file for the rook and a lead in development. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 Na5 6. O-O Nxb3 7. axb3
+{ Always take towards the centre. The rook on a1 now has an open file without having moved. } 7... d6 8. d4
+{ You are ready, Black is not. Open the centre. } 8... exd4 9. Nxd4
+{ Your knight stands well here and only the c-pawn can chase it. } 9... Bb7 10. Re1
+{ Protect e4 and put the rook opposite Black's king. } 10... g6 11. c4 b4 12. Bf4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-bb7"]
+[Line "Two bishops on the diagonals"]
+[Plan "a6"]
+
+{ Black plays ...Bb7 and ...Bc5 very early and forgets the king's side. Build the big centre with c3 and d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 Bb7 6. O-O Bc5 7. c3 { You know the recipe: d4 comes next. }
+7... d6 8. d4 exd4 9. cxd4 Bb6 10. Nc3
+{ Develop and guard e4. Your centre is strong and Black has not castled. } 10... Nf6 11. Bg5
+{ Pin the knight. Next you jump to d5 and attack it again. } 11... h6 12. Bxf6
+{ Swap, to win time for the knight. } 12... Qxf6 13. Nd5
+{ Attack the queen and the bishop on b6. Black still has not castled. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-h6"]
+[Line "The wasted pawn move"]
+[Plan "a6"]
+
+{ Many players push ...h6 because they fear Ng5. It costs time. Use it: castle and open the centre with d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 h6 $6 { A wasted move. Nothing was threatened on g5 yet. } 6.
+O-O { First the king. } 6... Nf6 7. d4 $1 { You are ahead in development, so open the centre straight away. }
+7... exd4 8. e5 { Push the knight away. } 8... Ne4 9. Bd5 $1
+{ Attack the knight again. The pawn on d4 can wait. } 9... Nc5 10. Nxd4 Bb7 11. Nc3 Nxd4 12. Bxb7 Nxb7 13.
+Qxd4 { Your queen stands in the centre, and the pawn on e5 keeps Black tied up. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-a5"]
+[Line "The pawn that chases the bishop"]
+[Plan "a6"]
+
+{ Black pushes the a-pawn to trap your bishop. The bishop has a fine square on d5, and Black has moved nothing but pawns. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 a5 $6 { The threat is ...a4, to trap the bishop on b3. } 6.
+O-O { You can allow it, because the bishop has a way out. } 6... a4 7. Bd5
+{ The way out. The bishop stands in the centre and attacks the knight on c6. } 7... Nf6 8. d4 $1
+{ Open the centre. Black has made five pawn moves and only two knight moves. } 8... exd4 9. Nxd4
+{ Every open line helps you now. } 9... Nxd5 10. exd5 Nxd4 11. Qxd4 Qf6 12. Qe3+ *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-early-b5"]
+[Id "a6-b5-nd4"]
+[Line "The fork on d5"]
+[Plan "a6"]
+
+{ Black jumps to d4 with the knight. You swap it and then strike: a bishop sacrifice on f7 and a queen check win the rook in the corner. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 Nd4 $2
+{ The same trick as in other openings, but here it fails. } 6. Nxd4 exd4 7. Bxf7+ $1
+{ Give the bishop for a moment. You get it back with interest. } 7... Kxf7 8. Qh5+
+{ Check first. The next check on d5 will be the fork. If the king goes to e7, check on e5 first and only then on d5. }
+8... g6 9. Qd5+ { Check, and the rook on a8 is attacked at the same time. } 9... Kg7 10. Qxa8
+{ You have won a rook and a pawn for a bishop. } 10... Nf6 11. d3
+{ Now be careful: Black wants to trap your queen in the corner. Protect e4, castle soon, and keep the way out over a7 in mind. }
+11... d5 12. e5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-main"]
+[Line "The big centre"]
+[Plan "a6"]
+
+{ Black's bishop goes to c5. Your answer is always the same: c3, then d4 with an attack on that bishop. If Black takes on d4, you get two strong pawns side by side. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 Bc5
+{ The most popular move at your level. The bishop is active here, but it can also be hit by a pawn. } 7. c3
+$1 { Prepare d4. When that pawn moves up, it attacks the bishop and you win time. } 7... d6 8. d4
+{ Here d4 is good at once, so there is no need for d3. } 8... exd4 9. cxd4
+{ Two pawns side by side on d4 and e4. They take squares away from all Black's pieces. } 9... Bb6 10. h3 $1
+{ One quiet move to keep your centre healthy: it stops ...Bg4, which would attack d4. } 10... O-O 11. Nc3
+{ Now every piece supports the centre. Watch for the push e5, which opens the game when Black is not ready. }
+11... h6 12. e5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-hold"]
+[Line "Holding the centre"]
+[Plan "a6"]
+
+{ Black does not take on d4 but keeps the pawn on e5. You keep the tension and develop behind your strong pawns. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 b5 5. Bb3 Bc5 6. O-O Nf6 7. c3 d6 8. d4 Bb6
+{ Black keeps e5 protected and waits. } 9. h3 { Again you stop the pin with ...Bg4. } 9... O-O 10. Be3
+{ Protect d4 once more and develop. } 10... Bb7 11. Nbd2
+{ Your centre stands firm. The rook goes to e1 next. } 11... exd4 12. cxd4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-castle"]
+[Line "The centre rolls"]
+[Plan "a6"]
+
+{ Black castles and allows c3, d4 and e5 with everything running with tempo, which means that each pawn move attacks a piece. This is a dream position for you. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Bc5 6. c3 b5 7. Bb3 O-O $6
+{ It looks normal, but Black does not have ...d6 in yet. That allows your e-pawn to run. } 8. d4
+{ Attack the bishop. } 8... exd4 9. cxd4 Bb6 10. e5 $1
+{ Now the knight must run too. Black has no pawn on d6 to stop you. } 10... Ne8 11. Bg5 $1
+{ Attack the queen. Black has no comfortable answer. } 11... Ne7 12. Nc3
+{ Bring the last knight. The threat is to go to d5 or e4, near Black's weak king. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-grab"]
+[Line "The pawn grab with the bishop on c5"]
+[Plan "a6"]
+
+{ Black takes on e4 while the bishop stands on c5. You hit that bishop with d4 and win time for the attack. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Bc5 5. O-O b5 6. Bb3 Nf6 7. c3 Nxe4 $6
+{ Black takes the pawn, but the king is still in the middle. } 8. d4
+{ Hit the bishop first. The knight on e4 will not run away: it is Black who must solve problems. } 8... exd4
+9. cxd4 { The bishop is still attacked. } 9... Be7 10. d5 $1 { Kick the knight away from c6, too. } 10... Na5
+11. Bc2
+{ Away from the knight on a5, and with an attack on the knight on e4. Black has not castled and the knight on a5 is far away. Next comes Re1. }
+11... Nf6 12. Re1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-early"]
+[Line "The bishop without ...b5"]
+[Plan "a6"]
+
+{ Black plays ...Bc5 straight away, without ...b5. The recipe does not change: c3, then d4. } 1. e4 e5 2. Nf3
+Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Bc5
+{ The Møller Defence. Black develops fast but leaves the bishop open to d4. } 6. c3
+{ The same plan. Now d4 is coming. } 6... O-O 7. d4 Ba7 { Black keeps the bishop on its long diagonal. } 8.
+Re1 { Protect e4 first. Your centre will stay strong. } 8... d6 9. h3
+{ You know this one already: no pin on g4. } 9... h6 10. Be3
+{ Support d4. All your pieces have a good square and you have more space. } 10... b5 11. Bc2 exd4 12. cxd4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-early-roll"]
+[Line "The centre rolls again"]
+[Plan "a6"]
+
+{ Black castles and then takes on d4. Once more your pawns run forward and push the pieces around. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Bc5 6. c3 O-O 7. d4 exd4 $2 { This gives you the centre for free. } 8.
+cxd4 Ba7 9. e5 $1 { Chase the knight. } 9... Ne8 10. d5 $1
+{ And chase the next one. The pawns do all the work. } 10... Ne7 11. d6 $1
+{ The pawn on d6 cuts Black's position in two. The bishop on c8 and the rook on a8 cannot get out. } 11...
+cxd6 12. exd6 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-early-grab"]
+[Line "Møller pawn grab"]
+[Plan "a6"]
+
+{ Black takes on e4 with the bishop on c5 and without ...b5. Play d4 and use the lost time. } 1. e4 e5 2. Nf3
+Nc6 3. Bb5 a6 4. Ba4 Bc5 5. O-O Nf6 6. c3 Nxe4 7. d4 { Always the same answer: attack the bishop. } 7... exd4
+8. cxd4 Ba7 9. d5 $1 { Now the knight on c6 has to move as well. } 9... Ne7 10. Bc2
+{ The bishop turns round and attacks the knight on e4. } 10... f5 11. Ng5 d6 12. Qh5+ *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-bc5"]
+[Id "a6-bc5-early-d6"]
+[Line "The pinned knight, after ...a6"]
+[Plan "a6"]
+
+{ Black plays ...d6 while your bishop still stands on a4. Then the knight on c6 is pinned to the king, so the push d5 can win it. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Bc5 5. O-O d6 6. c3 Nf6
+{ Now the knight on c6 cannot move, because your bishop on a4 looks at the king. } 7. d4
+{ Attack the bishop as usual. } 7... exd4 $2 8. cxd4 Ba7 9. d5 $1
+{ Attack the pinned knight. It cannot move away. } 9... b5 10. dxc6
+{ You take a knight, Black takes a bishop. That is even, but look at the pawns. } 10... bxa4 11. Qxa4
+{ You are a pawn up. The pawn on c6 is a thorn in Black's position and the pawn on a6 is weak. } 11... O-O
+12. Nc3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-open"]
+[Id "a6-open-main"]
+[Line "The Open Spanish"]
+[Plan "a6"]
+
+{ Black takes on e4. Do not hurry to win the pawn back: play d4 and open the centre. After Black's best moves you have a strong pawn on e5 and good pieces. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4
+{ The Open Spanish. Black takes the pawn, but does not really want to keep it. } 6. d4 $1
+{ Open the centre while Black's king is still there. You get the pawn back soon. } 6... b5
+{ Black's best: first chase the bishop. } 7. Bb3 d5
+{ Black protects the knight on e4 and blocks your bishop. } 8. dxe5
+{ You have your pawn back. The pawn on e5 takes the f6 square from Black's knight. } 8... Be6
+{ Protects d5, which your bishop and queen attack. } 9. c3
+{ You know this move: a home on c2 for the bishop. It also stops ...Nd4. } 9... Bc5 10. Nbd2
+{ Attack the strong knight on e4. } 10... O-O 11. Bc2
+{ The bishop joins in. Black's knight on e4 is under pressure, and h7 is behind it. } 11... Nxf2 12. Rxf2 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-open"]
+[Id "a6-open-riga"]
+[Line "The Riga trap"]
+[Plan "a6"]
+
+{ Black keeps grabbing pawns and hopes for a wild attack, the old Riga Variation. Remember three moves: rook to e1, knight takes c6, king to h1. Then the endgame is good for you. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 exd4
+{ Greedy: two pawns, but the king stays on an open file. } 7. Re1 { Pin the knight to the king. } 7... d5 8.
+Nxd4 { Now your knight and your bishop both attack c6. } 8... Bd6
+{ The trap. Black offers a knight and wants to take on h2. } 9. Nxc6 $1
+{ Take it. This is the right answer. } 9... Bxh2+ 10. Kh1 $1
+{ Into the corner. If you take the bishop, Black has a draw by checking with the queen. } 10... Qh4 11. Rxe4+
+$1 { Remove the attacker, with check. } 11... dxe4 12. Qd8+ $1
+{ The point. The queens come off and the attack is over. } 12... Qxd8 13. Nxd8+ Kxd8 14. Kxh2
+{ You have two pieces for a rook and two pawns. Bring the pieces out calmly: Be3, Nc3 and Rd1. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-open"]
+[Id "a6-open-be7-early"]
+[Line "The solid pawn grab"]
+[Plan "a6"]
+
+{ Black takes on e4 and then plays ...Be7 to castle quickly. The rook on e1 gets your pawn back. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Be7 { Sensible: Black gives the pawn back to castle. } 7.
+Re1 { Attack the knight. } 7... b5 8. Rxe4
+{ A small surprise. You let the bishop on a4 go, because you win a piece for it. } 8... d5 9. Nxe5 $1
+{ Do not move the rook. This hits the knight on c6. } 9... Nxe5 10. Rxe5 bxa4 11. Nc3
+{ Material is equal. Black's queenside pawns are broken and d5 is weak. } 11... O-O 12. Rxd5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-open"]
+[Id "a6-open-retreat"]
+[Line "The knight runs back"]
+[Plan "a6"]
+
+{ Black takes on e4 and then gets scared. After the retreat you have an open centre and a big lead in development. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 Nf6 $6 { Black loses two moves with this knight. }
+7. dxe5 { You have the pawn back and the knight is attacked again. } 7... Ne4 8. c4 $1
+{ Take the d5 square away and make room for your bishop on c2, where it will attack the knight again. } 8...
+Nc5 9. Nc3 { Develop. Black has moved one knight five times and you own the centre. } 9... Nxa4 10. Qxa4 Be7
+11. Bf4 O-O 12. Rad1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-open"]
+[Id "a6-open-b5-first"]
+[Line "The grab after ...b5"]
+[Plan "a6"]
+
+{ First ...b5, then the pawn grab. With your bishop already on b3, the rook move is strongest: both f7 and the e-file are open for you. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 Nxe4
+{ Your bishop already stands on b3. So this time you attack the knight at once. } 7. Re1
+{ Remember: the bishop on b3 means rook to e1. The bishop on a4 means pawn to d4. } 7... d5
+{ Black protects the knight. } 8. Nc3 $1
+{ A strong and surprising move. You attack the knight on e4 again and also the pawn on d5. } 8... Nxc3 9.
+dxc3 { Now the queen on d1 attacks d5 and the rook attacks e5. } 9... Be6 10. a4
+{ Attack the b5 pawn too. Black has problems everywhere and has not castled. } 10... b4 11. a5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-open"]
+[Id "a6-open-b5-nc5"]
+[Line "The grab, knight to c5"]
+[Plan "a6"]
+
+{ Black takes on e4 and then attacks your bishop with ...Nc5. The bishop jumps to d5, where it hits the knight on c6 and cannot be taken. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 Nxe4 7. Re1 Nc5 { Black attacks your bishop. } 8.
+Bd5 $1 { The bishop gets away with a threat: take on c6 and then on e5. } 8... Bb7 9. d4
+{ Win time against the knight. } 9... Ne6 10. dxe5
+{ The pawn is back. You have more space and Black has not castled yet. } 10... Be7 11. Nc3 O-O 12. a4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-open"]
+[Id "a6-open-b5-nf6"]
+[Line "The grab, knight goes home"]
+[Plan "a6"]
+
+{ Black takes on e4 and goes straight back. Take on e5: the open file and the bishop on b3 are too much for Black's king. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 Nxe4 7. Re1 Nf6 $2
+{ Safe for the knight, but not for the king. } 8. Nxe5 { You have the pawn back, and f7 is attacked twice. }
+8... Nxe5 9. d4 $1 { Do not take back with the rook yet. The knight on e5 is pinned and will not run away. }
+9... d6 10. dxe5 dxe5 11. Bxf7+ $1
+{ Only the king guards the queen on d8. If the king takes the bishop, your queen takes the queen. } 11... Ke7
+12. Qf3 { Your queen protects the bishop, and Black's king is stuck in the middle. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-steinitz-b5"]
+[Line "The solid Steinitz"]
+[Plan "a6"]
+
+{ Black plays ...d6 first, the Modern Steinitz Defence. It is solid but a little slow. Castle, and do not play d4 yet: that would allow the Noah's Ark trap. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 { Black protects e5. Now the knight on c6 is pinned to the king. } 5.
+O-O
+{ Castle first. Playing d4 at once allows ...b5 and Noah's Ark, the trap that locks up your bishop. If Black now plays ...Nf6, you are back in the normal game: Re1, c3 and d3. }
+5... b5 6. Bb3 Nf6 7. Re1 Na5
+{ Black goes for the bishop. You have not played c3, so there is no home on c2. } 8. d4 $1
+{ So let Black take the bishop and use the time to open the centre. } 8... Nxb3 9. axb3
+{ The a-file is open for your rook. } 9... Bb7 10. dxe5 { Open the centre before Black has castled. } 10...
+Nxe4 11. exd6 f5 12. dxc7 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-steinitz-fishing-pole"]
+[Line "The fishing pole"]
+[Plan "a6"]
+
+{ Black offers a bishop on g4. If you take it, the h-file opens against your king. Leave the bishop there and open the centre. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. O-O Bg4 { The pin. } 6. h3 h5 $5
+{ The hook. If you take the bishop now, Black takes back with the h-pawn and the rook on h8 looks at your king. }
+7. d4 $1 { Leave the bait. An attack on the wing is best met in the centre. } 7... b5 8. Bb3 Bxf3 9. Qxf3
+{ The bait is gone, and you threaten mate on f7. } 9... Qf6 10. Qd3
+{ Keep the queens on. Black can win the pawn on d4, but that costs time. } 10... Nxd4 11. a4 $1
+{ Open the a-file. The rook on a1 joins in, and the pawn on b5 is hard to hold. } 11... Rb8 12. axb5 axb5 13.
+Nc3 { Attack b5 again. Black's king is still in the middle. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-steinitz-pin"]
+[Line "Steinitz with the pin"]
+[Plan "a6"]
+
+{ Black pins your knight and goes back to h5. Build the centre with c3 and d4. } 1. e4 e5 2. Nf3 Nc6 3. Bb5
+a6 4. Ba4 d6 5. O-O Bg4 6. h3 Bh5 7. c3 { This gives the bishop c2 and prepares d4. } 7... Nf6 8. d4
+{ Good at once. If Black takes on e4, you can hit back in the centre. } 8... b5 9. Bc2
+{ Here c2 is the best square, because the bishop protects e4. } 9... Be7 10. d5 $1
+{ Close the centre and push the knight back. You have more space. } 10... Nb8 11. a4
+{ Attack the pawn chain on the queen's side, where Black is weak. } 11... Nbd7 12. Qe2 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-steinitz-bd7"]
+[Line "Steinitz with the bishop on d7"]
+[Plan "a6"]
+
+{ Black removes the pin with ...Bd7. Very solid, but passive. Take the centre with c3 and d4. } 1. e4 e5 2.
+Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. O-O Bd7 { Now the knight on c6 is no longer pinned. } 6. c3
+{ Prepare d4. You will take back with a pawn, so there is no Noah's Ark. } 6... b5 7. Bb3 Be7 8. d4
+{ You have more space, and Black has no active plan. } 8... Nf6 9. Re1 { Protect e4. } 9... O-O 10. Nbd2
+{ The knight tour again: f1, then g3. } 10... Re8 11. Nf1 h6 12. Ng3 Bf8 13. h3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-other-bc5"]
+[Line "The early bishop on c5"]
+[Plan "a6"]
+
+{ Black plays ...Bc5 on move four. As always against this bishop: castle, c3 and d4. } 1. e4 e5 2. Nf3 Nc6 3.
+Bb5 a6 4. Ba4 Bc5 { An active move, but the bishop will be a target. } 5. O-O Nge7
+{ Black avoids blocking the f-pawn. But this knight does not attack e4, so you have a free hand. } 6. c3 O-O
+7. d4 exd4 8. cxd4 { The big centre, for free. } 8... Ba7 9. d5 $1 { Push the knight to a worse square. }
+9... Na5 10. Bc2 { The knight on a5 is out of play. Your pieces will all look at Black's king. } 10... d6 11.
+b3 Bg4 12. h3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-other-nge7"]
+[Line "The Cozio setup"]
+[Plan "a6"]
+
+{ Black develops the king's knight to e7 and then to g6. It is solid but slow. Castle, then take the centre with c3 and d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nge7
+{ The knight keeps out of the way of the f-pawn, but it puts no pressure on e4. } 5. O-O b5 6. Bb3 Ng6
+{ Black guards e5 a second time. } 7. c3 { Prepare d4 and take back with a pawn. } 7... Be7 8. d4
+{ Nobody attacks e4, so you can take the whole centre. } 8... O-O 9. Re1
+{ Protect e4. You have more space, and Black's knights have no good squares to jump to. } 9... d6 10. h3 Bb7
+11. Nbd2 Re8 12. Nf1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-other-nge7-h6"]
+[Line "Cozio with a wasted move"]
+[Plan "a6"]
+
+{ Black plays ...h6 to stop Ng5. That gives you one more free move, so open the centre. } 1. e4 e5 2. Nf3 Nc6
+3. Bb5 a6 4. Ba4 Nge7 5. O-O b5 6. Bb3 h6
+{ Against Ng5. But now Black is a long way from castling: the bishop on f8 is still shut in. } 7. d4
+{ Open the centre. Nobody attacks e4. } 7... exd4 8. Nxd4
+{ If the knights are swapped, your queen lands in the centre with an attack on g7. } 8... Nxd4 9. Qxd4 Nc6
+10. Qc3 { A good square: from here the queen still looks at g7, and Black's knight cannot chase it easily. }
+10... b4 11. Qg3 Nd4 12. Re1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-other-nge7-d6"]
+[Line "Cozio with a locked bishop"]
+[Plan "a6"]
+
+{ Black plays both ...Nge7 and ...d6. Now the bishop on f8 is shut in. Take the centre with c3 and d4. } 1.
+e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nge7 5. O-O d6
+{ The bishop on f8 has no way out now, so Black will need ...Ng6 or ...g6 as well. } 6. c3
+{ You have time. Take back with a pawn on d4 later. } 6... Ng6 7. d4
+{ The full centre. Black has nothing against it. } 7... Be7 8. d5 $1
+{ Attack the knight on c6. It is pinned to the king, so Black must first play ...b5. } 8... b5 9. Bc2
+{ Your bishop is safe, and the knight on c6 must still move. You have much more space. } 9... Na5 10. a4 Bd7
+11. Na3 c5 12. dxc6 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-other-f5"]
+[Line "The Delayed Schliemann"]
+[Plan "a6"]
+
+{ Black attacks e4 with the f-pawn. It weakens the king. Answer in the centre with d4. } 1. e4 e5 2. Nf3 Nc6
+3. Bb5 a6 4. Ba4 f5 $6 { Wild. The king loses the pawn that protects it. } 5. d4 $1
+{ Answer an attack on the wing in the centre. } 5... fxe4 6. Nxe5
+{ The threat is Qh5 with check, because the f-pawn has gone. } 6... Nf6 7. O-O
+{ Now the king is safe, and you can open lines against Black's king. } 7... Be7 8. Nc3 O-O 9. Bg5 Na5 10.
+Bxf6 Bxf6 11. Nxe4 d6 12. Nxf6+ *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-other"]
+[Id "a6-other-be7"]
+[Line "The modest bishop"]
+[Plan "a6"]
+
+{ Black plays ...Be7 on move four and does not attack e4. You get c3 and d4 without any trouble. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Be7 5. O-O { Castle. Nothing is attacked, so there is no hurry. } 5... d6 6. c3
+Nf6 7. d4 { Here d4 is good at once, because c3 is ready. } 7... O-O 8. Re1
+{ Protect e4. You have a fine centre. } 8... exd4 9. cxd4 d5 10. exd5 Nb4 11. Nc3 Nbxd5 12. h3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-main"]
+[Line "The Exchange Variation"]
+[Plan "exchange"]
+
+{ Another way to play: take on c6 and give Black doubled pawns. The idea is simple. If all the pieces come off, your four pawns on the king's side make a passed pawn and Black's four pawns on the other side do not. Black gets the two bishops in return. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 { You give the bishop for the knight and damage Black's pawns. } 4...
+dxc6 { The best way to take back. It opens the road for Black's queen and bishop. } 5. O-O
+{ Now you really threaten to take on e5. If Black later wins the pawn back on e4 with the queen, your rook comes to e1 and pins it. }
+5... Bd6 { Protects e5. } 6. d4
+{ Swap your d-pawn. After that you have four pawns against three on the king's side. } 6... exd4 7. Qxd4
+{ The queen attacks g7. Exchanges suit you, so do not fear a queen swap. } 7... f6 8. Re1 { Prepare e5. }
+8... Ne7 9. e5 { Open the file while Black's king is still in the middle. } 9... fxe5 10. Nxe5 O-O 11. Nd2
+Be6 12. Ndf3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-early-nxe5"]
+[Line "Why not take on e5 at once?"]
+[Plan "exchange"]
+[Drill "no"]
+
+{ Only to look at: after the exchange the pawn on e5 looks free. It is not. Black's queen comes to d4 and wins the pawn back with a good game. Castle first. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. Nxe5 $6
+{ The most popular move at club level, and not a good one. } 5... Qd4 { A double attack on e5 and e4. } 6.
+Nf3 Qxe4+ { Check, and the pawn is back. } 7. Qe2 Qxe2+ 8. Kxe2
+{ You cannot castle any more, and Black has two bishops in an open position. That is why you castle first. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-early-pin"]
+[Line "The pin that comes too late"]
+[Plan "exchange"]
+
+{ Black plays ...Bd6 and answers d4 with a pin. Just take on e5 and then attack the pawn on b7. } 1. e4 e5 2.
+Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bd6 6. d4 Bg4 { Black pins the knight instead of taking on d4. } 7.
+dxe5 { Take it. } 7... Bxf3
+{ Black must swap first. If the bishop takes on e5 at once, you swap queens and win a piece. } 8. Qxf3 Bxe5
+9. Qb3 $1 { The point. You attack b7, and f7 is weak too. } 9... b5 10. Nd2
+{ Develop. Your next moves are Nf3 or f4, both against the bishop on e5. } 10... Nf6 11. Nf3 Qe7 12. Re1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-fishing-pole"]
+[Line "The fishing pole in the Exchange"]
+[Plan "exchange"]
+
+{ Black offers the bishop on g4 and hopes that you take it. Do not. Play d3, bring out your pieces, and take the bishop only when the h-file is harmless. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 { The pin. Black protects e5 in an indirect way. } 6.
+h3 { Ask the bishop. If it takes on f3, take back with your queen: you have no problems then. } 6... h5 $1
+{ The bait. The pawn protects the bishop, and behind it waits the rook on h8. } 7. d3 $1
+{ Leave the bishop alone. This opens your own bishop and protects e4. } 7... Qf6
+{ Black attacks f3 and wants to damage your king's side. } 8. Nbd2
+{ Protect the knight. If Black takes on f3, you take back with the knight or the queen. } 8... Ne7 9. Nc4
+{ A second attack on e5. Your own bishop can come out now, too. } 9... Bxf3 10. Qxf3
+{ Take back with the queen. A queen swap suits you. } 10... Qxf3 11. gxf3 Ng6 12. Be3
+{ A calm, level endgame. The attack on your king is over. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-bait-taken"]
+[Line "What happens if you take the bait"]
+[Plan "exchange"]
+[Drill "no"]
+
+{ Only to look at: White takes the bishop on g4 and is mated. Four short moves, worth remembering. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 6. h3 h5 7. hxg4 $2
+{ It wins a bishop, but it opens the h-file. } 7... hxg4 8. Nxe5 $4
+{ The knight is attacked and this looks natural, but it loses at once. } 8... Qh4
+{ Queen and rook on the h-file. Mate on h1 is threatened. } 9. f4 { Trying to make room for the king. } 9...
+g3 { The pawn takes away the last square. White cannot stop mate on h1. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-bh5"]
+[Line "The bishop drops back"]
+[Plan "exchange"]
+
+{ Black retreats to h5 instead of playing the fishing pole. Then you can break the pin with g4 and win the pawn on e5. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 6. h3 Bh5 $6 { Now the pin can be broken. } 7. g4 $1
+{ Usually you do not push pawns in front of your king. Here it wins a pawn. } 7... Bg6 8. Nxe5
+{ There it is. The pin has gone and e5 was hanging. } 8... Bd6 9. Nxg6
+{ Take the bishop. With one bishop less, Black's attack loses its strength. } 9... hxg6 10. Qf3
+{ The queen guards h3 and your king. } 10... Qd7 11. Nc3 f5 12. d4 O-O-O 13. Rd1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-nf6"]
+[Line "The forgotten pawn on e5"]
+[Plan "exchange"]
+
+{ Black attacks e4 and forgets to protect e5. Take it. If Black takes back on e4, the rook on e1 wins material. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Nf6 $2 { It attacks e4, but e5 is hanging. } 6. Nxe5
+{ Now it is safe, because you have castled. } 6... Nxe4 $2 { Black copies you. } 7. Re1 $1
+{ The rook attacks the knight. If the knight moves away, your own knight moves with a discovered check. }
+7... Bf5 8. d3 { The knight on e4 is attacked again and cannot run. } 8... Bc5 9. dxe4 Qxd1 10. Rxd1 Bxe4 11.
+Rd2 Bf5 12. Nd3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-f6"]
+[Line "The solid pawn on f6"]
+[Plan "exchange"]
+
+{ Black protects e5 with the f-pawn, which is a good answer. Open the centre with d4 and go for the endgame. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O f6 { The most solid defence of e5. } 6. d4 exd4 7. Nxd4
+{ You have your four against three on the king's side. } 7... c5 8. Nb3
+{ Step back. The queen swap is what you want. } 8... Qxd1 9. Rxd1
+{ Without queens your better pawns count more. Bring the pieces out: Nc3, Bf4 or Be3. } 9... Be6 10. Nc3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-bxc6"]
+[Line "The other recapture"]
+[Plan "exchange"]
+
+{ Black takes back with the b-pawn. This leaves Black behind in development. Open the centre with d4 at once. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 { Towards the centre, but Black's pieces stay at home. } 5. d4 $1
+{ Do not take on e5 yet. Open the centre while you are ahead. } 5... exd4 6. Qxd4
+{ The queen stands strongly here: Black has no knight on c6 to chase it. } 6... Nf6 7. Nc3
+{ Develop. Next comes Bg5, and you can castle on either side. } 7... Be7 8. Bg5 O-O 9. O-O-O
+{ Castle on the other side. The rook now stands behind your queen on the d-file. } 9... h6 10. Bh4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "a6-exchange"]
+[Id "a6-x-bxc6-pin"]
+[Line "The other recapture, with a pin"]
+[Plan "exchange"]
+
+{ Black takes with the b-pawn, protects e5 and then pins your knight. You simply win a pawn. } 1. e4 e5 2.
+Nf3 Nc6 3. Bb5 a6 4. Bxc6 bxc6 5. d4 d6 $6 { Black protects e5, but not well enough. } 6. dxe5
+{ Take. If Black takes back, you swap queens on d8 and then win the pawn on e5. } 6... Bg4 $2
+{ The most common reply: Black tries to use the pin. } 7. exd6 { Just take another one. } 7... cxd6 8. Nc3
+{ A clean pawn up. Next: h3, to ask the bishop. } 8... Nf6 9. h3 Be6 10. Nd4 Qd7 11. Bf4 Be7 12. Qf3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-main"]
+[Line "The Steinitz, main road"]
+
+{ The most common game after 3...d6. Black gives up the centre and gets a solid but narrow position. You have more space: develop, castle and keep your pieces active. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4 exd4 { Black gives up the centre pawn. It is the most popular choice. }
+5. Nxd4 { Now two of your pieces hit the pinned knight on c6. You threaten to win it. } 5... Bd7
+{ Nearly everybody plays this, and it is right: the pin is gone. } 6. Nc3
+{ Develop. Don't rush to swap pieces: Black has less room, and in a narrow position every swap helps Black. }
+6... Nf6 7. O-O Be7 8. Re1 O-O 9. Bxc6
+{ Now swap this bishop for the knight, so that Black gets a weakened pawn row. } 9... bxc6 10. Bf4
+{ All your pieces are out. Your plan: queen to d3 or f3, the other rook to d1, and push e5 when it opens lines for you. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-swap"]
+[Line "The big swap on d4"]
+
+{ The most common reply at your level. Black swaps everything on d4. You end up with your queen in the middle and nobody can chase her away. Then you castle long and attack. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4 exd4 5. Nxd4 Bd7 6. Nc3 Nxd4
+{ Black swaps the knights. Look carefully now: your bishop on b5 is attacked as well. } 7. Bxd7+ $1
+{ First the bishops, with check. Then you take on d4 with the queen. } 7... Qxd7 8. Qxd4
+{ Your queen stands proudly in the middle. No knight is left on c6 to chase her away. } 8... Nf6 9. Be3
+{ Get ready to castle on the queen's side. } 9... Be7 10. f3
+{ This protects e4 and prepares g4. The plan is clear: castle long and send the g- and h-pawns at Black's king. }
+10... O-O 11. O-O-O
+{ Now both of you attack on different sides, but your pieces stand much better. Next comes g4 and g5. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-late-a6"]
+[Line "The late question in the Steinitz"]
+
+{ Black asks your bishop a question when the bishop on d7 already covers the knight. Swap on c6. Black gets a broken pawn row and you are ahead in development. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4 exd4 5. Nxd4 Bd7 6. Nc3 a6 7. Bxc6
+{ Black has spent a move on ...a6, so take. You develop faster. } 7... bxc6 8. O-O Nf6 { Natural. } 9. Qf3
+{ The queen supports e5 and helps on the king's side. } 9... Be7 10. e5 $1
+{ Open the centre while Black's king is still in the middle. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-bd7-ex"]
+[Line "Black sees the trap"]
+
+{ Black covers the knight first and takes on d4 one move later. You are back on the main road, and you swap in the right order. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4 Bd7 5. Nc3 exd4
+{ Black gives up the centre in time. After you take back, it is the main road again. } 6. Nxd4 Nf6 7. O-O
+Nxd4 8. Bxd7+ { Again: first the bishops, with check. } 8... Qxd7 9. Qxd4
+{ You have more space and an easy game. } 9... Be7 10. Rd1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-trap-pawn"]
+[Line "The Tarrasch trap, pawn takes"]
+
+{ Black takes back with the pawn, so the bishop never reaches c6. The pawn on e5 falls anyway. } 1. e4 e5 2.
+Nf3 Nc6 3. Bb5 d6 4. d4 Bd7 5. Nc3 Nf6 6. O-O Be7 7. Re1 O-O $2 8. Bxc6 $1 bxc6 9. dxe5
+{ The pawn on e5 has lost its guard, and the knight on f6 is attacked. } 9... dxe5 10. Nxe5
+{ An extra pawn, and Black's pawns on c7 and c6 are weak as well. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-bd7-a6"]
+[Line "Taking twice on c6"]
+
+{ Black has both the bishop on d7 and the pawn on a6, but the pawn on e5 has lost its guard. Swap on c6 and take it. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4 Bd7 5. Nc3 a6 $6 { A wasted move. Black had to do something about e5. }
+6. Bxc6 Bxc6 7. dxe5 { You attack d6 and win a pawn. } 7... dxe5 $6 8. Qxd8+
+{ Black cannot keep e5 after this. } 8... Rxd8 9. Nxe5 { A pawn up, and the bishop on c6 is attacked too. }
+9... Bd7 10. Nd3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-a6-queens"]
+[Line "The queen swap that wins a pawn"]
+
+{ After 4...a6 you take on c6 and then on e5. If Black takes back, swap the queens: Black's king is dragged to d8 and the pawn on e5 falls. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4 a6 $2
+{ Often played, but bad here: the pawn on e5 is attacked twice, and its best guard is about to disappear. }
+5. Bxc6+ $1 { With check, so Black has no time for anything else. } 5... bxc6 6. dxe5 dxe5 $2 7. Qxd8+ Kxd8
+8. Nxe5
+{ A pawn up, and there is a double threat: the knight looks at f7 and at c6. The f7 capture would even fork king and rook. }
+8... Ke8 9. Bf4 { Develop with a second eye on c7. Black's king has lost the right to castle. } 9... Bd6 10.
+Nc3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-a6-pin"]
+[Line "The pin instead of the pawn"]
+
+{ Black does not take back on e5 but pins your knight. You just take the next pawn. } 1. e4 e5 2. Nf3 Nc6 3.
+Bb5 d6 4. d4 a6 $2 5. Bxc6+ $1 bxc6 6. dxe5 Bg4 7. exd6 Bxd6 8. h3 { Ask the bishop at once. } 8... Bxf3 9.
+Qxf3
+{ You are a pawn up and Black's pawns on the queen's side are broken. Castle and swap pieces when you can. }
+9... Ne7 10. O-O *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "steinitz"]
+[Id "steinitz-bg4"]
+[Line "Pin against pin"]
+
+{ Black pins your knight, but forgets that the knight on c6 is pinned much worse. Push the pawn. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 d6 4. d4 Bg4 $6
+{ Black pins your knight on f3. But the pin on c6 is stronger, because there the king stands behind. } 5. d5
+{ The knight may not move. Black has only one good answer. } 5... a6
+{ Attack the bishop: the only way not to lose a piece. } 6. Ba4 { Stay on the diagonal. } 6... b5 7. dxc6
+{ Take the knight. Black takes your bishop, but your pawn on c6 stays and is a bone in Black's throat. } 7...
+bxa4 8. c4 $1
+{ This keeps Black's pieces away from d5. Soon your queen comes to a4. Do not take on a4 at once: Black would swap on f3 and open up your king's side. }
+8... a3 9. Nxa3 Ne7 10. Qa4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-bc5"]
+[Line "The Berlin with bishop on c5"]
+
+{ The most common reply. Black copies your quick development. Your plan is always the same against this bishop: c3 and then d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Bc5 { Black develops the bishop and prepares to castle. } 5. c3
+{ You prepare d4. The pawn on e4 is not really hanging: if Black takes it, d4 comes with gain of time. } 5...
+O-O 6. d4 { Hit the bishop and take the centre. } 6... Bb6 { The best answer: Black keeps the pawn on e5. }
+7. Re1 { Protect e4. Now you really want to take on e5. } 7... d6 8. h3
+{ This stops the annoying pin ...Bg4. } 8... Bd7 9. Ba4 $1
+{ Step back first. The bishop on b5 had no protection, and Black was threatening ...Nxd4: you take the knight, and the bishop on d7 takes your bishop. }
+9... Re8 10. Bc2 { A fine home for the bishop. It protects e4 and looks at Black's king. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-bc5-roll"]
+[Line "The Berlin centre rolls"]
+
+{ Black swaps on d4. In practice this is what nearly everybody does, and it gives you a big centre. Push the e-pawn. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Bc5 5. c3 O-O 6. d4 exd4 $6
+{ Popular and weak: Black gives you two pawns side by side in the centre. } 7. cxd4 Bb6 8. e5 $1
+{ Hit the knight. It has no good square. } 8... Nd5 { The most active try. } 9. Bg5 $1
+{ Attack the queen, too. Black's knights have to run around. } 9... Nde7 $6 10. d5 $1
+{ Now the other knight. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-bc5-d6"]
+[Line "The pinned knight in the Berlin"]
+
+{ Black plays ...d6 before castling, and that pins the knight on c6. You know the trick: d4 and d5. } 1. e4
+e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Bc5 5. c3 d6 $6
+{ The same slip as in the first chapter: the line from b5 to e8 is open. } 6. d4 exd4
+{ Black swaps to win time. It does not solve the problem. } 7. cxd4 Bb6 8. d5 $1
+{ The pinned knight is attacked. } 8... a6 9. Ba4
+{ Keep the pin. their own bishop on b6 stops the pawn on b7 from chasing you. } 9... O-O
+{ Black gives up the knight and hopes for the pawn on e4. } 10. dxc6 bxc6 11. Bxc6
+{ You are a knight up, and now the rook in the corner is attacked as well. } 11... Rb8 12. Nc3
+{ Protect e4 and develop. The rest is easy. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-bc5-grab"]
+[Line "The Berlin pawn grab"]
+
+{ Black takes on e4 while the bishop stands on c5. You answer with d4 and then chase the knight on c6. You get the piece play, Black gets the headaches. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Bc5 5. c3 Nxe4
+{ Greedy, but playable if Black knows what to do. Most players don't. } 6. d4
+{ Attack the bishop and open the centre against the king. } 6... exd4 $6
+{ Usual, but it only opens lines for you. } 7. cxd4 Bb6 8. d5 $1
+{ Hit the knight on c6. The centre is wide open and Black's king is still there. } 8... Ne7 9. Qe2
+{ Attack the knight on e4 with the queen on the open file. } 9... f5 10. Nc3
+{ Every move develops a piece and asks a question. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-bc5-a6"]
+[Line "The late question in the Berlin"]
+
+{ With the bishop on c5 the move ...a6 comes too late again. Take on c6 and then the pawn on e5. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Bc5 5. c3 a6 $6 { The pawn on e5 still has only one guard. } 6. Bxc6 $1 dxc6 7.
+Nxe5 { A free pawn. The knight is safe, because your pawn on c3 keeps the queen out of d4. } 7... O-O 8. Re1
+{ Protect e4. Next comes d4 with an attack on the bishop. You are a pawn up with a healthy position. } 8...
+Re8 9. d4 Bd6 10. Bf4 { Protect the knight and develop. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-nd6"]
+[Line "The Berlin, best defence"]
+
+{ If Black knows the opening, you reach this calm position. You have a small, risk-free edge: your pieces come out more easily. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 Nd6 6. Nxe5 $1 Be7
+{ Correct: Black closes the e-file before doing anything else. } 7. Bf1
+{ The bishop slips back home. It is not passive: from here it can go to d3 later. } 7... Nxe5 8. Rxe5
+{ The rook is fine in the middle. It drops back to e1 when it is attacked. } 8... O-O 9. d4
+{ Take space. You are ready to bring out all your pieces. } 9... Bf6 10. Re1
+{ Back again. Black's knight on d6 is in the way of their own pawns. } 10... Re8 11. c3
+{ Solid. Now develop with Bf4 and Nd2. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-nd6-swap"]
+[Line "The Berlin, knights off"]
+
+{ Black swaps knights first. You take with the rook, with check, and get the same calm position. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 Nd6 6. Nxe5 $1 Nxe5 { Black gets rid of your dangerous knight. } 7.
+Rxe5+ { Take back with check. } 7... Be7 8. Bf1 { Save the bishop: the knight on d6 was attacking it. } 8...
+O-O 9. d4 Bf6 10. Re1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-nf6"]
+[Line "The knight goes home"]
+
+{ Black grabs the pawn and runs back to f6. Then the e-file is open and the king still stands on it. You win a piece if Black swaps knights. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 Nf6 $6
+{ A common retreat. But now nothing stands between your rook and the pawn on e5. } 6. Nxe5
+{ You have the pawn back, and discovered checks are in the air. } 6... Nxe5 $2
+{ It looks natural to swap. It loses a piece. } 7. d4 $1
+{ Not Rxe5+ at once! The knight on e5 is pinned to the king and cannot run away. The pawn will take it. }
+7... c6 { Black attacks your bishop in the meantime. } 8. dxe5 { You attack the other knight. } 8... cxb5 $2
+9. exf6+ { With check from the rook, because the pawn has left the e-file. You will be a piece up. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-d5"]
+[Line "The knight that is held by a pawn"]
+
+{ Black protects the knight with ...d5. It looks solid, but the knight on c6 is pinned now, and a small pawn move wins back the pawn with interest. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 d5 $2
+{ It opens the line from b5 to the king: the knight on c6 is pinned and no longer protects e5. } 6. d3 $1
+{ Chase the knight on e4 first. When it moves, the pawn on e5 falls. } 6... Nd6 $6 7. Nxe5
+{ Double trouble: the rook looks down the e-file, and the knight and the bishop both hit c6. } 7... Be7 $6 8.
+Bxc6+ $1 { Take with check, then the knight follows. } 8... bxc6 9. Nxc6
+{ The knight attacks the queen and the bishop on e7. You win material. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-f5"]
+[Line "The Berlin pawn chain"]
+
+{ Black holds the knight with ...f5. That leaves the king without protection. Kick the knight and take on e5. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 f5 $6 { Black opens up the king. } 6. d3
+{ The simple move: the knight must go, and then e5 falls. } 6... Nf6 7. Bxc6 $1 { First the guard of e5... }
+7... dxc6 8. Nxe5 { ... then the pawn. You have your pawn back and Black's king is still on the e-file. }
+8... Be7 9. Qe2
+{ Queen and rook line up on the e-file behind your knight. As soon as the knight jumps away, they attack the bishop on e7. }
+9... O-O $2 { It looks like safety, but it loses a pawn. } 10. Nxc6 $1
+{ The knight attacks queen and bishop, and the rook and queen look at e7 as well. } 10... bxc6 11. Qxe7
+{ You are a healthy pawn up, and Black's pawns are broken. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-ng5"]
+[Line "The knight on the edge"]
+
+{ The knight goes to g5 and offers a swap. Take it: the Black queen comes out too early and you gain time on her. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Nxe4 5. Re1 Ng5 $2 { Black wants to swap your best knight. } 6. Nxg5
+Qxg5 7. d4 $1 { A discovered attack: your bishop on c1 hits the queen, and the pawn hits e5. } 7... Qe7
+{ The queen has to move, and she blocks her own bishop. } 8. dxe5
+{ You have the pawn back with a big lead in development. } 8... Nd8 9. Nc3 Ne6 10. Bc4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-d6"]
+[Line "The Berlin Steinitz"]
+
+{ Black plays ...d6 on move four. Answer with d4, as always against ...d6. You land in positions you already know. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O d6 { The solid way, and the knight on c6 is pinned. } 5. d4
+{ The same strike as after 3...d6. } 5... exd4 6. Nxd4 Bd7 7. Nc3 { Now it is the Steinitz main road. } 7...
+Be7 8. Re1 O-O 9. Bxc6 bxc6 10. Bf4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-d6-a6"]
+[Line "The Berlin Steinitz, late question"]
+
+{ Again ...a6 comes at the wrong moment. Take on c6 with check and open the centre. } 1. e4 e5 2. Nf3 Nc6 3.
+Bb5 Nf6 4. O-O d6 5. d4 a6 $6 6. Bxc6+ $1
+{ With check, because the pawn on d6 has opened the line to the king. } 6... bxc6 7. dxe5
+{ You attack the knight on f6 and the pawn on d6. } 7... dxe5 $2 8. Qxd8+ Kxd8 9. Nxe5
+{ You are a pawn up, and f7 is hanging as well. } 9... Ke8 10. Nc3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-a6"]
+[Line "Too late for the Morphy Defence"]
+
+{ Black plays ...a6 after you have castled. Now the capture on c6 really wins the pawn on e5, because your rook can come to e1 at once. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O a6 $6
+{ One move too late. You have castled, and that changes everything. } 5. Bxc6 $1 dxc6 6. Nxe5 Nxe4 $2 7. Re1
+Nf6 $2 8. Nxc6+ $1
+{ A discovered check, and the knight attacks the queen. It is the same picture as in the first chapter. }
+8... Be7 9. Nxd8 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-a6-queen"]
+[Line "The queen fork that fails"]
+
+{ Black tries the old trick ...Qd4 to win back the pawn. With your king castled, it even loses the queen. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O a6 $6 5. Bxc6 $1 dxc6 6. Nxe5 Qd4
+{ It attacks the knight on e5 and the pawn on e4. In other lines this works. } 7. Nf3 $1
+{ Attack the queen. The pawn on e4 is poisoned. } 7... Qxe4 $4 8. Re1
+{ The queen is pinned to her king. She is lost. } 8... Qxe1+ 9. Qxe1+ Be6 10. d3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-be7"]
+[Line "The modest Berlin"]
+
+{ Black plays the quiet bishop move. Protect e4 with the rook, and look at once whether the pawn on e5 is still protected. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Be7 { Calm. Black wants to castle. } 5. Re1
+{ Now e4 is protected, so the threat to win the pawn on e5 is real. } 5... O-O $6
+{ The usual slip: Black forgets e5. } 6. Bxc6 $1 { Take the guard. } 6... dxc6 7. Nxe5 { A clean pawn. } 7...
+Nd7 8. Nf3 { Step back. Black has nothing to show for the pawn. } 8... Bc5 9. d4
+{ Take the centre with an attack on the bishop. } 9... Be7 10. h3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-be7-d6"]
+[Line "The modest Berlin, closed"]
+
+{ Black protects e5 in time. You build your centre with c3 and d4 and have more space. } 1. e4 e5 2. Nf3 Nc6
+3. Bb5 Nf6 4. O-O Be7 5. Re1 d6 { Good: e5 is safe. } 6. c3 { Prepare d4. } 6... O-O 7. d4
+{ A strong centre. } 7... Bd7 8. Bf1 $1
+{ Go home first. The bishop on b5 had no protection, and Black was threatening to take on d4 with the knight: your pawn takes back, and the bishop on d7 takes your bishop. }
+8... Re8 9. h3 a5 10. d5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-bd6"]
+[Line "The bishop in the way"]
+
+{ The bishop protects e5 but blocks their own d-pawn. Open the centre at once. If Black takes on d4, a pawn fork wins a piece. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Bd6 $6
+{ It guards e5, but Black's d-pawn cannot move now, and the bishop on c8 stays shut in. } 5. d4 $1
+{ Open the centre. The hidden point is the push e5. } 5... exd4 $2 6. e5 $1
+{ A fork: the pawn attacks the bishop and the knight at the same time. } 6... Nxe5
+{ Black gives up a piece for some pawns. } 7. Nxe5 { Take it. The knight still stands safely. } 7... O-O 8.
+Qxd4 { You have a piece for a pawn. } 8... Be7 9. Re1 c6 10. Bf1 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-d5-early"]
+[Line "The Berlin with an early d5"]
+
+{ Black attacks the centre before the king is safe. Take on e5: the knight on c6 is pinned and cannot take back. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O d5 $2 { It opens the diagonal from b5 to the king. } 5. Nxe5 $1
+{ The knight on c6 is pinned, so this pawn is free. } 5... Bd7 { Black breaks the pin. } 6. Nxd7
+{ Swap, and Black has to take back with the queen or the king. } 6... Qxd7 7. e5 $1
+{ Chase the knight. The knight on c6 is pinned again, now against the queen. } 7... Ng8 8. d4 f6 9. f4 O-O-O
+10. c3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "berlin"]
+[Id "berlin-ng4"]
+[Line "The Berlin fishing pole"]
+
+{ Black puts the knight on g4 as bait and hopes that you take it after ...h5. Don't bite. Take the centre instead. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Ng4 $6
+{ The knight leaves the centre. Black is dreaming of your king's side. } 5. h3 { Ask the knight. } 5... h5
+{ Black leaves the knight hanging. If you take it, the pawn takes back, the h-file opens for the rook on h8, and your king is in great danger. }
+6. d4 $1 { The right answer: leave the bait and open the centre. It also opens the way for your queen. } 6...
+exd4 7. Nxd4 { Now your queen attacks the knight on g4 as well. This time it really has to go. } 7... Nxd4 8.
+Qxd4 { The bait has failed. Your queen stands strongly in the middle. } 8... Nf6 $6 9. Nc3
+{ Develop. You are far ahead, and Black's king is still in the middle. } 9... c6 10. e5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-check"]
+[Line "The big centre, check on b4"]
+
+{ Black swaps on d4 and gives a check. You block with the knight and own the whole centre. } 1. e4 e5 2. Nf3
+Nc6 3. Bb5 Bc5 4. c3 d6 $6 5. d4 exd4 { The best way out: the bishop gets a check on b4. } 6. cxd4 Bb4+
+{ With this check Black gains time to save the bishop. } 7. Nc3
+{ Block and develop in one move. You have two proud pawns in the centre, and the threat d5 is there again. }
+7... Bd7 { Black breaks the pin. } 8. O-O { King to safety. Your centre gives you a clear advantage. } 8...
+Nge7 9. a3 { Ask the bishop to decide. } 9... Bxc3 10. bxc3
+{ Your centre is even stronger now, and you have both bishops. } 10... O-O 11. Bd3
+{ Point the bishop at the king. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-pin"]
+[Line "The pinned knight after the swap"]
+
+{ Black swaps on d4 and then goes back to b6. That misses the point: the knight on c6 is still pinned. } 1.
+e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 d6 $6 5. d4 exd4 6. cxd4 Bb6 $2
+{ It forgets the check on b4, and the knight. } 7. d5 $1 { Once more this pawn. The knight cannot move. }
+7... a6 8. Ba4 { Never let go of the pin. } 8... Ba5+
+{ The only trick: the bishop makes room for the b-pawn, with check. } 9. Nbd2 { Block and develop. } 9... b5
+10. dxc6 bxa4 11. Qxa4 { You are a pawn up, and the bishop on a5 is attacked. } 11... Bxd2+ 12. Bxd2
+{ You have the better pieces and an extra pawn on c6 that Black can hardly digest. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-nf6"]
+[Line "The Classical becomes a Berlin"]
+
+{ Black attacks e4 with the knight. Castle. It is now the same position as in the Berlin with the bishop on c5. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 Nf6 { Black attacks e4. } 5. O-O
+{ Castle: this is the same position as in the Berlin chapter. If Black takes on e4, you play d4. } 5... O-O
+6. d4 Bb6 7. Re1 exd4 8. cxd4 { You have the big centre. } 8... d6 9. h3 d5 10. e5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-a6-qg5"]
+[Line "The queen comes to g5"]
+
+{ The late ...a6 loses the pawn on e5, but Black has one trick: the queen attacks your knight and g2 at the same time. Castle, and you get everything back. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 a6 $6 5. Bxc6 $1 dxc6 6. Nxe5 Qg5
+{ A double attack on the knight on e5 and the pawn on g2. Stay calm. } 7. O-O $1
+{ Let the knight go. Black's queen lands on e5, and the bishop on c5 is loose. } 7... Qxe5 8. d4 $1
+{ A fork: the pawn hits the queen and the bishop. } 8... Qe7 9. dxc5
+{ You have the piece back and you are a pawn up. } 9... Qxc5 10. Be3
+{ Win more time on the queen. You are far ahead in development. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-nge7"]
+[Line "The knight on e7"]
+
+{ Black protects the knight on c6 a second time. Castle, play d4, and then chase the knight with d5. } 1. e4
+e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 Nge7 { Solid, but the bishop on c5 has lost its retreat to e7. } 5. O-O O-O 6.
+d4 { Attack the bishop and take the centre. } 6... exd4 7. cxd4 Bb6 8. d5 $1
+{ Now the knight on c6 has to go, and there is no good square. } 8... Nb8
+{ Back home. That tells you everything. } 9. d6 $1
+{ Lock Black in. The pawn cannot be held for ever, but Black loses a lot of time. } 9... cxd6 10. Nc3
+{ Develop. The knight jumps to d5 or attacks d6 soon. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-nge7-a6"]
+[Line "The knight on e7, late question"]
+
+{ Here the knight on e7 protects c6, so taking there wins nothing by force. You take anyway and gain time for d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 Nge7 5. O-O a6 6. Bxc6
+{ It keeps things simple: next comes d4 with an attack on the bishop. } 6... Nxc6 7. d4
+{ The centre comes with gain of time. } 7... exd4 8. cxd4 Ba7 9. d5 $1 { And the knight is hit again. } 9...
+Ne7 10. d6 $1 { You know this push by now: it shuts in Black's queen's side. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-nge7-d6"]
+[Line "The knight on e7, pinned friend"]
+
+{ Black plays ...d6 as well, and the knight on c6 is pinned. The pawns win a piece, as always. } 1. e4 e5 2.
+Nf3 Nc6 3. Bb5 Bc5 4. c3 Nge7 5. O-O d6 $2 { The line from b5 to the king is open again. } 6. d4 $1
+{ Hit the bishop first. } 6... Bb6 7. d5 $1 { The pinned knight falls. The knight on e7 can only take back. }
+7... a6 8. Ba4 { Keep the pin. } 8... O-O 9. dxc6 { A piece for a pawn. } 9... Nxc6 10. Bg5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "classical"]
+[Id "classical-queen"]
+[Line "The queen helps too early"]
+
+{ Black protects e5 with the queen, on f6 or e7. She stands in the way of her own pieces. Castle and prepare d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 Qf6 { The queen takes the best square from the knight on g8. } 5. O-O
+{ King first. Then d4 comes with even more force. } 5... Nge7 6. Re1
+{ Support e4, so that d4 is a real threat. } 6... a6 7. Ba4
+{ Here you go back: the knight on e7 protects c6, so there is no pawn to win. } 7... O-O 8. d4
+{ The centre and the bishop on c5 at once. } 8... Ba7 9. Bg5 Qd6 10. Nbd2 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "cozio"]
+[Id "cozio-legal"]
+[Line "Legal's mate in the Cozio"]
+
+{ The most common order: Black chases your bishop, then pins your knight. The pin is an illusion. If Black takes your queen, it is mate. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nge7
+{ The Cozio Defence. The second knight protects the first one, but it blocks the bishop on f8 and the queen. }
+4. O-O { Castle. Black does not threaten anything. } 4... a6 5. Ba4
+{ Go back: taking on c6 wins nothing here, because the other knight takes back and protects e5. } 5... b5 6.
+Bb3 { The bishop looks at f7. No Black knight stands on f6 to help the king. } 6... d6 7. c3
+{ Prepare d4 and make a safe home on c2 for the bishop. } 7... Bg4 $6
+{ Black pins your knight, but the bishop on g4 has no protection. } 8. h3 { Ask the bishop. } 8... Bh5 $2 9.
+Nxe5 $1 { The knight goes anyway, although your queen stands behind it! } 9... Bxd1 $4
+{ Black takes the queen and gets mated. } 10. Bxf7#
+{ Mate. The bishop gives check, the knight on e5 covers d7 and protects the bishop, and their own pieces block the king. }
+*
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "cozio"]
+[Id "cozio-legal-declined"]
+[Line "Legal's mate, queen left alone"]
+
+{ Black sees the mate and takes your knight. You take the bishop and have won a pawn, with a strong attack on f7. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nge7 4. O-O a6 5. Ba4 b5 6. Bb3 d6 7. c3 Bg4 $6 8. h3 Bh5 $2 9. Nxe5 $1 dxe5
+{ Wiser. Now your queen picks up the bishop. } 10. Qxh5
+{ You are a pawn up, and queen and bishop both hit f7. } 10... Ng6 11. Bd5
+{ Pin the other knight against the rook on a8 and keep an eye on f7. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "cozio"]
+[Id "cozio-ng6"]
+[Line "The Cozio, knight to g6"]
+
+{ Black brings the knight to g6 to free the bishop. Strike in the centre before Black is ready. } 1. e4 e5 2.
+Nf3 Nc6 3. Bb5 Nge7 4. O-O Ng6 { The knight makes room and protects e5. } 5. d4
+{ Open the centre while Black's king is still there. } 5... exd4 6. Nxd4
+{ Your knight stands well in the middle. } 6... Bc5 7. Nf5 $1
+{ It attacks g7. The knight on f5 is a strong attacking piece. } 7... O-O 8. Nc3 { Bring the next piece. }
+8... d6 9. Be3 { Offer to swap Black's only active piece. Your knight on f5 stays strong. } 9... Bxe3 10.
+Nxe3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "cozio"]
+[Id "cozio-g6"]
+[Line "The Cozio with the long diagonal"]
+
+{ Black puts the bishop on g7. Build your centre with c3 and d4: then the bishop bites on a wall. } 1. e4 e5
+2. Nf3 Nc6 3. Bb5 Nge7 4. O-O g6 { Black wants the bishop on g7. } 5. c3
+{ Prepare d4. The pawn on c3 also closes the bishop's diagonal. } 5... Bg7 6. d4 { The centre is yours. }
+6... exd4 7. cxd4 { Two pawns side by side. } 7... O-O 8. d5 { Push the knight away. } 8... Ne5
+{ Black swaps to get some room. } 9. Nxe5 Bxe5 10. Nc3 { You have more space. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "cozio"]
+[Id "cozio-d6"]
+[Line "The Cozio Steinitz"]
+
+{ With ...d6 the knight on c6 is pinned once more. Play d4 as always against ...d6. } 1. e4 e5 2. Nf3 Nc6 3.
+Bb5 Nge7 4. O-O d6 { Now the bishop on f8 is shut in twice. } 5. d4 { The same strike as in the Steinitz. }
+5... exd4 6. Nxd4 Bd7 7. Nc3 { Simple development. Black is short of room. } 7... Nxd4 8. Bxd7+
+{ First the bishops, with check. } 8... Qxd7 9. Qxd4 Nc6 10. Qd3
+{ The queen stays near the middle and supports your centre. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-c6-d5"]
+[Line "Bird's Defence, main road"]
+
+{ The most common way. Black attacks your bishop and then strikes in the centre. After the swap you give a check and Black has a weak pawn on d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 exd4 5. O-O c6 { It attacks your bishop. } 6. Bc4
+{ The bishop aims at f7. } 6... d5 7. exd5 { Take. The e-file opens, and Black's king stands on it. } 7...
+cxd5 8. Bb5+ { A useful check: Black has to block. } 8... Bd7 9. Re1+ { One more check on the open file. }
+9... Ne7 10. Bxd7+ { Swap when it helps you: Black's king stays in the middle a little longer. } 10... Qxd7
+11. d3 { Now the pawn on d4 is fixed and weak. Bring your knight to d2 and f3. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-c6-b5"]
+[Line "Bird's Defence, bishop chased"]
+
+{ Black chases your bishop with two pawn moves and has no piece in play. Keep the bishop on the f7 diagonal and open the game. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 exd4 5. O-O c6 6. Bc4 b5 $6
+{ More pawn moves, still no piece in play. } 7. Bb3 { The bishop stays on its best diagonal. } 7... Nf6 8. e5
+$1 { Chase the only piece that Black has developed. } 8... Nd5 9. Qf3
+{ The queen joins in against d5 and f7. } 9... Be7 10. Bxd5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-c6-nf6"]
+[Line "Bird's Defence, solid"]
+
+{ Black develops in a normal way. You do the same: rook to e1, d3, and later f4 or c3 against the pawn on d4. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 exd4 5. O-O c6 6. Bc4 Nf6 { Sensible development. } 7. Re1
+{ Protect e4 and look at the king on e8. } 7... d6 8. d3
+{ A quiet and strong set-up. Black's doubled d-pawns stay weak. } 8... Be7 9. h3
+{ This keeps the bishop and the knight out of g4. Then the knight goes to d2 and f3. } 9... Nd7 10. a4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-a6"]
+[Line "The fork after the bishop sacrifice"]
+
+{ Black chases your bishop with ...a6 and ...b5. The second step loses: the queen forks king and rook. } 1.
+e4 e5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 exd4 5. O-O a6 6. Bc4 { The best square: f7 is the target. } 6... b5 $2
+{ Very often played, and a losing mistake. } 7. Bxf7+ $1 { The sacrifice draws the king out. } 7... Kxf7 8.
+Qh5+ { Check. Black can only block or run. } 8... g6 9. Qd5+
+{ The point: king on f7 and rook on a8 are attacked together. } 9... Kg7 10. Qxa8
+{ You have won a rook and a pawn for a bishop. Bring your queen back in time and you win. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-bc5"]
+[Line "Bird's Defence, bishop on c5"]
+
+{ Black protects the pawn on d4 with the bishop. Play d3 and develop: Black's bishop bites on nothing. } 1.
+e4 e5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 exd4 5. O-O Bc5 6. Bc4 d6
+{ The careful move: now the bishop on c5 is protected and the sacrifice on f7 does not work. } 7. d3
+{ Open the way for your bishop on c1. } 7... Nf6 8. Bg5
+{ Pin the knight. The pawn on d4 hinders Black more than you. } 8... h6 9. Bh4 g5 10. Bg3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-bc5-block"]
+[Line "The sacrifice on f7, knight blocks"]
+
+{ The same sacrifice as in the first chapter, and Black finds the better block. You still win the bishop back. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 exd4 5. O-O Bc5 6. Bc4 Ne7 $2 7. Bxf7+ $1 Kxf7 8. Qh5+ Ng6
+{ The knight blocks the check. You could take on c5 already, but there is something even better. } 9. Qd5+ $1
+{ One more check first. The king has to step back, and then you take the bishop with check. } 9... Kf8 10.
+Qxc5+ { With check again. You are a pawn up and the king cannot castle. } 10... d6 11. Qxd4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-queen"]
+[Line "Bird's Defence, early queen"]
+
+{ The queen goes out alone. Attack her with normal developing moves. } 1. e4 e5 2. Nf3 Nc6 3. Bb5 Nd4 4. Nxd4
+exd4 5. O-O Qg5 { Black eyes your bishop on b5 and the king's side. } 6. Bc4
+{ Out of danger, and f7 is in sight. } 6... Nf6 7. d3 { The bishop on c1 opens up and attacks the queen. }
+7... Qh5 8. e5 $1 { Hit the knight. If the queens come off, you keep the initiative. } 8... Qxd1 9. Rxd1
+{ Your rook is already in play and the knight on f6 is attacked. } 9... Ng8 10. c3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-nf6"]
+[Line "Bird's Defence, knight kicked"]
+
+{ The knight comes to f6 and you push it at once. It lands on d5, where it is not safe either. } 1. e4 e5 2.
+Nf3 Nc6 3. Bb5 Nd4 4. Nxd4 exd4 5. O-O Nf6 { It attacks e4. } 6. e5 $1 { Kick it. } 6... Nd5 7. d3
+{ Cover c4 and open the bishop's way. The threat is Bc4 against the knight on d5. } 7... c6 8. Bc4
+{ Attack the knight. } 8... Nb6 9. Bb3
+{ Keep the good diagonal. Black has moved the same piece again and again. } 9... d6 10. exd6 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-qf6-bc5"]
+[Line "The early queen on f6"]
+
+{ Black protects e5 with the queen. She takes f6 from the knight. Castle, then c3 and d4. } 1. e4 e5 2. Nf3
+Nc6 3. Bb5 Qf6 { Black protects e5 and hopes for tricks against f2. } 4. O-O
+{ The queen on f6 will become a target. First bring the king to safety. } 4... Bc5 5. c3
+{ As always against the bishop on c5: d4 is next. } 5... a6 6. Ba4 b5 7. Bb3
+{ Go back calmly. The bishop now looks at f7. } 7... Nge7 8. d4 { The centre with gain of time. } 8... exd4
+9. Bg5 Qg6 10. Bxe7 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-qf6-a6"]
+[Line "The early queen, bishop chased"]
+
+{ Black first chases your bishop. You go back twice and then take the centre. } 1. e4 e5 2. Nf3 Nc6 3. Bb5
+Qf6 4. O-O a6 5. Ba4 { Keep the bishop. The queen on f6 protects e5, so taking on c6 wins nothing. } 5... b5
+6. Bb3 { The bishop eyes f7. } 6... Bb7
+{ Another developing move. The queen still stands in the knight's way. } 7. Nc3 $1
+{ The knight wants to go to d5: there it attacks the queen and the pawn on c7. } 7... Nd4 8. Nxd4 exd4 9. Nd5
+Bxd5 10. Bxd5 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-qf6-nd4"]
+[Line "The early queen, knight jump"]
+
+{ Black jumps into d4 and hopes for an attack. Swap the knights and develop with tempo. } 1. e4 e5 2. Nf3 Nc6
+3. Bb5 Qf6 4. O-O Nd4 { The queen protects this knight, and Black eyes f3. } 5. Nxd4 { Swap it off at once. }
+5... exd4 6. Bc4 { A better square for your bishop: f7. } 6... Bc5 7. d3
+{ Solid. Black's queen and bishop have nothing to attack. } 7... Ne7 8. Qh5 $1
+{ Now it's you who attacks: the queen hits the bishop on c5 and looks at f7. } 8... d6 9. f4 Qg6 10. Qf3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-bd6"]
+[Line "The blocked d-pawn"]
+
+{ The bishop guards e5 but blocks the d-pawn. Castle and strike with d4. If Black takes on e4, put the rook on e1. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bd6 $6
+{ The bishop stands in the way of the d-pawn, so the bishop on c8 has no way out. } 4. O-O
+{ Castle. You will open the centre next, and then your king should be safe. } 4... Nf6 5. d4 $1 Nxe4
+{ Better than taking on d4, but now the e-file opens. } 6. Re1
+{ Attack the knight. Two of Black's pieces are standing loosely in the centre. } 6... Nf6 $2 7. dxe5
+{ The pawn attacks the bishop and the knight: the same fork again. } 7... Nxe5 8. Nxe5
+{ You are a piece up. If the bishop takes on e5, your rook takes back with check. } 8... O-O 9. Nf3 Bc5 10.
+h3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f6"]
+[Line "The pawn on f6"]
+
+{ The pawn protects e5, but it takes f6 from the knight and weakens the king. Chase nothing, just castle and open the centre. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 f6 $6 { It holds e5, but weakens the diagonal from g8 to b3. } 4. O-O a6 5. Ba4 b5
+6. Bb3 { A dream diagonal. Black can hardly castle on the king's side now. } 6... Nge7 7. c3
+{ Prepare d4 and keep the bishop: it can go to c2. } 7... Na5 8. Bc2 { Keep this bishop. } 8... d6 9. d4
+{ Your centre is ready. } 9... Ng6 10. a4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f6-bc5"]
+[Line "The pawn on f6, bishop on c5"]
+
+{ Against the bishop on c5 the recipe is c3 and d4, as everywhere. } 1. e4 e5 2. Nf3 Nc6 3. Bb5 f6 $6 4. O-O
+Bc5 5. c3 { You know the plan. } 5... Nge7 6. d4 exd4 7. cxd4 Bb6 8. d5 $1
+{ The knight on c6 has to go back. } 8... Nb8 { A sad retreat. } 9. d6 $1 { Shut Black in. } 9... cxd6 10.
+Nc3 { All your pieces will find open lines. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f5"]
+[Line "The Schliemann Gambit"]
+
+{ Also called the Jaenisch Gambit. Black attacks at once and wants an open f-file. Stay calm: protect e4 with d3 and castle. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 f5 { A sharp gambit. Black attacks your centre and is ready to give a pawn. } 4.
+d3 { The calm answer. You keep e4 and your bishop on c1 gets free. } 4... fxe4 5. dxe4 Nf6 6. O-O
+{ Your king is safe, Black's is not. The king cannot castle quickly. } 6... Bc5
+{ This leaves e5 without enough protection. } 7. Bxc6 { First the guard... } 7... bxc6 8. Nxe5
+{ ... then the pawn. } 8... O-O 9. Nc3 { Protect e4 and develop. You are a pawn up. } 9... Ba6 10. Nd3 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f5-d6"]
+[Line "The Schliemann, solid"]
+
+{ Black first develops and then protects e5 in time. Bring out the knight and use the open diagonal to g8. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 f5 4. d3 Nf6 5. O-O fxe4 6. dxe4 d6 { Black protects e5. } 7. Nc3
+{ Develop and look at d5. } 7... Be7 8. Bc4
+{ The f-pawn is gone, so this diagonal to g8 is open. Black cannot castle for now. } 8... Bg4 9. h3
+{ Ask the bishop. } 9... Bh5 10. Be3 { Finish your development. You have the safer king. } *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-h6"]
+[Line "The careful rook pawn"]
+
+{ Black loses a move out of fear of your pieces on g5. Use the time: castle, rook to e1, then c3 and d4. } 1.
+e4 e5 2. Nf3 Nc6 3. Bb5 h6 $6 { This move does nothing for the centre. } 4. O-O Nf6 5. Re1
+{ Protect e4. Then d4 comes with full force. } 5... Bc5 6. c3
+{ Prepare d4, as always against this bishop. Don't rush to take on c6 and e5 here: Black would answer with ...Bxf2+. }
+6... O-O 7. d4 { The centre with gain of time. } 7... exd4 8. cxd4 Bb6 9. e5 { And the pawns are rolling. }
+9... Nd5 10. Bc4 *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-g6"]
+[Line "The bishop on the long diagonal"]
+
+{ Also called the Smyslov or Barnes Defence. Black plans ...Bg7. You build the wall with c3 and d4. } 1. e4
+e5 2. Nf3 Nc6 3. Bb5 g6 { Black prepares ...Bg7. } 4. O-O Bg7 5. c3
+{ The pawn on c3 closes the diagonal of that bishop and prepares d4. } 5... a6 6. Ba4
+{ Go back and keep some pressure. } 6... b5 7. Bb3 Nf6 8. d4 $1
+{ The centre opens, and Black's king is still in it. } 8... d6 9. dxe5 dxe5 10. Qxd8+ *
+
+[Event "Ruy Lopez course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-d5"]
+[Line "The Spanish with an early d-pawn"]
+
+{ Black attacks the centre too early. The knight on c6 is pinned at once. Take, and gain time on the queen. }
+1. e4 e5 2. Nf3 Nc6 3. Bb5 d5 $2 { It opens the diagonal to the king. } 4. exd5 { The simple answer. } 4...
+Qxd5 5. Nc3 $1 { Attack the queen. Your bishop on b5 is protected now as well. } 5... Qe6 6. O-O
+{ Black's queen protects e5, but she stands on the e-file, where your rook is coming. } 6... Bd7 $6 7. d4 $1
+{ Open the centre while Black's king is still in it. The pawn on e5 is attacked again, and d5 will be a nasty fork. }
+7... Qf5 8. d5 Nb4 9. Re1 O-O-O 10. a3 *

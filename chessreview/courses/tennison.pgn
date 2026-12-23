@@ -1,0 +1,1180 @@
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "intro"]
+[Line "How the gambit works"]
+[Drill "no"]
+
+{ 1.Nf3 d5 2.e4 gives a pawn to get at f7 quickly. After 2...dxe4 3.Ng5 the e4 pawn is attacked and
+White threatens to add Bc4 and Qf3/Qh5 against f7. Black's best replies give back nothing for free,
+so learn them; the rest lose fast. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "old-trap"]
+[Line "The ICBM gambit"]
+[Plan "icbm"]
+
+{ The most famous trick of the gambit. When Black kicks the knight with 5...h6, 6.Nxf7! Kxf7 7.Bg6+!! pulls the king away from the queen: 7...Kxg6 8.Qxd8. The bishop check opens the d-file, and you have a queen for two pieces. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... exd3 { Black takes. } 5. Bxd3 { Material is still a pawn down for you, but the bishop is active. } 5... h6 $2 { The natural kick loses the queen. } 6. Nxf7 $1 { Attacks the queen and the h8 rook. } 6... Kxf7 { Black takes the knight... } 7. Bg6+ $3 { ...and this check uncovers your queen on the d-file. If 7...Kxg6, 8.Qxd8. } 7... Kxg6 8. Qxd8 { You've won the queen. } 8... Nc6 9. Qd3+ Bf5 10. Qc4 e6 11. Be3 Kh7 12. O-O Bd6 13. Nd2 e5 14. Rad1 Rhe8 15. Nb3 a5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "ne5-mate"]
+[Line "The Bf7 mate"]
+[Plan "ne5"]
+
+{ The queen is the bait: 5...f6 seems to win it, but after 6.Bc4 fxg5 7.Bf7 is mate, because the e5 knight guards f7 and covers d7. Know the risk: 5.Qg5 loses material if Black finds 5...Nd4 instead, so use it in fast games. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Nc6 $6 { The natural move: Black attacks the knight. } 4. Qh5 $6 { The queen eyes f7 and defends the e5 knight. Black has several good answers, but the natural one walks into the trap. } 4... g6 { Black kicks the queen. This is what you are hoping for. } 5. Qg5 $2 { The bait. The queen steps to g5 where a pawn can attack it. If Black answers ...Nd4 you are losing, so this is a trick and not a sound move. } 5... f6 $4 { Black goes for the queen and blocks nothing. Now f7 is only guarded by the king. } 6. Bc4 $6 { Leave the queen hanging: the bishop now aims at f7. (By Stockfish the safe 6.Nxc6 is better.) } 6... fxg5 $4 { Takes the queen and allows mate. } 7. Bf7# $1 { Checkmate. The knight on e5 protects the bishop and covers d7, and the queen on d8 blocks her own king. } *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "nf6-nc6"]
+[Line "The queen trap"]
+
+{ The model trap: 5.Bxf7+ Kd7 (the only move: the g5 knight guards f7) 6.Ne6! attacks the queen,
+which has no square (e8 is covered by the f7 bishop). White wins the queen for a knight. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... Nc6 $2 { Natural, but it doesn't help f7. } 5. Bxf7+ $1 { Check, and the bishop is protected by the g5 knight, so the king can't take. } 5... Kd7 { The only move. } 6. Ne6 $1 { The queen is attacked and trapped: e8 is covered by the f7 bishop, and every other square is taken by Black's own pieces. } 6... Nd4 7. Nxd8 { You've won the queen for a knight. } 7... Kxd8 8. h3 Bd7 9. O-O e5 10. d3 exd3 11. cxd3 Bc5 12. Be3 a5 13. a3 Rf8 14. Bc4 a4 15. Nd2 Bb6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "nf6-bf5"]
+[Line "The knight fork"]
+
+{ With the c8 bishop gone, the queen could escape to c8 after Bxf7+ and Ne6, so here the knight takes
+instead: 5.Nxf7 forks the queen and the h8 rook. White wins the exchange (rook for bishop) and stays
+better, about +2.5. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... Bf5 $2 { Develops, but f7 is still weak. } 5. Nxf7 $1 { Here the knight takes: it forks the queen and the h8 rook. (Bxf7+ Kd7 Ne6 doesn't trap the queen now, because c8 is free.) } 5... Qd4 { Black counterattacks c4 and f2. } 6. d3 { Defends c4 and attacks e4; the rook on h8 is still attacked. } 6... exd3 7. cxd3 Rg8 8. Ng5 Nc6 9. Bf7+ Kd7 10. Bxg8 Nxg8 11. Nc3 Nf6 12. O-O e6 13. Be3 Qg4 14. Nf3 Qg6 15. Nh4 Qg4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-b6"]
+[Line "The long-diagonal bishop"]
+
+{ You castle, add Re1 as a third attacker on e4, and take the pawn back on move 8. Material is level
+and the position equal: your pieces are active, Black has the two bishops. Typical plan afterwards:
+d4 or d3, Bf4, a rook to the e-file, and the knight to e4 or g3. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... b6 { Black prepares ...Bb7 to defend e4 a second time. } 6. O-O { Castle first: the e4 pawn can't run away. } 6... Bb7 { The bishop defends e4. } 7. Re1 { The rook adds a third attacker on e4 (Nc3, Ng5, Re1 against Nf6 and Bb7). } 7... h6 { Black kicks the knight, but it takes on e4 anyway. } 8. Ngxe4 { Material is level again. } 8... Nc6 9. Nxf6+ { Trade so the queen has to recapture, then gain time on it with Ne4. } 9... Qxf6 10. Ne4 { The knight returns to e4 with an attack on the queen. } 10... Qg6 11. Bd3 { Defends the knight and keeps the bishop aimed at g6. } 11... f5 12. Ng3 Be7 13. c3 h5 14. h4 Nd8 15. Be2 Qf6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-nc6"]
+[Line "Natural development"]
+
+{ You castle and win e4 back with the c3 knight. Black gets space with ...f5 and ...e5; you keep the
+pieces flexible (Ng3, Re1, c3) and gain queenside space with b4 and a4. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... Nc6 { Black develops and keeps ...Qd4 or ...Na5 in reserve. } 6. O-O { Castle first; the pawn on e4 is still attacked twice. } 6... Be7 7. Ncxe4 { Material is level. If Black trades on e4, the g5 knight recaptures. } 7... Nxe4 8. Nxe4 f5 { Black gains space with tempo, but the e6 pawn becomes weak. } 9. Ng3 { From g3 the knight watches f5 and can go to h5. } 9... O-O 10. Re1 { Pressure down the e-file against e6. } 10... Kh8 11. c3 { Prepares b4 and d4, and takes d4 away from the c6 knight. } 11... e5 12. b4 a6 13. Bf1 Be6 14. a4 Bg8 15. Bb2 Bd6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-a6"]
+[Line "The queenside push"]
+
+{ Take e4 back at once with the c3 knight, trade on f6 so the queen has to recapture, and build a
+centre with d4. Equal, with easy development for you. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... a6 { Black stops Nb5 and prepares ...b5 to chase the bishop. } 6. Ncxe4 { Take back at once. The g5 knight stays where it is, still eyeing f7 and h7. } 6... h6 7. Nxf6+ { Trade before retreating, so the queen has to come to f6. } 7... Qxf6 8. Nf3 { The knight retreats; next comes d4 with a good centre. } 8... Bd6 9. d4 { Your centre pawn controls e5 and c5. } 9... b5 10. Bd3 { The bishop is fine on d3, aiming at the kingside. } 10... Bb7 11. Qe2 Nd7 12. Be4 { Offer to trade Black's strong b7 bishop. } 12... Bxe4 13. Qxe4 O-O 14. O-O e5 15. a4 b4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-be7"]
+[Line "Quiet castling"]
+
+{ Take on e4 with the g5 knight and castle. Black goes for ...f5, ...e5 and a pawn storm on your
+king; you keep a knight on e4 or g3 and a rook on the e-file to meet it. Equal but sharp. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... Be7 { Solid development; Black prepares to castle. } 6. Ngxe4 { Take back with the g5 knight: it was going to be kicked by ...h6 anyway. } 6... Nxe4 7. Nxe4 { Material level, a strong knight on e4. } 7... O-O 8. O-O f5 { Black drives the knight away and plans ...e5 and ...f4. } 9. Ng3 { On g3 the knight blocks the g-file and watches f5. } 9... Nc6 10. Re1 { The rook targets e6 and later e5. } 10... Kh8 11. c3 e5 12. b4 { Queenside space; it also stops ...Bc5. } 12... f4 13. Ne4 { The knight goes to its best square; it also guards g3 and f2. } 13... f3 14. g3 { Keep the f3 pawn blocked; don't take it while Black's pieces can reach g2. } 14... Bh3 15. Re3 Nd4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-h6"]
+[Line "Kick the knight"]
+
+{ Don't sacrifice on f7 here: with ...e6 played, Nxf7? just loses a piece. Take on e4, castle, and
+use the queen on h5 and the centre pawns. Equal; Black often castles queenside. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... h6 { Black kicks the knight first. } 6. Ngxe4 $1 { Not 6.Nxf7? Kxf7: with e6 played, the bishop is blocked and you'd just be a piece down. Take on e4 instead. } 6... Nxe4 7. Nxe4 { Material level, and a fine knight in the centre. } 7... Nc6 8. O-O b6 9. Qh5 { The queen eyes f7 and keeps Black from castling kingside comfortably. } 9... Bb7 10. c3 { Prepares d4. } 10... Qd7 11. d4 { A solid centre; Black is castling queenside. } 11... O-O-O 12. Bf4 Kb8 13. Rad1 Ne7 14. Rfe1 Nd5 15. Bxd5 exd5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-bb4"]
+[Line "The pin that isn't"]
+
+{ The c3 knight isn't pinned (your d2 pawn blocks the check), so it simply takes on e4. After the
+trade on f6 you chase the black queen with Ne4 and Ng3 and play c3 and d4. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... Bb4 { The bishop attacks c3, the knight that attacks e4. } 6. Ncxe4 { The knight isn't pinned (the d2 pawn blocks the check), so it simply takes. } 6... h6 7. Nxf6+ { Trade first, so the queen has to recapture. } 7... Qxf6 8. Ne4 { With tempo on the queen. } 8... Qg6 9. Ng3 { The queen attacked e4 and g2; Ng3 covers both. } 9... e5 10. c3 { Chases the bishop and prepares d4. } 10... Bd6 11. d4 Nc6 12. O-O O-O 13. Bd3 Qg4 14. Qxg4 Bxg4 15. d5 Ne7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-c5"]
+[Line "Queenside space"]
+
+{ Castle, take on e4 with the g5 knight, then a quiet setup: d3, Bf4, Re1. Black has more space but
+no targets; you aim for Qh5 and kingside play. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... c5 { Black grabs queenside space and keeps d4 under control. } 6. O-O { Castle, keeping both knights' options open. } 6... Nc6 7. Ngxe4 { Material is level. } 7... Nxe4 8. Nxe4 Be7 9. d3 { Quiet: the bishop on c1 can come out. } 9... b6 10. Bf4 { The bishop takes the b8-h2 diagonal. } 10... O-O 11. Re1 Bb7 12. a4 e5 13. Bd2 Kh8 14. Qh5 g6 15. Qh6 Nd4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-bd6"]
+[Line "The bishop steps up"]
+
+{ Take e4 with the g5 knight; after ...Nxe4 Nxe4 the knight hits the d6 bishop. Then d3, a4, castling
+and Bf4. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... Bd6 { The bishop covers e5 and f4, but can be hit by a knight on e4. } 6. Ngxe4 { Pawn back, and the knight attacks the d6 bishop. } 6... Nc6 7. d3 { Supports the e4 knight; if ...Nxe4, Nxe4 hits d6 again. } 7... Nxe4 8. Nxe4 O-O 9. a4 b6 10. O-O Bb7 11. Re1 Be7 12. Bf4 e5 13. Bd2 Kh8 14. Qh5 g6 15. Qh6 Nd4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-nd5"]
+[Line "The king walk"]
+
+{ Blocking the bishop with the knight fails: 5.Nxf7! Kxf7 6.Qh5+ hits the king and the d5 knight. The
+king has to walk out, and White wins back far more than the piece. Stockfish: about +2.5. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... Nd5 $2 { Blocks the bishop, but the knight on d5 is loose. } 5. Nxf7 $1 { Sacrifice: if 5...Kxf7 6.Qh5+ attacks the king and the d5 knight at once. } 5... Kxf7 6. Qh5+ { Check, and the queen attacks d5 too. After 6...g6 7.Qxd5+ you win the knight back with a winning attack. } 6... Ke6 { The king defends d5 itself, in the middle of the board. } 7. Nc3 { A third attacker on d5. } 7... c6 8. d4 { Opens the c1 bishop's diagonal; everything comes at the king. } 8... Kd7 9. Nxd5 cxd5 10. Qxd5+ Kc7 11. Bf4+ e5 12. Qxe5+ Bd6 13. Qxg7+ Kb6 14. Bxd6 Qxd6 15. Qxh8 Qb4+ *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-h6"]
+[Line "Queen trap: the kick"]
+
+{ Same trap as against 4...Nc6: after 5.Bxf7+ Kd7 6.Ne6 the black queen is trapped. Winning for
+White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... h6 $2 { Kicks the knight, but too slow. } 5. Bxf7+ $1 { Check; the king can't take because the g5 knight guards f7. } 5... Kd7 6. Ne6 $1 { The queen is trapped. } 6... c5 7. Nxd8 Kxd8 8. d3 Bg4 9. Qd2 Nc6 10. O-O Bd7 11. dxe4 g5 12. Bd5 Rc8 13. Rd1 Kc7 14. Bxc6 Bxc6 15. Qc3 Kb8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-c6"]
+[Line "Queen trap: the escape to a5"]
+
+{ After 4...c6 the queen isn't trapped by Ne6 (it can go to a5), but 6.Ne6 still wins: the queen has
+to run, the black king is stuck on d7 or d6, and after castling b4 chases the queen again. Black has
+to give material back. About +5. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... c6 $2 { Prepares ...Qa5 or ...Qb6, but loses f7. } 5. Bxf7+ $1 { Wins a pawn with check, and the black king is stuck in the middle. } 5... Kd7 6. Ne6 $1 { Attacks the queen. It can escape to a5 because of ...c6, but the black king stays in the middle. } 6... Qa5 7. O-O { Castle first; the e6 knight and f7 bishop keep the black king boxed in. } 7... Kd6 8. b4 $1 { Deflects the queen from a5 with a pawn. } 8... Qf5 9. d3 e3 10. fxe3 Qg4 11. Qe1 Bxe6 12. h3 Qxg2+ 13. Kxg2 Bxf7 14. e4 e5 15. d4 Nbd7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-g6"]
+[Line "Queen trap: the g-pawn"]
+
+{ Again Bxf7+ Kd7 and Ne6 traps the queen (it only has e8, covered by the bishop). Winning for
+White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... g6 $2 { Prepares ...Bg7, but f7 falls. } 5. Bxf7+ $1 { Check, and Kd7 is forced. } 5... Kd7 6. Ne6 $1 { The queen is trapped. } 6... Bg7 7. d4 Rf8 8. Nxd8 Kxd8 9. Bc4 Bg4 10. Qd2 Bd7 11. O-O b5 12. Be2 Nd5 13. Qd1 Nc6 14. Nc3 Nxc3 15. bxc3 b4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-qd4"]
+[Line "The early queen raid"]
+
+{ The queen attacks c4 and f2, but 5.Bxf7+ comes with check. After 5...Kd8 the king has lost
+castling, Ne6+ is in the air, and White wins the e4 pawn back with a big lead. About +2.7. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... Qd4 $2 { Attacks c4 and f2, but Bxf7+ comes first, with check. } 5. Bxf7+ $1 { Check; the king has to go to d8. } 5... Kd8 6. Bb3 { The bishop retreats to safety. Black can't castle and Ne6+ is a threat. } 6... Ke8 7. O-O h6 8. Bf7+ Kd8 9. Ne6+ Bxe6 10. Bxe6 Nc6 11. d3 Qd6 12. Bh3 exd3 13. cxd3 Nd4 14. Be3 e6 15. Re1 c6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-e5"]
+[Line "The fork and the counterattack"]
+
+{ 5.Nxf7 forks queen and rook. Black's best is the counterattack 5...Qd4 (hitting c4 and f2); after
+6.d3 White keeps an extra pawn and the better position, about +0.8. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e5 $2 { Black opens the bishop's diagonal but leaves f7. } 5. Nxf7 $1 { Forks the queen and the h8 rook. } 5... Qd4 { Counterattack on c4 and f2. } 6. d3 { Defends and keeps the fork. } 6... Bg4 7. Qd2 exd3 8. Qxd3 Bb4+ 9. Bd2 Bxd2+ 10. Nxd2 Rf8 11. Qxd4 exd4 12. Ne5 Bh5 13. f3 Nbd7 14. Nxd7 Kxd7 15. O-O-O b6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-bg4"]
+[Line "The bishop raid"]
+
+{ 5.Bxf7+ Kd7 and then f3 opens the f-file and drives the g4 bishop away. White has a pawn more and
+Black's king can't castle. About +0.8. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... Bg4 $2 { Attacks the queen, but f7 comes first. } 5. Bxf7+ $1 { Check, and the king can't take (the g5 knight guards f7). } 5... Kd7 6. f3 { Hits the g4 bishop and opens the f-file. } 6... exf3 7. gxf3 Bf5 8. Bb3 Kc8 9. d4 Qe8 10. Be6+ Bxe6 11. Nxe6 Nc6 12. Nc3 Nd8 13. Nxd8 Qxd8 14. Qd3 e6 15. Bf4 Bb4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6t"]
+[Id "nf6-be6"]
+[Line "The bishop block"]
+
+{ Take the bishop: 5.Nxe6 fxe6 gives Black doubled, weak e-pawns and you the bishop pair. You win the
+e4 pawn back later with Nc3, Re1 and Qe2. About +0.9. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... Be6 $2 { Blocks f7, but gives you the bishop pair. } 5. Nxe6 { Take the bishop. } 5... fxe6 { Black has doubled e-pawns; e6 and e4 are both weak. } 6. O-O { Castle, then Nc3, Re1 and Qe2 to win back e4. } 6... e5 7. Nc3 Nc6 8. Re1 Qd4 9. Qe2 O-O-O 10. Nxe4 Qxe4 11. Qxe4 Nxe4 12. Rxe4 Rd4 13. Rxd4 exd4 14. Be6+ Kb8 15. d3 Nd8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e5"]
+[Id "e5-nc6"]
+[Line "The sharp attack"]
+
+{ The hardest line of this chapter. Black develops fast and attacks f2 with ...f5, ...Qh4 and ...f4.
+Keep f2 covered (d3, h3, Rf1 if needed) and put a knight on d5, where it hits c7. Stockfish: about
+-1 to -1.5 for White, so play carefully, or prefer this line as a reason to know the 3...e5 position
+well. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e5 { Black gives the pawn back to grab the centre and develop. } 4. Nxe4 { Take the pawn back: material is level. } 4... Nc6 { Develops and defends e5; Black wants ...f5 with tempo. } 5. Bc4 { Develops towards f7 and the g8 knight. } 5... f5 { Black chases the knight and grabs space. } 6. Nec3 { Back to c3, from where it can jump to d5 and b5. } 6... Qh4 { The queen attacks f2 and c4 is pinned against nothing, but ...f4 and ...Bc5 are coming. } 7. d3 { Opens the c1 bishop and supports the c4 bishop. } 7... f4 8. h3 { Takes g4 away from Black's pieces. } 8... Nf6 9. Nd5 { The knight's best square: it attacks c7 and f6 and can't be kicked by a pawn. } 9... Bc5 10. Rf1 { Defends f2; the king stays in the centre for now. } 10... Bd7 11. Nxc7+ { Wins a pawn with check. } 11... Kd8 12. Nd5 Re8 13. Nxf6 gxf6 14. Bf7 Re7 15. Qh5 Qxh5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e5"]
+[Id "e5-f5"]
+[Line "Chasing the knight"]
+
+{ Strike at once with 5.d4: the queens come off after 5...Qxd4 6.Qxd4 exd4, and the knight returns to
+g5 and f3. Black has an extra pawn on d4 for now but it is weak; Stockfish rates it about -0.8, an
+ordinary endgame-like middlegame. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e5 { Black gives the pawn back to grab the centre and develop. } 4. Nxe4 { Take the pawn back: material is level. } 4... f5 { Black chases the knight. } 5. d4 $1 { Strike back at once: the e5 pawn is attacked and the d-file opens. } 5... Qxd4 6. Qxd4 exd4 { The queens are off. Now the knight is attacked by nothing, so it can choose its square. } 7. Ng5 { Heading for f3, where it hits d4. } 7... h6 8. Nf3 { The d4 pawn is attacked; Black will have trouble keeping it. } 8... Nc6 9. Bc4 g5 10. Nbd2 Bg7 11. Nb3 g4 12. Nh4 Nge7 13. Bf4 Bf6 14. g3 Bd7 15. O-O-O O-O-O *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e5"]
+[Id "e5-nf6"]
+[Line "Trading knights"]
+
+{ Keep the knight with 5.d3 and develop calmly: Be2, Nbc3, castling, then f4 against Black's centre.
+Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e5 { Black gives the pawn back to grab the centre and develop. } 4. Nxe4 { Take the pawn back: material is level. } 4... Nf6 { Black offers a knight trade. } 5. d3 { Keep the knight; d3 supports it. } 5... Nc6 6. Be2 { Develop and castle; f4 later to challenge e5. } 6... b6 7. Nbc3 Bb7 8. O-O h5 9. f4 Nxe4 10. Nxe4 Qd5 11. Bxh5 exf4 12. Bf3 O-O-O 13. Bxf4 Ne5 14. Kh1 Nxf3 15. Qxf3 g6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e5"]
+[Id "e5-bf5"]
+[Line "The bishop hits the knight"]
+
+{ 5.Qf3 defends the knight and eyes b7. Then h4, d3, g3 and Bg2: the bishop on the long diagonal and
+the knight on e4 make a solid position. Roughly equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e5 { Black gives the pawn back to grab the centre and develop. } 4. Nxe4 { Take the pawn back: material is level. } 4... Bf5 { The bishop attacks the knight. } 5. Qf3 { Defends the knight and eyes b7. } 5... Bg6 6. h4 a6 7. d3 h5 8. g3 Nc6 9. Be3 Nh6 10. Bg2 Be7 11. O-O Nd4 12. Bxd4 Qxd4 13. Nbd2 O-O 14. Qe2 Ng4 15. Nc3 c6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e5"]
+[Id "e5-be7"]
+[Line "The quiet bishop"]
+
+{ 5.Bb5+ Bd7 6.Bc4 first lures the bishop to d7, where it blocks the d-file. Then d4 and Bxg8 stop
+Black from castling; Black's king walks to f7. About -0.4. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e5 { Black gives the pawn back to grab the centre and develop. } 4. Nxe4 { Take the pawn back: material is level. } 4... Be7 5. Bb5+ { Check first, so the bishop has to block on d7. } 5... Bd7 6. Bc4 { Back to the f7 diagonal: the d7 bishop now blocks Black's queen and knight. } 6... f5 7. Ng3 Bd6 8. d4 Nc6 9. Bxg8 Rxg8 10. d5 Ne7 11. Bg5 Kf8 12. Qf3 h6 13. Bxe7+ Qxe7 14. Ne4 Kf7 15. Nbd2 Rgf8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e5"]
+[Id "e5-qd4"]
+[Line "The centre queen"]
+
+{ Develop with tempo: Nbc3 and Qf3 defend the knight, d3 and later d4 hit the queen. Roughly equal
+(about -0.5). } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e5 { Black gives the pawn back to grab the centre and develop. } 4. Nxe4 { Take the pawn back: material is level. } 4... Qd4 { The queen attacks the knight. } 5. Nbc3 { Develops and defends. } 5... Be7 6. Qf3 a6 7. d3 f5 8. Ng3 Qd7 9. d4 e4 10. Qd1 Nc6 11. Bf4 Bd6 12. Qd2 Nf6 13. O-O-O b5 14. a3 Ne7 15. f3 Nfd5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "e5"]
+[Id "e5-be6"]
+[Line "The race to castle"]
+
+{ 5.Bb5+ c6 6.Ba4 and Bb3 aim the bishop at e6. Black castles queenside and pushes ...f5-f4 and
+...h5; keep the knight on e4 and a rook on e1. About -1. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e5 { Black gives the pawn back to grab the centre and develop. } 4. Nxe4 { Take the pawn back: material is level. } 4... Be6 5. Bb5+ { Check, so that ...c6 takes the c6 square from the knight. } 5... c6 6. Ba4 { Heading for b3, to trade the e6 bishop. } 6... f5 7. Ng3 Na6 8. O-O Qf6 9. Re1 Nc7 10. d3 h5 11. Bb3 O-O-O 12. h4 f4 13. Ne4 Qxh4 14. Nbd2 Nf6 15. Nf3 Qg4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bf5"]
+[Id "bf5-nf6"]
+[Line "The best defence"]
+
+{ 5.d3 attacks the e4 pawn a third time. After 5...exd3 6.Qf3! the queen hits f5 and b7 at once; you
+get the pawn back after Bxd3 and the queens often come off. Stockfish: about -0.8 to -1, the most
+testing line of the course. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bf5 { Stockfish's favourite: the bishop defends e4. } 4. Nc3 { Attack e4 again and develop. } 4... Nf6 { The knight defends e4 a second time. } 5. d3 { A third attack on e4, and the c1 bishop gets out. } 5... exd3 { Black takes. } 6. Qf3 $1 { The queen attacks the f5 bishop and b7 at the same time. } 6... Qc8 { Black defends both. } 7. Bxd3 { Material is level again. } 7... Bxd3 8. Qxd3 Qd7 9. Qf3 Qc6 10. Bf4 Qxf3 11. gxf3 c6 12. O-O-O Nbd7 13. Nge4 Nb6 14. Nxf6+ gxf6 15. Rhg1 h5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bf5"]
+[Id "bf5-e6"]
+[Line "Black closes the door"]
+
+{ With ...e6 Black no longer has ...h6 ideas against the g5 knight, so 5.Ngxe4 wins the pawn back at
+once. Equal-ish (about -0.4). } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bf5 { Stockfish's favourite: the bishop defends e4. } 4. Nc3 { Attack e4 again and develop. } 4... e6 { Black supports the bishop but gives up the ...h6 idea. } 5. Ngxe4 { Pawn back. } 5... Nf6 6. Nxf6+ Qxf6 7. Qf3 Qe5+ 8. Kd1 c6 9. Bd3 Bxd3 10. Qxd3 Qa5 11. Qg3 c5 12. a4 Nc6 13. d3 h5 14. Qg5 h4 15. Bd2 Qd8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bf5"]
+[Id "bf5-h6"]
+[Line "The knight finds e4"]
+
+{ 5.Ngxe4 takes the pawn back: material is level and the knight is centralised. Then d4, Be3, Ng3
+chasing the f5 bishop. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bf5 { Stockfish's favourite: the bishop defends e4. } 4. Nc3 { Attack e4 again and develop. } 4... h6 { Kicks the knight, but it just takes the pawn. } 5. Ngxe4 { Material level, knight in the centre. } 5... e6 6. d4 Nc6 7. Be3 Nf6 8. Ng3 Bb4 9. Nxf5 exf5 10. Bc4 O-O 11. O-O Re8 12. Qf3 Bxc3 13. bxc3 Qd7 14. Rab1 b6 15. Qg3 Na5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bf5"]
+[Id "bf5-qd4"]
+[Line "The overworked queen"]
+
+{ The queen guards e4, but 5.d3 attacks it again and Be3 will hit the queen. White wins the pawn back
+with the better position, about +0.6. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bf5 { Stockfish's favourite: the bishop defends e4. } 4. Nc3 { Attack e4 again and develop. } 4... Qd4 $2 { The queen defends e4 but becomes a target. } 5. d3 { Attacks e4 again; Be3 will gain time on the queen. } 5... Bg6 6. Be3 Qd7 7. dxe4 e5 8. Nf3 Bd6 9. Nd2 Bb4 10. h4 h5 11. Qe2 Bxc3 12. bxc3 Ne7 13. a4 f6 14. Qb5 b6 15. a5 Nbc6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bf5"]
+[Id "bf5-e5"]
+[Line "The early queen trade"]
+
+{ 5.d3 opens the d-file: after 5...Bg6 6.dxe4 Qxd1+ 7.Nxd1 the queens are gone and material is level.
+Develop with Bd3, Nc3 and Be3. Roughly equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bf5 { Stockfish's favourite: the bishop defends e4. } 4. Nc3 { Attack e4 again and develop. } 4... e5 { Black gives up the pawn to free the game. } 5. d3 { Opens the d-file. } 5... Bg6 6. dxe4 Qxd1+ 7. Nxd1 Nc6 8. Bd3 Nf6 9. Nc3 O-O-O 10. a3 Nd7 11. Be3 Bc5 12. h4 h6 13. Nf3 Bxe3 14. fxe3 h5 15. Nd2 Ne7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bf5"]
+[Id "bf5-nc6"]
+[Line "Pin and break the pawns"]
+
+{ 5.Bb5 pins the knight and prepares to take on c6, wrecking Black's pawns. Then Qe2 and f3 to win
+back e4. About -0.6. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bf5 { Stockfish's favourite: the bishop defends e4. } 4. Nc3 { Attack e4 again and develop. } 4... Nc6 { Develops and defends e5, but the knight can be pinned. } 5. Bb5 { Pins the knight; Bxc6+ will double Black's pawns. } 5... Nf6 6. Bxc6+ bxc6 7. Qe2 Qd4 8. f3 exf3 9. Nxf3 Qb6 10. b3 Rd8 11. d3 Bg4 12. Bd2 Nd5 13. O-O-O Bxf3 14. Qxf3 Qd4 15. Rhf1 f6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bf5"]
+[Id "bf5-bg6"]
+[Line "The wasted retreat"]
+
+{ The bishop retreats to defend nothing: 5.Ngxe4 takes the pawn back with a good knight. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bf5 { Stockfish's favourite: the bishop defends e4. } 4. Nc3 { Attack e4 again and develop. } 4... Bg6 { The bishop steps back. } 5. Ngxe4 { Pawn back with a good knight. } 5... e5 6. h4 Nc6 7. Bb5 Qd7 8. h5 Bxe4 9. Nxe4 a6 10. Bxc6 Qxc6 11. Qf3 O-O-O 12. Ng5 Qxf3 13. gxf3 Nh6 14. d3 Be7 15. Ke2 Rd5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-e6"]
+[Line "The e6 sacrifice"]
+
+{ 5.Nxe6! Bxe6 6.Bxe6: knight for bishop and pawn, material level, and Black's king can't castle
+kingside easily. Your bishop then grabs b7 too. About +0.3 for White: the gambit has paid off. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... e6 { Black blocks the diagonal. } 5. Nxe6 $1 { Knight takes pawn: after 5...Bxe6 6.Bxe6 you have bishop and pawn for the knight, and Black's king is stuck. } 5... Bxe6 6. Bxe6 { Material is level and Black can't castle kingside without ...g6 and ...Bg7. } 6... Qf6 7. Bc8 Nc6 8. Bxb7 Rb8 9. Bxc6+ Qxc6 10. O-O Nf6 11. d3 Bc5 12. dxe4 Nxe4 13. Qh5+ g6 14. Qf3 O-O 15. Nd2 Rfe8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-nh6"]
+[Line "Guarding f7"]
+
+{ The knight on h6 defends f7. Play quietly: d3, castling and Nc3, and take on e4 when the pieces are
+ready. White is better, about +1. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... Nh6 { The knight defends f7. } 5. d3 { Opens your bishop and attacks e4. } 5... e5 6. O-O Nc6 7. Nc3 Nd4 8. h3 { Keeps Black's bishop and knight off g4. } 8... Qd6 9. Be3 Bd7 10. dxe4 O-O-O 11. f4 Bc6 12. Ne6 Nxe6 13. Qxd6 Bxd6 14. Bxe6+ Bd7 15. fxe5 Bxe5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-nf6"]
+[Line "Queen trap: the f-pawn"]
+
+{ The same queen trap as in the 3...Nf6 lines: 5.Bf7+ Kd7 6.Ne6 and the queen is lost. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... Nf6 $2 { The knight defends e4 but not f7. } 5. Bf7+ $1 { Check; the g5 knight guards f7, so Kd7 is forced. } 5... Kd7 6. Ne6 $1 { The queen is trapped. } 6... Nc6 7. d3 e3 8. Bxe3 Ne5 9. Nxd8 Kxd8 10. Bb3 a5 11. Nc3 Bd7 12. a4 Ng6 13. f3 e5 14. O-O Ra6 15. d4 Bb4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-nc6"]
+[Line "Queen trap: both knights"]
+
+{ 5.Bf7+ Kd7 6.Ne6 traps the queen again. Winning for White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... Nc6 $2 { Doesn't defend f7. } 5. Bf7+ $1 { Kd7 is forced. } 5... Kd7 6. Ne6 $1 { The queen is trapped. } 6... Ne5 7. Nxd8 Kxd8 8. Bxg8 Rxg8 9. d3 e3 10. Bxe3 g5 11. Nd2 f4 12. Bd4 Nc6 13. Bc3 g4 14. d4 Bg7 15. Qe2 a5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-e5"]
+[Line "The fork on f7"]
+
+{ 5.Nf7 forks queen and rook. Black's counterattack with ...Qh4 and ...f4 is dangerous, so keep calm:
+d4, castle and bring the queen out. Winning for White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... e5 $2 { Opens lines but f7 is lost. } 5. Nf7 $1 { Forks queen and rook. } 5... Qh4 6. d4 f4 7. dxe5 e3 8. O-O exf2+ 9. Kh1 f3 10. Bb5+ Kxf7 11. Qxf3+ Nf6 12. Bf4 Nc6 13. Bc4+ Kg6 14. Bd3+ Kf7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-qd4"]
+[Line "The king stuck in the middle"]
+
+{ 5.Bf7+ Kd8 and the black king is stuck in the centre; Ne6+ wins time. White is much better. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... Qd4 $2 { Attacks c4 and f2, but Bf7+ comes first. } 5. Bf7+ $1 { Check; the king has to go to d8. } 5... Kd8 6. d3 e5 7. Nc3 h6 8. Ne6+ Bxe6 9. Bxe6 f4 10. Nxe4 Nf6 11. Nxf6 gxf6 12. c3 Qd6 13. Qb3 Nd7 14. Bf5 Nb6 15. O-O c6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-g6"]
+[Line "Queen trap: no way out"]
+
+{ The queen trap once more: Bf7+, Kd7 and Ne6. Winning for White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... g6 $2 { Doesn't help f7. } 5. Bf7+ $1 { Kd7 is forced. } 5... Kd7 6. Ne6 $1 { The queen is trapped. } 6... Bh6 7. d3 e3 8. Bxe3 Bxe3 9. fxe3 Nh6 10. Nxd8 Kxd8 11. Bc4 Ng4 12. Qe2 Nc6 13. O-O Bd7 14. Nc3 Kc8 15. a4 a5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f5-c6"]
+[Line "The piece with check"]
+
+{ Here the queen escapes to a5, but after 6...Qa5 7.Nxf8+ White wins a piece with check. Winning for
+White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f5 { Black defends e4 with a pawn, but weakens the a2-g8 diagonal and e6. } 4. Bc4 $1 { Straight at the weak spots: Nf7 and Bf7+ ideas, and e6. } 4... c6 $2 { Prepares ...Qa5, but f7 falls. } 5. Bf7+ $1 { Kd7 is forced. } 5... Kd7 6. Ne6 { Attacks the queen and the f8 bishop's guard: after ...Qa5, Nxf8+ wins a piece with check. } 6... Qa5 7. Nxf8+ Kc7 8. Ne6+ Bxe6 9. Bxe6 Qe5 10. Bb3 Nf6 11. Nc3 Nbd7 12. Ne2 g5 13. d4 exd3 14. cxd3 f4 15. Qc2 Qf5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "nc6-ne5"]
+[Line "The knight hits the bishop"]
+
+{ The knight hits c4. 5.Bb3 keeps the bishop on the f7 diagonal; if 5...Bg4 6.Bxf7+! starts the
+attack. About -0.3. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nc6 { Develops and prepares ...e5 or ...Ne5. } 4. Bc4 { Aims at f7 again. } 4... Ne5 { Attacks the bishop. } 5. Bb3 { Keep the bishop on the a2-g8 diagonal. } 5... Bg4 { Black attacks the queen; f7 comes first. } 6. Bxf7+ $1 { Check, and f3 next drives the bishop away. } 6... Kd7 7. f3 exf3 8. gxf3 e6 9. d3 Nxf7 10. Nxf7 Qh4+ 11. Kd2 Bh3 12. Ne5+ Ke8 13. Qe2 Bd6 14. Kd1 Rd8 15. Nc3 Ne7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "nc6-e6"]
+[Line "The closed diagonal"]
+
+{ Black closes the diagonal, so 5.Nxe4 takes the pawn back. Equal-ish. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nc6 { Develops and prepares ...e5 or ...Ne5. } 4. Bc4 { Aims at f7 again. } 4... e6 { Black closes the diagonal. } 5. Nxe4 { Pawn back. } 5... f5 6. Nec3 Qf6 7. d4 Qxd4 8. Qh5+ g6 9. Qe2 Qe5 10. Nb5 Kf7 11. Qxe5 Nxe5 12. Nxc7 Nxc4 13. Nxa8 Bd7 14. O-O Bg7 15. Rd1 Nf6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "nc6-nf6"]
+[Line "Queen trap: the detour"]
+
+{ The queen trap from the main line. Winning for White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nc6 { Develops and prepares ...e5 or ...Ne5. } 4. Bc4 { Aims at f7 again. } 4... Nf6 $2 { The same mistake as in the main line. } 5. Bxf7+ $1 { Kd7 is forced. } 5... Kd7 6. Ne6 $1 { The queen is trapped. } 6... Ne5 7. Nxd8 Kxd8 8. Bh5 Bf5 9. Be2 e6 10. O-O Ke8 11. d4 exd3 12. cxd3 Rd8 13. d4 Nc6 14. Be3 Bc5 15. Bb5 Kf7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "nc6-e5"]
+[Line "The king on e7"]
+
+{ 5.Bxf7+ Ke7 and the king is stuck in the centre; the f7 knight jump forks queen and rook later.
+White is clearly better. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nc6 { Develops and prepares ...e5 or ...Ne5. } 4. Bc4 { Aims at f7 again. } 4... e5 $2 { Leaves f7. } 5. Bxf7+ $1 { The king has to walk to e7. } 5... Ke7 6. Bb3 Nf6 7. Nf7 Qd4 8. O-O Rg8 9. Ng5 h6 10. c3 Qd3 11. Bc2 Bg4 12. f3 exf3 13. gxf3 Qd6 14. fxg4 hxg5 15. d4 exd4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "e6-f5"]
+[Line "The French wall"]
+
+{ Take the pawn at once with 4.Nxe4. After 4...f5 the knight goes back to c3 and you develop
+normally: Bc4, d3, castling. About -0.6. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e6 { Black closes the f7 diagonal in advance. } 4. Nxe4 { Pawn back at once. } 4... f5 5. Nec3 Nc6 6. Bc4 a6 7. a4 Bc5 8. d3 Nf6 9. O-O O-O 10. Be3 Bd6 11. f3 Qe8 12. Bb3 Na5 13. Ba2 Kh8 14. Nd2 Bd7 15. d4 e5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "e6-nf6"]
+[Line "The French trade"]
+
+{ Trade on f6 and take the centre with d4. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e6 { Black closes the f7 diagonal in advance. } 4. Nxe4 { Pawn back at once. } 4... Nf6 5. Nxf6+ Qxf6 6. d4 e5 7. dxe5 Qxe5+ 8. Qe2 Qxe2+ 9. Bxe2 Bf5 10. Bf4 Nc6 11. c3 O-O-O 12. Nd2 Bc5 13. O-O h6 14. Nb3 Bb6 15. Bb5 Be6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "h6-e5"]
+[Line "Kick and grab the centre"]
+
+{ Don't sacrifice on f7 here: 4.Nxe4 simply wins back the pawn. Then Nbc3, Bb5+ and d3. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... h6 { Black kicks the knight right away. } 4. Nxe4 $1 { Pawn back. 4.Nxf7? Kxf7 just loses a piece: you have no follow-up. } 4... e5 5. Nbc3 Be6 6. Bb5+ c6 7. Ba4 Na6 8. Bb3 Qd7 9. d3 f5 10. Qh5+ Bf7 11. Bxf7+ Qxf7 12. Qxf7+ Kxf7 13. Nd2 Bd6 14. a3 Nf6 15. O-O b5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "h6-nf6"]
+[Line "Kick and trade"]
+
+{ Trade on f6, play d4, Qe2+ and Be3: Black's pawns are doubled after ...exf6. Equal or a little
+better for White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... h6 { Black kicks the knight right away. } 4. Nxe4 $1 { Pawn back. 4.Nxf7? Kxf7 just loses a piece: you have no follow-up. } 4... Nf6 5. Nxf6+ exf6 6. d4 Bd6 7. Qe2+ Be7 8. Be3 Nc6 9. Qd2 Nb4 10. Nc3 Bf5 11. Rc1 O-O 12. a3 Nd5 13. Nxd5 Qxd5 14. c4 Qd7 15. Be2 Be4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "h6-bf5"]
+[Line "Kick and develop"]
+
+{ The bishop attacks the knight; defend it with Nbc3 and build with d4, Be3 and Bd3. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... h6 { Black kicks the knight right away. } 4. Nxe4 $1 { Pawn back. 4.Nxf7? Kxf7 just loses a piece: you have no follow-up. } 4... Bf5 5. Nbc3 e6 6. d4 Nc6 7. Be3 Nf6 8. Ng3 Bh7 9. Bd3 Qd7 10. Bxh7 Rxh7 11. Qd3 O-O-O 12. O-O-O Rh8 13. Kb1 a6 14. a3 Be7 15. Rhe1 Nd5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "qd5"]
+[Line "The queen guards e4"]
+
+{ The queen defends e4, but 4.d3 attacks it again and Nc3 will gain time on the queen. White gets the
+pawn back with a good game. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Qd5 { The queen defends e4. } 4. d3 { Attacks e4 again; Nc3 will gain time on the queen. } 4... e5 5. Nc3 Bb4 6. Nxe4 Nc6 7. Be2 Nge7 8. O-O Qd7 9. f4 exf4 10. a3 Ba5 11. Bxf4 O-O 12. Kh1 Ng6 13. Bg3 Nd4 14. Bh5 Bb6 15. Qd2 Qc6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "qd4"]
+[Line "The queen in the centre"]
+
+{ Same idea as against 3...Qd5: d3, Nc3 and the queens often come off on d1. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Qd4 { The queen defends e4 and eyes f2. } 4. d3 { Attacks e4 again and blocks the queen's view... and Be3 or Nc3 will gain time. } 4... e5 5. Nc3 Be7 6. dxe4 Qxd1+ 7. Nxd1 Nf6 8. Bd3 Nc6 9. Ne3 a5 10. Nf3 O-O 11. a3 Rd8 12. h3 Bc5 13. g4 h6 14. Bd2 b6 15. Nf5 Ba6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "c6"]
+[Line "The Caro setup"]
+
+{ 4.Bc4 threatens Bxf7+ and Nxf7. After 4...e6 5.Nxe4 you have the pawn back with a good position.
+About +0.5. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... c6 { Prepares ...Qa5 or ...Qb6, but slow. } 4. Bc4 { Aims at f7: Bxf7+ and Nxf7 are threats. } 4... e6 { Blocks the diagonal. } 5. Nxe4 { Pawn back with a good position. } 5... Nd7 6. a4 Ngf6 7. Nbc3 Nxe4 8. Nxe4 Be7 9. d4 c5 10. Qg4 O-O 11. Bh6 Bf6 12. O-O-O cxd4 13. Nxf6+ Qxf6 14. Bg5 Qg6 15. Qg3 e5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "g6"]
+[Line "The kingside fianchetto"]
+
+{ 4.Bc4 forces ...Nh6 to cover f7; then 5.Nxe4 and you are fine. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... g6 { Prepares ...Bg7, but f7 is weak. } 4. Bc4 { Threatens Bxf7+ and Nxf7. } 4... Nh6 { The only good defence of f7. } 5. Nxe4 { Pawn back. } 5... Nc6 6. O-O Bg7 7. c3 Ne5 8. d4 Nxc4 9. Qa4+ c6 10. Qxc4 Qc7 11. Nbd2 O-O 12. Nf3 Be6 13. Qe2 Rad8 14. Re1 Rfe8 15. Ng3 a6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "bg4"]
+[Line "The free bishop"]
+
+{ The bishop is simply loose: the d1-g4 diagonal is open after Nf3-g5 and e2-e4. White wins a piece. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bg4 $4 { The bishop is unprotected and the d1-g4 diagonal is open. } 4. Qxg4 { A free piece. } 4... e6 5. Qf4 Nf6 6. Nxe4 Nd5 7. Qf3 Nc6 8. Bb5 f5 9. Nec3 Nb4 10. Ba4 Kf7 11. Qd1 Nd4 12. d3 h5 13. Ne2 h4 14. Nxd4 Qxd4 15. Nd2 Qe5+ *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "qd6"]
+[Line "The queen on d6"]
+
+{ 4.Bc4 attacks f7 again; ...Nh6 defends, and you win e4 back with Nc3 and Ncxe4. About +0.5. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Qd6 { Defends nothing new and invites Bc4 with tempo-free pressure. } 4. Bc4 { Aims at f7. } 4... Nh6 5. Nc3 Nc6 6. O-O Bf5 7. Ncxe4 Qg6 8. d3 O-O-O 9. Ng3 e6 10. h3 Bd6 11. a4 Kb8 12. a5 Bxg3 13. fxg3 f6 14. Nxe6 Bxe6 15. Bxe6 Rhe8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "e3"]
+[Line "The pawn thrown back"]
+
+{ Black gives the pawn back to trade queens. After 4.dxe3 Qxd1+ 5.Kxd1 the queens are off and
+material is level; your king is safe enough on d1/e2. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... e3 { Black returns the pawn to trade queens. } 4. dxe3 { Recapture towards the centre; the d-file opens. } 4... Qxd1+ 5. Kxd1 { Queens are off; your king is safe enough without queens. } 5... Nc6 6. Bc4 e6 7. Nf3 Nf6 8. Nbd2 Be7 9. b3 Ng4 10. Rf1 Bd7 11. Bb2 f6 12. a4 e5 13. Ke2 Na5 14. Bd3 Nh6 15. h3 Nc6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "bd7"]
+[Line "The passive bishop"]
+
+{ A passive move: take the pawn back and develop. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Bd7 { Passive. } 4. Nxe4 { Pawn back. } 4... e5 5. Bc4 Nc6 6. d3 f5 7. Ng5 Nh6 8. Nc3 Qf6 9. Qh5+ g6 10. Nd5 Qd6 11. Qd1 Na5 12. Bd2 Nxc4 13. dxc4 O-O-O 14. Bb4 Qa6 15. Qd3 Be6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d4"]
+[Id "d4-c5"]
+[Line "Holding on with the c-pawn"]
+
+{ 3.c3 undermines d4 right away. After 3...c5 4.cxd4 cxd4 5.Bb5+ Bd7 6.Nxd4 you've won the d4 pawn.
+About +0.7. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... d4 { Black declines and grabs space. } 3. c3 $1 { Undermine d4 at once. } 3... c5 { Black supports d4. } 4. cxd4 cxd4 { Now the d4 pawn is isolated. } 5. Bb5+ $1 { Check, so that after ...Bd7 the bishop trade removes a defender. } 5... Bd7 6. Nxd4 { You've won the pawn. } 6... e5 7. Bxd7+ Qxd7 8. Nf3 Nc6 9. O-O Rd8 10. d3 Qxd3 11. Qa4 Qd6 12. Nc3 Qb4 13. Qc2 Qc4 14. Be3 Nf6 15. Rad1 Be7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d4"]
+[Id "d4-dxc3"]
+[Line "Free development"]
+
+{ Take back with the knight: 4.Nxc3 gives you a lead in development and a free centre (d4 next).
+About +1.4. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... d4 { Black declines and grabs space. } 3. c3 $1 { Undermine d4 at once. } 3... dxc3 { Black takes. } 4. Nxc3 { A lead in development and a free centre: d4 comes next. } 4... c5 5. d4 cxd4 6. Qxd4 Bd7 7. Bf4 Nc6 8. Qe3 Nf6 9. Bc4 Ng4 10. Qd3 e5 11. Bg3 Be6 12. h3 Nf6 13. Nxe5 Qxd3 14. Bxd3 Nxe5 15. Bxe5 Nd7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d4"]
+[Id "d4-nc6"]
+[Line "The knight holds on"]
+
+{ 4.cxd4: Black can't keep the centre. You are about a pawn better. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... d4 { Black declines and grabs space. } 3. c3 $1 { Undermine d4 at once. } 3... Nc6 { Black defends d4 with the knight. } 4. cxd4 { Take it anyway: ...Nxd4 Nxd4 Qxd4 leaves Black's queen exposed. } 4... e6 5. Nc3 a6 6. a3 Nge7 7. Ne2 g5 8. Nxg5 Nxd4 9. Nxd4 Qxd4 10. d3 Bd7 11. Nf3 Qd6 12. Qb3 Bg7 13. Qxb7 O-O 14. Qb3 Rab8 15. Qc2 Qb6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d4"]
+[Id "d4-e5"]
+[Line "The loose e-pawn"]
+
+{ The e5 pawn is free: 4.Nxe5. After 4...Qe7 5.cxd4 White is a pawn up with the better centre. About
++1.9. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... d4 { Black declines and grabs space. } 3. c3 $1 { Undermine d4 at once. } 3... e5 $2 { The e5 pawn is unprotected. } 4. Nxe5 { A free pawn. } 4... Qe7 5. cxd4 f6 6. Nf3 Qxe4+ 7. Be2 Bd6 8. Nc3 Qe6 9. d5 Qf7 10. Nd4 Ne7 11. O-O O-O 12. Ndb5 Nxd5 13. Bh5 g6 14. Bf3 Nxc3 15. dxc3 Nc6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d4"]
+[Id "d4-nf6"]
+[Line "The knight gets kicked"]
+
+{ 4.e5 drives the knight to d5, and 5.Nxd4 wins the pawn. About +1.4. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... d4 { Black declines and grabs space. } 3. c3 $1 { Undermine d4 at once. } 3... Nf6 { Black counterattacks e4. } 4. e5 { Kick the knight. } 4... Nd5 5. Nxd4 { And collect the d4 pawn. } 5... c5 6. Bb5+ Bd7 7. e6 Bxb5 8. exf7+ Kxf7 9. Nxb5 Qd7 10. O-O e6 11. N5a3 Be7 12. d3 Nc6 13. Nd2 Rhf8 14. Nf3 Kg8 15. Nc4 Rae8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d4"]
+[Id "d4-d3"]
+[Line "The lost pawn"]
+
+{ The pawn on d3 is cut off. Win it with Qb3-d5 or Bxd3 later. White is clearly better. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... d4 { Black declines and grabs space. } 3. c3 $1 { Undermine d4 at once. } 3... d3 { The pawn on d3 is deep in your camp but cut off. } 4. Qb3 { Attacks b7 and prepares Qd5 or simply Bxd3 later. } 4... Nc6 5. Qd5 Qxd5 6. exd5 Nb8 7. Bxd3 Nf6 8. Bc4 Nbd7 9. d3 a6 10. Be3 b6 11. Bb3 Bb7 12. c4 e6 13. dxe6 fxe6 14. Nbd2 O-O-O 15. Bc2 Ng4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d4"]
+[Id "d4-e6"]
+[Line "The queen check"]
+
+{ 4.Qa4+ and 5.Qxd4 wins the pawn. About +1.7. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... d4 { Black declines and grabs space. } 3. c3 $1 { Undermine d4 at once. } 3... e6 { Black supports d4 indirectly but leaves it loose. } 4. Qa4+ { Check, then Qxd4. } 4... Bd7 5. Qxd4 c5 6. Qe3 Nf6 7. d4 Be7 8. Bd3 Nc6 9. a3 Qc7 10. h3 cxd4 11. cxd4 e5 12. d5 Nd4 13. Nbd2 Nc2+ 14. Bxc2 Qxc2 15. Nxe5 O-O *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-e6"]
+[Line "The French way"]
+
+{ 3.exd5 exd5 4.d4 gives the Exchange French structure: symmetrical pawns, easy development (Bd3,
+O-O, Re1). Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... e6 { Black declines with a French-style ...e6. } 3. exd5 { Trade in the centre. } 3... exd5 4. d4 { The Exchange French structure: symmetrical, easy development for both. } 4... Nf6 5. Bd3 c5 6. O-O c4 7. Re1+ Be7 8. Bf1 Nc6 9. b3 cxb3 10. axb3 O-O 11. Bb2 Re8 12. c4 a6 13. Ne5 Be6 14. Nxc6 bxc6 15. Bc3 a5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-c6"]
+[Line "The Caro-Kann way"]
+
+{ 3.Nc3 keeps the tension (a Caro-Kann Two Knights). If ...Bg4, h3 and Qxf3 if Black takes. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... c6 { Black declines with a Caro-Kann-style ...c6. } 3. Nc3 { Defends e4 and develops: a Caro-Kann Two Knights. } 3... Bg4 { Pins the f3 knight. } 4. d4 Nf6 5. h3 Bxf3 6. Qxf3 dxe4 7. Qe3 e6 8. Be2 Bb4 9. O-O Bxc3 10. bxc3 O-O 11. Qg3 Nbd7 12. c4 Kh8 13. a4 c5 14. d5 e5 15. Bg4 Nxg4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-c6-dxe4"]
+[Line "The Caro-Kann trade"]
+
+{ 4.Nxe4 and a quick Qe2: development is easy and the position is equal or slightly better for
+White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... c6 { Black declines with a Caro-Kann-style ...c6. } 3. Nc3 { Defends e4 and develops: a Caro-Kann Two Knights. } 3... dxe4 { Black takes. } 4. Nxe4 { Material level, normal development. } 4... Nf6 5. Qe2 Nxe4 6. Qxe4 Be6 7. b3 Nd7 8. Bb2 Nf6 9. Qf4 g6 10. Bc4 Bxc4 11. Qxc4 Bg7 12. O-O O-O 13. Rfe1 e6 14. h3 Rc8 15. Qe2 Re8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-nf6-nfd7"]
+[Line "Chase the knight back"]
+
+{ 3.e5 gains space with tempo. After 3...Nfd7 4.d4 you have a French Advance-like centre with an
+extra tempo. About +0.7. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... Nf6 { Black attacks e4. } 3. e5 { Gain space with tempo. } 3... Nfd7 4. d4 { A French Advance-like centre with an extra tempo. } 4... e6 5. c4 c5 6. cxd5 exd5 7. Bb5 a6 8. Ba4 Nc6 9. O-O c4 10. Bc2 Nb6 11. h3 Nb4 12. Bd2 Be6 13. Ne1 Qd7 14. Nc3 Be7 15. f4 f5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-nf6-ne4"]
+[Line "Chase the knight again"]
+
+{ 4.d3 kicks the knight again, then b4 and d4 gain space. About +0.9. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... Nf6 { Black attacks e4. } 3. e5 { Gain space with tempo. } 3... Ne4 4. d3 { Kick the knight again. } 4... Nc5 5. b4 Ne6 6. d4 a5 7. b5 c5 8. bxc6 Nxc6 9. c3 Nc7 10. a4 Bg4 11. h3 Bh5 12. Na3 e6 13. Bd3 Be7 14. Qc2 Qd7 15. O-O Bxf3 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-nf6-ng4"]
+[Line "The knight offside"]
+
+{ 4.d4 and the knight on g4 is offside; you are clearly better (about +1.5). } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... Nf6 { Black attacks e4. } 3. e5 { Gain space with tempo. } 3... Ng4 4. d4 { The g4 knight is offside. } 4... c6 5. c4 Bf5 6. Nh4 Be6 7. cxd5 cxd5 8. Be2 Nh6 9. Bxh6 gxh6 10. Nc3 Bc8 11. O-O e6 12. Nf3 Bg7 13. Bd3 Bd7 14. Rc1 Nc6 15. Na4 Rc8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-e5"]
+[Line "The free pawn"]
+
+{ A pawn is a pawn: 3.Nxe5. White is about a pawn up. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... e5 $2 { Gives a pawn. } 3. Nxe5 { Take it. } 3... Nf6 4. exd5 Qxd5 5. Qe2 Be7 6. Nc3 Qd6 7. b3 O-O 8. Bb2 Nc6 9. Nxc6 Qxc6 10. O-O-O Bc5 11. d4 Bd6 12. f3 Bf5 13. Qd2 Bg6 14. Kb1 Bb4 15. a3 Bxc3 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-nc6"]
+[Line "Tempo on the queen"]
+
+{ 3.exd5 Qxd5 4.Nc3 wins time on the queen. About +1. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... Nc6 { Black develops. } 3. exd5 { Take: the queen has to recapture and becomes a target. } 3... Qxd5 4. Nc3 { With tempo on the queen. } 4... Qa5 5. Bb5 Bd7 6. d4 a6 7. Bc4 O-O-O 8. h3 Nf6 9. O-O Be8 10. a3 Nxd4 11. Nxd4 Qb6 12. Qf3 Qxd4 13. Bxa6 Qb6 14. Bd3 Bc6 15. Qe2 e6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-c5"]
+[Line "The Sicilian mix-up"]
+
+{ Take the pawn: 3.exd5. If 3...Nf6, 4.Bb5+ and c4 keeps the extra pawn. About +1. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... c5 { Black ignores e4. } 3. exd5 { Win the pawn. } 3... Nf6 4. Bb5+ Bd7 5. Bxd7+ Qxd7 6. c4 e6 7. Qe2 Bd6 8. d3 O-O 9. dxe6 fxe6 10. Nc3 Nc6 11. Be3 Rae8 12. O-O b6 13. Rad1 Ng4 14. Ne4 Bb8 15. g3 Nge5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-bg4"]
+[Line "The early pin"]
+
+{ 3.h3 asks the bishop; after ...Bxf3 Qxf3 you have the bishop pair. Equal or a bit better for
+White. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... Bg4 { Pins the knight. } 3. h3 { Ask the bishop at once. } 3... Bxf3 4. Qxf3 dxe4 5. Qxe4 c6 6. Be2 Nf6 7. Qf3 g6 8. Qb3 Qc7 9. d4 Bg7 10. O-O O-O 11. c4 Ne4 12. Rd1 Nd7 13. Nc3 Nxc3 14. bxc3 b6 15. a4 e5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-be6"]
+[Line "The blocked bishop"]
+
+{ 3.exd5 Bxd5 4.d4: a free centre and easy development. About +0.6. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... Be6 { Defends d5 with the bishop. } 3. exd5 { Trade, then d4. } 3... Bxd5 4. d4 e6 5. Be2 Nc6 6. O-O Nge7 7. c3 Nf5 8. Bd3 Bd6 9. Re1 O-O 10. Nbd2 a5 11. b3 Re8 12. Bb2 Bf8 13. h3 h6 14. a3 g6 15. Nh2 Nce7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-g6"]
+[Line "The free centre"]
+
+{ 3.exd5 Qxd5 4.d4 and Nc3 with tempo on the queen. About +0.8. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... g6 { Black plans ...Bg7. } 3. exd5 { Take; the queen recaptures and Nc3 gains time. } 3... Qxd5 4. d4 Bg7 5. Nc3 Qd8 6. Bg5 Nf6 7. Qd2 O-O 8. Bh6 Qd6 9. h4 Bg4 10. Bxg7 Kxg7 11. Ne5 h5 12. f3 Be6 13. O-O-O Nbd7 14. Qg5 Rad8 15. Bd3 Nh7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "declined"]
+[Id "dec-f6"]
+[Line "The weak king"]
+
+{ 3.exd5 Qxd5 4.Nc3: Black's ...f6 weakens the king and takes the knight's best square. About +1.5. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... f6 $2 { Weakens the king and takes the knight's best square. } 3. exd5 { Take. } 3... Qxd5 4. Nc3 Qf7 5. d4 Bd7 6. Bd3 e5 7. Nb5 Bxb5 8. Bxb5+ c6 9. Ba4 Nd7 10. Bb3 Qh5 11. Be6 O-O-O 12. O-O Qe8 13. Bh3 Kb8 14. Qe2 Bd6 15. Re1 Bc7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "icbm"]
+[Id "old-bg4"]
+[Line "ICBM stopped: the pin"]
+[Plan "icbm"]
+
+{ Black's best answer to the ICBM: the bishop hits your queen and Black keeps the pawn. You are about 1.4 pawns down, so know this position before you play 4.d3. If you see it often, switch to 4.Bc4. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... Bg4 $1 { The best answer: attacks the queen and keeps the e4 pawn. } 5. Qd2 { The queen has to step aside, and Black keeps the extra pawn. } 5... exd3 6. Bxd3 Nc6 7. f3 Bh5 8. Qe2 e6 9. Nc3 Be7 10. Be3 Nd5 11. Nxd5 Qxd5 12. Be4 Qe5 13. h4 h6 14. O-O-O hxg5 15. hxg5 Bxg5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "icbm"]
+[Id "old-nc6"]
+[Line "ICBM stopped: the knight"]
+[Plan "icbm"]
+
+{ Black develops and doesn't kick the knight, so the trick never comes. You have some activity but you're a pawn down for not enough: about -1. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... exd3 { Black takes. } 5. Bxd3 { Material is still a pawn down for you, but the bishop is active. } 5... Nc6 { Black develops instead of ...h6. } 6. O-O Bg4 7. f3 Bh5 8. Qe2 Bg6 9. Bxg6 hxg6 10. Rd1 Qc8 11. Nc3 e6 12. Be3 Be7 13. Qc4 a6 14. h3 O-O 15. Qh4 Nh5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "icbm"]
+[Id "old-e6"]
+[Line "ICBM stopped: the solid way"]
+[Plan "icbm"]
+
+{ The solid answer: Black stays a pawn up and blocks the diagonal. About -0.7, and you keep developing. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... exd3 { Black takes. } 5. Bxd3 { Material is still a pawn down for you, but the bishop is active. } 5... e6 { Solid: Black stays a pawn up. } 6. O-O Nc6 7. Nc3 Be7 8. Re1 Nb4 9. Re3 c6 10. Bd2 Nxd3 11. Rxd3 Qc7 12. Qf3 e5 13. Nce4 O-O 14. Nxf6+ Bxf6 15. Qh5 Bxg5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-f6"]
+[Line "The h5 check"]
+[Plan "ne5"]
+
+{ Never kick this knight with the f-pawn: 4.Qh5+ g6 5.Nxg6 and the h-pawn is pinned to the rook. Winning for White, and completely sound. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... f6 $4 { Black attacks the knight with a pawn, but opens the line to the king. } 4. Qh5+ $1 { Check, and the only way to stop it is ...g6. } 4... g6 5. Nxg6 $1 { The knight takes on g6. If the h-pawn takes back, your queen takes the rook on h8. } 5... hxg6 6. Qxh8 Be6 7. Qh4 Bf5 8. Bb5+ Kf7 9. Nc3 e6 10. Nxe4 a6 11. Ba4 b5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-nxe5"]
+[Line "Mate dodged: the trade"]
+[Plan "ne5"]
+
+{ The simplest answer to the trick: Black trades the knight. You are a pawn down, about -1, but the queen is active and the game goes on. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Nc6 { The natural move: Black attacks the knight. } 4. Qh5 $6 { The queen eyes f7 and defends the e5 knight. Black has several good answers, but the natural one walks into the trap. } 4... Nxe5 { No trap today: Black takes the knight. } 5. Qxe5 { Take back. The queen stands well in the centre for now. } 5... Nf6 6. d4 e6 7. Bg5 Bd6 8. Bxf6 Qxf6 9. Qxe4 c5 10. Nc3 Qxd4 11. Rd1 Qxe4+ *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-g6-nxe5"]
+[Line "Mate dodged: the capture"]
+[Plan "ne5"]
+
+{ Black sees the trap and takes the knight. You take back and are a pawn down, about -1.3. Nothing is lost yet: develop fast. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Nc6 4. Qh5 $6 { The queen eyes f7 and defends the e5 knight. Black has several good answers, but the natural one walks into the trap. } 4... g6 5. Qg5 $2 { The bait: you hope for 5...f6. } 5... Nxe5 { Black takes the knight instead of chasing the queen. } 6. Qxe5 { Take back at once and hit the h8 rook. } 6... Nf6 7. d3 Qd6 8. d4 Bg7 9. Nc3 O-O 10. Be2 c6 11. Be3 a5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-g6-nd4"]
+[Line "Mate dodged: the refutation"]
+[Plan "ne5"]
+[Drill "no"]
+
+{ The refutation. 5...Nd4 attacks c2 and leaves your queen and knight in trouble: about -4. This is the price of the trick, so against a careful opponent play 4.Nxc6 or the normal 3.Ng5. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Nc6 4. Qh5 $6 { The queen eyes f7 and defends the e5 knight. Black has several good answers, but the natural one walks into the trap. } 4... g6 5. Qg5 $2 { The bait, and here it goes wrong. } 5... Nd4 $1 { The strongest answer: it hits c2, and ...f6 is now a real threat. } 6. Bc4 Nh6 7. Qf4 f6 8. Na3 Bg7 9. Nxg6 hxg6 10. c3 Ndf5 11. Qxe4 Nf7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-safe"]
+[Line "The safe version"]
+[Plan "ne5"]
+[Drill "no"]
+
+{ If you don't want to gamble, trade knights with 4.Nxc6. Black's pawns are doubled, you win e4 back with Nc3 and Qe2, and the game is about equal. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Nc6 4. Nxc6 $1 { The sound move. It gives up the mate trick, but Black gets doubled pawns and the e4 pawn is weak. } 4... bxc6 5. Nc3 { Attacks the e4 pawn. } 5... Nf6 6. Qe2 Qd4 7. h3 e5 8. g4 Bc5 9. Bg2 O-O 10. O-O Rb8 11. d3 exd3 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-nf6"]
+[Line "The calm answer"]
+[Plan "ne5"]
+
+{ Black simply develops. Open the game with 4.d4: after 4...exd3 5.Bxd3 your pieces come out quickly, for a pawn. About -1. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Nf6 { A good, calm answer: the knight protects e4. } 4. d4 { Open lines before Black consolidates. } 4... exd3 5. Bxd3 Nbd7 6. Qe2 Nxe5 7. Qxe5 Qd6 8. Qe2 g6 9. Nc3 c6 10. O-O Bg7 11. Re1 Bg4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-nd7"]
+[Line "The best answer to 3.Ne5"]
+[Plan "ne5"]
+
+{ Stockfish's answer: Black offers to trade the knight. Step back with 4.Nc4 and play d4. You are a pawn down, about -1. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Nd7 $1 { The best answer: it challenges the knight at once. } 4. Nc4 { Keep the knight. A trade would only help Black. } 4... Ngf6 5. d4 exd3 6. Qxd3 c6 7. a4 Nd5 8. Be2 g6 9. O-O Bg7 10. Qg3 h5 11. Rd1 N7f6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-qd5"]
+[Line "The queen hits the knight"]
+[Plan "ne5"]
+
+{ The queen hits the knight and guards e4. 4.d4 supports the knight and opens the position; Nc3 will gain time on the queen. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Qd5 { The queen attacks the knight and protects e4. } 4. d4 { Protects the knight and opens lines. } 4... exd3 5. Nxd3 e5 6. Nc3 Qe6 7. f4 exf4+ 8. Qe2 f3 9. gxf3 Qxe2+ 10. Bxe2 c6 11. Ne4 Nf6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-bf5"]
+[Line "The bishop guards e4"]
+[Plan "ne5"]
+
+{ The bishop protects e4. Build a centre with 4.d4 and develop. About -0.8. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Bf5 { Protects the pawn and develops. } 4. d4 { Protects the knight and takes the centre. } 4... h5 5. c3 e6 6. Qb3 Qc8 7. Nd2 c6 8. Be2 Nf6 9. O-O Nbd7 10. a4 Nd5 11. a5 Nxe5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-e6"]
+[Line "The closed bishop"]
+[Plan "ne5"]
+
+{ Black shuts in the c8 bishop. 4.Nc3 attacks the e4 pawn at once. About -0.7. } 1. Nf3 { A
+flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same
+position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn.
+If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the
+king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... e6 { Solid, but the bishop on c8 is closed in. } 4. Nc3 { Attacks e4. } 4... Qd4 5. Nc4 Bc5 6. Qe2 Nf6 7. g4 e5 8. Ne3 h6 9. Bg2 Nc6 10. h4 Be6 11. g5 hxg5 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "qd5-exd3"]
+[Line "The queen takes a second pawn"]
+
+{ The usual answer to 4.d3. Don't hurry to take back: 5.Nc3 attacks the queen first, then you recapture with fast development for a pawn. About equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Qd5 { The queen defends e4. } 4. d3 { Attacks e4 again; Nc3 will gain time on the queen. } 4... exd3 { Black grabs a second pawn and opens the position for you. } 5. Nc3 $1 { Gains time on the queen. The d3 pawn won't run away. } 5... Qe5+ 6. Be3 Nf6 7. Qxd3 Nc6 8. O-O-O e6 9. f4 Qa5 10. a3 h6 11. Nge4 Nxe4 12. Nxe4 Be7 13. Kb1 O-O 14. Qb3 Rd8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6"]
+[Id "nf6-e6-qd4"]
+[Line "The queen comes out early"]
+
+{ The queen guards e4 and looks at f2. 6.Qe2 covers everything, wins the e4 pawn back with Nc3xe4, and Black has a queen in the middle that you can chase. About equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. Bc4 $1 { Best. Now both Nxf7 and Bxf7+ are threats: Black has to deal with f7 at once, and only 4...e6 does it well. (The ICBM move 4.d3 is the trickier choice, but it lets Black off the hook with 4...Bg4.) } 4... e6 { The only good answer: the pawn closes the bishop's diagonal to f7. Black is still a pawn up. } 5. Nc3 { Attacks e4 a second time. You win the pawn back next move with one of the knights, with fast development. } 5... Qd4 { The queen protects e4 and hits the c4 bishop. } 6. Qe2 $1 { Protects the bishop and attacks e4 a third time. } 6... Nc6 7. Ncxe4 Ne5 8. Bb3 a5 9. a4 b6 10. O-O h6 11. Nxf6+ gxf6 12. Qe4 Qxe4 13. Nxe4 f5 14. Nf6+ Ke7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "f6"]
+[Line "The f-pawn kick"]
+
+{ Black kicks the knight with the f-pawn. Just take: 4.Nxe4 wins the pawn back, and Black has weakened the king. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... f6 { Attacks the knight but weakens the king's diagonal. } 4. Nxe4 $1 { Takes the pawn and steps out of the attack. } 4... e5 5. Bc4 Bf5 6. d3 Nc6 7. c3 Na5 8. Qa4+ c6 9. Bxg8 Rxg8 10. Nbd2 b5 11. Qc2 Qd5 12. b4 Nb7 13. a4 Be7 14. Nf1 Bg6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "other"]
+[Id "nh6"]
+[Line "The knight on the rim"]
+
+{ Black guards f7 before you attack it. Then nothing guards e4: 4.Nxe4 wins the pawn back with an easy game. Equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nh6 { Protects f7, but nobody protects e4. } 4. Nxe4 { Simply takes the pawn back. } 4... Nf5 5. c3 e5 6. Bc4 Be7 7. O-O O-O 8. d3 Nd6 9. Nxd6 Qxd6 10. f4 Nc6 11. Qe2 Be6 12. Nd2 exf4 13. Ne4 Qd7 14. Bxf4 Bxc4 *
+
+[Event "Tennison Gambit course"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "icbm"]
+[Id "old-h6"]
+[Line "ICBM stopped: the early kick"]
+[Plan "icbm"]
+
+{ Black kicks the knight one move too early for your trick: the d-file is still closed, so Nxf7 doesn't work. Take on e4 instead and you have your pawn back. About equal. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... h6 { The kick comes before ...exd3, and that changes everything. } 5. Nxe4 $1 { No sacrifice this time. 5.Nxf7? only works once the d-file is open. } 5... Nxe4 { What nearly everyone plays: Black trades knights. } 6. dxe4 { Take back. If the queens come off with 6...Qxd1+ 7.Kxd1, material is level and your king is fine without queens on the board. } 6... Qxd1+ 7. Kxd1 e5 8. Bc4 Nd7 9. f3 Nb6 10. Bb3 a5 11. a4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "icbm"]
+[Id "old-bf5"]
+[Line "ICBM stopped: the bishop guards e4"]
+[Plan "icbm"]
+
+{ Black protects e4 with the bishop. 5.Nc3 attacks the pawn again. You stay a little under a pawn down, about -0.8. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... Bf5 { Protects the pawn a second time. } 5. Nc3 { Attacks e4 again and develops. } 5... Bg4 6. Qd2 exd3 7. Bxd3 Nc6 8. Qf4 e5 9. Qc4 Qe7 10. Be3 h6 11. Nge4 Qb4 12. a3 Qxc4 13. Bxc4 Nxe4 14. Nxe4 Rd8 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "icbm"]
+[Id "old-dbg4"]
+[Line "The queen swap"]
+[Plan "icbm"]
+
+{ Black attacks your queen instead of kicking the knight. 6.Nxf7! still works: the knight hits queen and rook, and the queens come off. About -0.3. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... exd3 { Black takes. } 5. Bxd3 { Material is still a pawn down for you, but the bishop is active. } 5... Bg4 { Attacks the queen, but leaves f7 to the king alone. } 6. Nxf7 $1 { Fork first. If Black takes your queen, you take theirs. } 6... Qd5 7. f3 Bxf3 8. Qxf3 Qxf3 9. gxf3 Kxf7 10. Nc3 e6 11. Ne4 Bd6 12. Be3 Nc6 13. O-O-O Ne5 14. Be2 Nxe4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "icbm"]
+[Id "old-e5"]
+[Line "ICBM stopped: the centre"]
+[Plan "icbm"]
+
+{ Black gives the pawn back for the centre. Take it with 5.Nxe4 and develop. About -0.6. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ng5 $1 { The point of the gambit. The knight moves with an attack on e4, and Bc4 next puts a second piece on f7. Your plan: win e4 back (Nc3, Nxe4) and punish any careless move with Bxf7+ or Nxf7. } 3... Nf6 { The most natural move: Black develops and defends e4 with the knight. } 4. d3 $5 { The ICBM gambit: White offers the pawn a second time to open lines for the bishop and the queen. It sets the famous trap, but Black is fine with 4...Bg4 (Stockfish about -1.4, against -0.6 for 4.Bc4). } 4... e5 { Takes the centre and lets the e4 pawn go. } 5. Nxe4 { Take the pawn back. } 5... Nc6 6. Be2 { Develop and castle; f4 later to challenge e5. } 6... b6 7. Nbc3 Bb7 8. Be3 h5 9. Nxf6+ gxf6 10. Bxh5 Nd4 11. Kf1 Rg8 12. Rg1 f5 13. a4 c5 14. Nb5 Qe7 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-f5"]
+[Line "The other h5 check"]
+[Plan "ne5"]
+
+{ Black protects e4 with the f-pawn and opens the way to the king: 4.Qh5+ g6 5.Nxg6. Black has counterplay after 5...Nf6, but you end up better, about +0.6. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... f5 $6 { Protects e4, but opens the diagonal to the king. } 4. Qh5+ $1 { The same check as against 3...f6. } 4... g6 5. Nxg6 $1 { The h-pawn can't take without losing the rook on h8. } 5... Nf6 { Hits the queen and protects the rook's corner: Black's best. } 6. Qh4 Rg8 7. Nxf8 Rxf8 8. d3 Nc6 9. Bg5 Nb4 10. Na3 Qd4 11. c3 Nxd3+ 12. Bxd3 Qxd3 13. Bxf6 Rxf6 14. Qxh7 Be6 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-qd6"]
+[Line "The queen steps to d6"]
+[Plan "ne5"]
+
+{ The queen attacks the knight. Step back with a gain of time: 4.Nc4 hits the queen, then d4 opens the game. About -1. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Qd6 { Attacks the knight. } 4. Nc4 { Moves the knight away and attacks the queen. } 4... Qg6 5. d4 exd3 6. Qxd3 Nc6 7. Qxg6 hxg6 8. Bf4 Be6 9. Bxc7 Rc8 10. Bg3 Bxc4 11. Bxc4 Nd4 12. c3 Rxc4 13. Na3 Ra4 14. cxd4 Rxd4 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-be6"]
+[Line "The bishop blocks f7"]
+[Plan "ne5"]
+
+{ Black covers f7 and c4 with the bishop. 4.d4 takes the centre and Nc3 goes after the e4 pawn. About -0.8. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Be6 { Covers f7 before you attack it. } 4. d4 { Supports the knight and takes space. } 4... g6 5. Nc3 Nf6 6. Bb5+ c6 7. Bc4 Bxc4 8. Nxc4 Bg7 9. O-O O-O 10. Re1 Na6 11. h4 c5 12. d5 Nb4 13. Ne3 Bh6 14. g4 Bxe3 *
+
+[Event "Tennison Gambit course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "ne5"]
+[Id "ne5-qd4"]
+[Line "The queen attacks from d4"]
+[Plan "ne5"]
+
+{ The queen attacks the knight and guards e4. Protect the knight with 4.f4, then c3 and d4 push the queen around. About -1. } 1. Nf3 { A flexible first move: the knight develops and controls e5 and d4. (1.e4 d5 2.Nf3 reaches the same position.) } 1... d5 { Black takes the centre. } 2. e4 $5 { The Tennison Gambit: White offers the e-pawn. If Black takes, the knight jumps to g5, attacking the pawn on e4 and aiming at f7, which only the king defends. } 2... dxe4 { Black accepts and attacks the f3 knight. } 3. Ne5 $6 { The other trick of the gambit. Instead of going to g5 the knight jumps to the middle and waits for a natural mistake. (3.Ng5 is the better move by Stockfish; this one is a surprise weapon.) } 3... Qd4 { Attacks the knight and protects e4. } 4. f4 { Protects the knight. Next c3 hits the queen. } 4... Nd7 5. c3 Qd6 6. d4 exd3 7. Nxd3 Ngf6 8. Nd2 g6 9. Be2 Bg7 10. O-O Nb6 11. Ne5 c6 12. a4 a5 13. Ndc4 Nxc4 14. Nxc4 Qc7 *

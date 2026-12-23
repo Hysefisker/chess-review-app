@@ -1,0 +1,51 @@
+{% extends "base.html" %}{% set page = "openings" %}
+{% block title %}Openings · Chess Review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='openings.css') }}">
+{% endblock %}
+{% block data %}data-course="{{ course }}"{% endblock %}
+{% block main %}
+<main class="op-main openings">
+  <div class="focusbar" id="focusbar" hidden><button class="op-x" id="leave" aria-label="Stop the drill">✕</button><div class="segs" id="segs"></div><b id="segs-text"></b></div>
+  <nav class="crumbs" id="crumbs" aria-label="Where you are" hidden></nav>
+  <header class="op-head">
+    <div class="op-titles"><h1 id="title">Loading…</h1><div id="sub" class="op-sub"></div></div>
+    <div class="chips" id="seg" hidden>
+      <button class="chip" data-mode="study">Study</button><button class="chip" data-mode="drill">Drill</button><button class="chip" data-mode="games">Your games</button><button class="chip" data-mode="explore">Explore</button>
+    </div>
+    <div class="chips" id="plans" hidden>
+    </div>
+  </header>
+
+  <section id="home" class="op-home"></section>
+
+  <section id="study" class="op-study" hidden>
+    <div class="op-boardcol">
+      <div class="op-boardrow">
+        <div class="op-evalbar" id="evalbar" title="Stockfish, from White's side">
+          <div class="op-evalfill" id="evalfill"></div>
+          <span class="op-evalnum" id="evalnum"></span>
+        </div>
+        <div class="op-board" id="board"></div>
+      </div>
+      <div class="op-controls" id="controls">
+        <button data-step="first" title="Start (Home)" aria-label="Start">⏮</button>
+        <button data-step="prev" title="Back (←)" aria-label="Back">◀</button>
+        <button data-step="next" title="Forward (→)" aria-label="Forward">▶</button>
+        <button data-step="last" title="End (End)" aria-label="End">⏭</button>
+        <button data-act="flip" title="Flip the board (F)" aria-label="Flip the board">⇅</button>
+      </div>
+    </div>
+    <div class="op-panel">
+      <div class="op-card op-note" id="note"></div>
+      <div class="op-card op-tabs-card">
+        <div class="chips" id="tabs">
+          <button class="chip on" data-tab="moves">Moves</button><button class="chip" data-tab="tree">Other moves</button><button class="chip" data-tab="engine">Engine</button>
+        </div>
+        <div id="tab-body" class="op-tab-body"></div>
+      </div>
+      <div class="op-card" id="stats"></div>
+    </div>
+  </section>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='openings.js') }}"></script>{% endblock %}

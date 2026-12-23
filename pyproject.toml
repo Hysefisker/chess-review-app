@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]  # the licence as a plain name
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chess-review"
+version = "1.0.0"
+description = "Looks at your own chess games with Stockfish: where they turned, why, and what to practise."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+keywords = ["chess", "stockfish", "analysis", "pgn", "openings"]
+classifiers = [
+    "Environment :: Web Environment",
+    "Framework :: Flask",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment :: Board Games",
+]
+requires-python = ">=3.10"
+dependencies = ["chess>=1.10,<2", "flask>=3.0"]  # chess 2.0 removed chess.svg.Arrow
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+human = ["maia2>=0.11"]
+
+[project.urls]
+Homepage = "https://github.com/Hysefisker/chess-review-app"
+Issues = "https://github.com/Hysefisker/chess-review-app/issues"
+
+[project.scripts]
+chess-review = "chessreview.cli:main"
+
+[tool.setuptools]
+packages = ["chessreview", "chessreview.static", "chessreview.templates"]
+
+[tool.setuptools.package-data]
+chessreview = ["templates/*.html", "static/*", "static/fonts/*", "courses/*"]

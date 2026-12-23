@@ -1,0 +1,1336 @@
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-idea"]
+[Line "One rule for every quiet opening"]
+[Drill "no"]
+
+{ You only need one question: is there a White bishop on f4? If yes, hit the centre with ...c5 and point your queen at b2. If no, bring your own bishop to f5 and then play ...e6. }
+1. d4 d5
+{ White has a pawn in the centre, and now so do you. In 7 out of 10 games White does not continue with c4. Then you are in this course. }
+2. Bf4
+{ The London System, the move you will meet most. Look at what the bishop left behind: nobody protects the pawn on b2 any more. }
+2... Nf6
+{ Your second move against almost everything. The knight comes to its best square and stops White from playing e4. }
+3. e3 c5 { Rule one: bishop on f4, so ...c5. You attack d4 and you open the road for your queen to b6. } 4.
+c3 { White holds the centre with a second pawn. } 4... Nc6 { Another attacker against d4. } 5. Nf3 Qb6
+{ The dream position. Your queen looks at b2 and helps against d4. White has to solve a problem on move six already. }
+6. b3 { A calm way to protect b2. } 6... Bf5
+{ Your last sleeping piece on this side comes out before ...e6. That is rule two, and you use it on its own whenever there is no bishop on f4. One exception: if White's bishop is already on d3, the square f5 is covered. Then you play ...c5 there too. }
+*
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-b2"]
+[Line "The free pawn on b2"]
+[Plan "london"]
+
+{ White develops and forgets b2. You take two pawns, and the queen gets out safely because she can go on to c3. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 $2
+{ The most natural move in the world, and it loses two pawns. White looks at your king and forgets the left side. }
+6... Qxb2 $1
+{ Take it. White's pawn on c3 blocks that square for the knight, so your queen can't be trapped easily. } 7.
+Nbd2 Qxc3
+{ Pawn number two, and the queen attacks the bishop on d3 as well. That is why you are safe: you go on, you don't have to go back. }
+8. Bb5 { White saves the bishop and pins your knight. } 8... Bd7
+{ Breaks the pin. Now ...e6, ...Be7 and castle: you are two pawns up. } 9. O-O e6 10. Rb1 Qa3 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-rook"]
+[Line "The bishop bait on f5"]
+[Plan "london"]
+
+{ The most famous trick against the London. White's queen steps to c2, you offer her a bishop, and b2 falls with the rook in the corner. One thing to remember: chase White's queen with ...e6 before you take the rook. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qc2
+{ The queen protects b2. But she is the only protector, and that is something you can use. } 6... Bf5 $1
+{ Remember it like this: White's queen goes to c2, your bishop goes to f5. Nobody protects the bishop, and that is the point. }
+7. Qxf5 $2 { White takes the present. } 7... Qxb2
+{ Now the rook on a1 is lost. It is stuck behind its own knight. } 8. Be2 { White gets ready to castle. }
+8... e6 $1
+{ Patience! First attack White's queen. If you take the rook at once, she goes back to c2 and your own queen is locked in the corner. One exception: if White puts the knight on d2, take the rook at once, because it is check. }
+9. Qh3
+{ White's queen is far from c2 now. From d3 she could still go back, so there you would chase her again with ...c4. }
+9... Qxa1 { And there is the rook. You gave a bishop for a rook and a pawn. } 10. O-O Be7
+{ Castle next. White still has to save the knight on b1. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-check"]
+[Line "The jump that loses a knight"]
+[Plan "london"]
+
+{ White copies the Jobava London and jumps to b5 to threaten your c7 square. One queen check wins the knight. }
+1. d4 d5 2. Bf4 Nf6 3. Nc3 { The Jobava London. White wants to jump to b5 and take on c7 with a fork. } 3...
+c5 { The same answer as always against the bishop on f4. White has no pawn on c3 now, so d4 is weak. } 4. Nb5
+$2
+{ White threatens to go to c7 with check. But the bishop on f1 is shut in behind the e-pawn, so nobody protects this knight. }
+4... Qa5+ $1
+{ Check, and the queen attacks b5 at the same time. White's only good move is to go back to c3 with the knight. }
+5. c3 $2 Qxb5 { A clean piece. Remember this check: it comes back again and again. } 6. e4
+{ White opens the bishop and attacks your queen. } 6... Qxb2 { Just take another pawn with the queen. } 7.
+Ne2 Nxe4 8. Rb1 Qa3 9. g4 e6 10. Bg2 Nxc3 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-fork"]
+[Line "The pawn that hits two pieces"]
+[Plan "london"]
+
+{ White's queen wants to stay active and goes to a3. Your e-pawn attacks the bishop, and behind the pawn your own bishop attacks the queen. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qb3
+{ White offers to swap queens. This is the best answer. } 6... c4 $1
+{ Push instead of taking. White's queen must move or swap, and in both cases you are happy. } 7. Qa3 $2
+{ She avoids the swap and looks safe here. } 7... e5 $1
+{ Two threats with one pawn: it attacks the bishop on f4, and it opens the line from f8 to a3. } 8. b4
+{ White closes that line. } 8... exf4 { You have won a bishop. } 9. b5 $2
+{ White opens it again to attack your knight. } 9... Bxa3 { And there goes the queen. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-colle"]
+[Line "The easy life with the bishop out"]
+[Plan "nf3"]
+
+{ No White bishop on f4, so rule two: bishop to f5, swap it for White's best attacker, build the wall c6 and e6, castle. }
+1. d4 d5 2. Nf3 { White keeps everything open. Your answer stays the same. } 2... Nf6 3. e3
+{ White shuts in their own bishop on c1. There is nothing to attack on b2, so now you use rule two. } 3...
+Bf5 { Out with the bishop, before ...e6 locks it in. } 4. Bd3 { White offers a swap. } 4... Bxd3
+{ Take it. The bishop on d3 is the piece that attacks h7 in the Colle and the Stonewall. Without it White has no attack. }
+5. Qxd3 c6 $1 { First this pawn! If you play ...e6 at once, White checks on b5 and takes your pawn on b7. }
+6. O-O e6 7. Nbd2 Nbd7 { Everything is protected. Next: bishop to e7 or d6, castle, and later ...c5. } 8. e4
+dxe4 9. Nxe4 Be7 { White has a little more space, you have no weakness at all. } 10. Rd1 O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-centre"]
+[Line "The greedy pawn in the Colle"]
+
+{ White takes your c-pawn. You build a big centre with ...e5, and one careless knight move runs into a fork. }
+1. d4 d5 2. e3 Nf6 3. Bd3
+{ The bishop covers f5, so your bishop can't go there. This is the one exception: now you play ...c5 although there is no bishop on f4. }
+3... c5 { You attack the centre at once. White hasn't got a knight on f3 yet, so ...e5 is in the air. } 4.
+dxc5 $6 { White takes and gives up the centre. } 4... e5 $1
+{ Don't chase the pawn, take the whole centre first. You also threaten ...e4. } 5. Nf3 $2
+{ The natural move, and a mistake. } 5... e4 $1 { A fork: the pawn attacks the bishop and the knight. } 6.
+Be2 $2 { White can only save one. The best try was to put the bishop on b5 with check. } 6... exf3 7. Bxf3
+Bxc5 { You have an extra knight, and you got the pawn back too. } 8. c4 dxc4 9. Qxd8+ Kxd8 10. Nd2 Nc6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-queens"]
+[Line "The queen swap that White regrets"]
+[Plan "london"]
+
+{ White swaps queens on b6. Your rook on a8 wakes up, and your b-pawn runs forward to attack White's pawns. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qb3 c4 $1 7. Qxb6 { The most common choice. } 7... axb6
+{ Doubled pawns, but good ones: the a-file is open for your rook, and the pawns have a job to do. } 8. Nbd2
+b5 $1 { The plan: ...b4 next. Then White's pawn chain is attacked at its root. } 9. Be2 Bf5
+{ Bishop out first, before ...e6. } 10. O-O e6
+{ Now develop the last bishop. When you are ready, push ...b4. The king is quite safe, because the queens are gone. }
+*
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-dodge"]
+[Line "The clever queen steps back"]
+[Plan "london"]
+
+{ White sees the trick on f5 and doesn't take. You have won space and time, and your set-up is easy to play. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qb3 c4 $1 7. Qc2 Bf5 $1
+{ The bait again: bishop to f5 as soon as the queen is on c2. If White takes, you take on b2 and win the rook. }
+8. Qc1 { The best move. The queen protects b2 and stands badly. } 8... e6
+{ Your bishop is outside, so you can close the door. } 9. Nbd2 Be7
+{ Normal moves now: castle, then push the b-pawn with ...Qd8 and ...b5. } 10. Be2 O-O 11. O-O h6
+{ It gives your bishop on f5 a safe home on h7. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-swap"]
+[Line "The queens leave the board"]
+[Plan "london"]
+
+{ White answers your bishop on f5 by taking on c5. All queens and some pawns come off, and the game is level. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qc2 Bf5 $1 7. dxc5
+{ The best answer. White attacks your queen while you attack White's. } 7... Bxc2 { Take first. } 8. cxb6
+axb6 { The position is level. Your rook on a8 has an open file. } 9. Na3 Ba4
+{ The knight attacked your bishop, so it moves. From a4 it covers b5, the square the knight wants. } 10. Nb5
+Ra5 { Two attackers against the knight. That covers the only threat, the jump to c7. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-cheeky"]
+[Line "White gives a bishop to save the rook"]
+[Plan "london"]
+
+{ After taking on f5 White finds a clever idea: a bishop sacrifice on a6, followed by castling. One quiet move keeps your extra material. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qc2 Bf5 $1 7. Qxf5 $2 Qxb2 8. Ba6 $5
+{ White wants to castle, so that the rook on f1 protects its colleague on a1. The bishop is only bait. } 8...
+bxa6 { Take it. } 9. O-O e6 $1
+{ Careful! If you grab the rook on a1 now, White's queen goes back to c2 and your queen is locked in the corner. This pawn move attacks White's queen first. }
+10. Qd3 { She has to retreat. } 10... c4 { Chase her again. Then swap queens on d2. } 11. Qd2 Qxd2
+{ You are a pawn up, and the game becomes easy. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-rescue"]
+[Line "How the queen leaves the corner"]
+[Plan "london"]
+
+{ The best defence after the bait. White goes back to c2 and tries to lock your queen in on a1. Three moves to know: ...c4, ...Ne4 and ...Ba3. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qc2 Bf5 $1 7. Qxf5 $2 Qxb2 8. Be2 e6 $1 9. Qd3
+{ White's best: the queen stays near c2. } 9... c4 $1 { Chase her once more, before you take anything. } 10.
+Qd2 Qxa1 { Now you can take. You are a rook for a bishop up, but your queen needs a way out. } 11. O-O Ne4 $1
+{ It attacks White's queen and the pawn on c3. } 12. Qc2 { White wants to keep your queen in the corner. }
+12... Ba3 $1
+{ The key move. It covers b2, so your queen can go there and offer a swap. If White takes the bishop, your queen escapes with a capture on c3. }
+13. Ng5 Qb2 { The queens come off, and you keep the extra material. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-bishopqc2"]
+[Line "Bishop first, then the queen"]
+[Plan "london"]
+
+{ White plays the bishop to d3 before the knight. The queen comes to c2, you gain time with ...c4 and use the bait on f5 again. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Bd3 { White hurries to stop your bishop. } 5... Qb6
+{ It changes nothing: the queen goes to b6. } 6. Qc2 { White protects b2 and aims at h7. } 6... c4 $1
+{ Push the bishop away with tempo. Now f5 is free. } 7. Be2 Bf5 $1
+{ Queen on c2, bishop to f5. You know it already. } 8. Qxf5 $2 { The same mistake. } 8... Qxb2
+{ The rook on a1 can't get away. } 9. Nf3 e6 { First chase White's queen. The rook doesn't run away. } 10.
+Qh3 Qxa1 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-qc1"]
+[Line "The shy queen on c1"]
+[Plan "london"]
+
+{ White protects b2 from c1. That is safe but passive, and you get your pieces out without any trouble. } 1.
+d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Qc1
+{ The rook on a1 and the queen now stand in each other's way. } 6... Bf5
+{ There is nothing to win at the moment, so develop: bishop out, then ...e6. } 7. Nbd2 e6 8. Be2 Nh5 $1
+{ A useful idea when you have time: chase the bishop on f4. If White lets you take it, you have the two bishops. }
+9. Bg5 h6 { Keep asking. The bishop runs out of good squares. } 10. Bh4 g5 { And now you catch it. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-b3"]
+[Line "The careful pawn on b3"]
+[Plan "london"]
+
+{ White protects b2 with a pawn. You swap the bishops and have a comfortable game. } 1. d4 d5 2. Bf4 Nf6 3.
+e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. b3 Bf5 7. Bd3 Bxd3
+{ The same swap as in the rest of the course. White's attacker is gone. } 8. Qxd3 e6
+{ Close the door now, the bishop is no longer behind it. Here the check on b5 is harmless. } 9. O-O Be7
+{ Castle next. Then your rooks go to c8 and d8 and look at the pawns on c3 and d4. } 10. Nbd2 O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-gambit"]
+[Line "White offers the b-pawn"]
+[Plan "london"]
+
+{ White develops the knight and lets you take on b2. The pawn is good, but you must know the way out. } 1. d4
+d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. Nbd2
+{ Many players know this as a gambit, or they simply don't see your threat. } 6... Qxb2
+{ You may take. There is a pawn on c3, so your queen has a second pawn to eat. } 7. Rb1 { White chases her. }
+7... Qxc3 { The way out goes forward, not back. } 8. Bb5
+{ A pin on your knight. White has play for the two pawns, so be careful for a few moves. } 8... Bd7 9. O-O e6
+{ Open the bishop on f8 and get ready to castle. If White attacks your queen with the rook, go back to a5 and never take that rook. When you have castled, only your extra pawns are left. }
+10. Ba4 Qa5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-dxc5"]
+[Line "White takes on c5 too soon"]
+[Plan "london"]
+
+{ White takes your c-pawn, but b2 is worth more. You collect two pawns and get c5 back later. } 1. d4 d5 2.
+Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. dxc5 $6 { It attacks your queen. Don't take back at once. } 6...
+Qxb2 $1 { The queen moves away with a gain. } 7. Nbd2 Qxc3 { Again c3 is the exit. } 8. Rc1 Qb4
+{ Your queen leaves with a full stomach. She attacks c5 and f4 from here. } 9. Be2 e6
+{ Next you win c5 back with the bishop. } 10. O-O Bxc5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-nd2"]
+[Line "When the bait does not work"]
+[Plan "london"]
+
+{ White has a knight on d2 early. Then the rook on a1 can step to b1, and the trick on f5 fails. Prepare it with ...g6. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nd2
+{ A small difference with a big effect: the knight has left b1. } 5... Qb6 6. Qb3 c4 { Same push. } 7. Qc2 g6
+$1
+{ Stop! With the knight on d2 the bait on f5 is wrong: White takes, you take on b2, and the rook simply goes to b1, where the knight protects it. So protect f5 first. }
+8. Ngf3 Bf5 { Now it is a real threat to White's queen. } 9. Qc1 Nh5 { Hunt the bishop on f4. } 10. Bg3 Nxg3
+{ You have the two bishops. Next ...Bg7 and castle. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-b4"]
+[Line "The pawn storm on b4"]
+[Plan "london"]
+
+{ White pushes the b-pawn at your queen. You take it, and White's king has a hole in front of it. } 1. d4 d5
+2. Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. Nf3 Qb6 6. b4 $2 { Aggressive, but it only loses a pawn. } 6... cxb4
+{ Simply take. } 7. cxb4 e5 $1
+{ A strong blow in the middle. The pawn attacks the bishop on f4 and opens the line from f8 to b4. } 8. Bxe5
+Bxb4+ { Check! White's king is in the open. } 9. Nfd2 Nxe5 10. dxe5 d4 $1
+{ Don't save the knight, open more lines. If White takes it, you take on e3, and White's king is caught in the middle. }
+*
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-c3take"]
+[Line "The extra pawn that never lasts"]
+[Plan "london"]
+
+{ White plays c3 and then takes on c5. Without a knight on f3 there is nobody to stop ...e5. } 1. d4 d5 2.
+Bf4 Nf6 3. e3 c5 4. c3 Nc6 5. dxc5 $6 { White hopes to hold the pawn with b4. } 5... e5 $1
+{ The knight on c6 protects this pawn, and White has no knight on f3. You win time on the bishop. } 6. Bg5
+Bxc5 { Pawn back, big centre, easy development. You are already better. } 7. Nf3 Be6
+{ Protects d5. Next castle. } 8. Nbd2 h6 9. Bh4 Qb6 10. b4 Bd6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-nbd2"]
+[Line "The solid London without c3"]
+[Plan "london"]
+
+{ White brings the knight to d2 and keeps the c-pawn at home. You exchange on d4 and play a calm, healthy game. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. Nf3 { White develops first. No pawn on c3 yet. } 4... Nc6 5. Nbd2
+{ With this order the pawn on b2 is less good for you, because White can take on c5 with tempo. } 5... cxd4
+{ So change the plan: swap once and bring the bishop out. } 6. exd4 Bf5
+{ You have the half-open c-file, White has the e-file. Simple moves now: ...e6, ...Bd6, castle. } 7. c3 e6 8.
+Qb3 { White looks at b7. } 8... Bd6 $1 { Don't be afraid for the b-pawn. You swap the good bishop on f4. } 9.
+Bxd6 Qxd6 10. Qxb7 Rb8 { White got the pawn, and your rook comes alive. } 11. Qa6 Rb6 $1
+{ First chase the queen, then take on b2. White's king is still in the middle. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-lostbishop"]
+[Line "A bishop with nobody behind it"]
+[Plan "london"]
+
+{ In the London many players put the bishop on d3 without thinking. Here the knight on d2 blocks the queen, and the bishop is simply lost. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. Nf3 Nc6 5. Nbd2 cxd4 6. exd4 Bf5 7. c3 e6 8. Bd3 $4
+{ White wants to swap bishops. But the knight on d2 stands between the queen and d3. } 8... Bxd3
+{ Always check it: does anybody take back? Here nobody can. } 9. Ne5 { White tries to win the bishop on d3. }
+9... Nxe5 10. dxe5 Nd7 { Fine, you keep the extra piece. Your knight now looks at e5. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-bb5"]
+[Line "The pin and the check"]
+[Plan "london"]
+
+{ White pins your knight. Your queen check on a5 asks an awkward question: only one move saves the bishop. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. Nf3 Nc6 5. Bb5 { A pin, and White gets ready to castle. } 5... Qa5+ $1
+{ You know this check from the first chapter. It attacks the bishop on b5 too. } 6. Nc3
+{ The only good move. After c3 or a knight on d2 you just take the bishop. } 6... Ne4
+{ Attack the pinned knight a second time. } 7. O-O { White gives a pawn for quick development. } 7... Nxc3 8.
+Bxc6+ bxc6 9. bxc3 Qxc3
+{ You have a pawn, White has active pieces. Finish your development with ...e6 or ...g6. The game is level. }
+10. Ne5 g6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-nc3"]
+[Line "The knight in front of the pawn"]
+[Plan "london"]
+
+{ White puts the knight on c3. So the pawn can't support d4 any more, and your pieces all aim at it. } 1. d4
+d5 2. Bf4 Nf6 3. e3 c5 4. Nf3 Nc6 5. Nc3 cxd4 { Take now. White has no c-pawn to help. } 6. exd4 Bg4
+{ The pin on the knight f3 is a pin on the protector of d4. That is more useful than f5 here. } 7. Be2
+{ White breaks the pin. } 7... e6 { Next comes ...Bd6 to swap the bishop on f4. } 8. Ne5 Bxe2 9. Nxe2 Bd6
+{ You have solved all your problems. Castle, then use the c-file. } 10. c3 Bxe5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-h3hit"]
+[Line "Chasing the wrong bishop"]
+[Plan "london"]
+
+{ White asks your bishop on g4 to leave. It leaves by taking the protector of d4. } 1. d4 d5 2. Bf4 Nf6 3. e3
+c5 4. Nf3 Nc6 5. Nc3 cxd4 6. exd4 Bg4 7. h3 $6 { Many players do this without thinking. } 7... Bxf3
+{ Take! The knight was protecting d4. } 8. Qxf3 $2
+{ The normal way to take back, and it loses a pawn. White had to take with the ugly g-pawn. } 8... Nxd4
+{ The pawn on d4 is gone, and White's queen is attacked. } 9. Qd3 Nc6 { Back home with a full extra pawn. }
+10. O-O-O e6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-castle"]
+[Line "White castles and forgets b2"]
+[Plan "london"]
+
+{ White has no pawn on c3 and just castles. You take on b2 and lock the position with ...c4. } 1. d4 d5 2.
+Bf4 Nf6 3. e3 c5 4. Nf3 Nc6 5. Bd3 Qb6
+{ The queen goes to b6 whenever White does not have the b-pawn protected. } 6. O-O $6
+{ White castles and hopes that b2 is poisoned. } 6... Qxb2 7. Nbd2 c4 $1
+{ Very important. It pushes the bishop back and keeps the c-file closed, so White gets no attack for the pawn. }
+8. Be2 e6 { Now develop. } 9. Rb1 Qa3 { Your queen still has squares. You are a pawn up. } 10. Ne5 Be7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-poison"]
+[Line "When b2 is really poisoned"]
+[Plan "london"]
+
+{ A knight on c3 changes everything: it jumps to b5 and hunts your queen. First chase the bishop with ...c4, and only then take. }
+1. d4 d5 2. Bf4 Nf6 3. e3 c5 4. Nf3 Nc6 5. Bd3 Qb6 6. Nc3 $6
+{ Here is the poison. If you take on b2 now, the knight jumps to b5 with threats on c7 and against your queen. Rule: a knight on c3 means look twice. }
+6... c4 $1 { The right order. The bishop on d3 has to move. } 7. Be2 Qxb2
+{ Now you can take. White's knight on c3 is attacked too. } 8. Na4 Qa3
+{ The queen goes out through a3. You are a pawn up. } 9. c3 Ne4 10. Rb1 Nxc3 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-dxc5nf3"]
+[Line "The pawn hunter meets a pin"]
+[Plan "london"]
+
+{ White takes on c5 early. You don't rush: pin the knight, and then the pawn comes back. } 1. d4 d5 2. Bf4
+Nf6 3. e3 c5 4. dxc5 { White takes at once. } 4... Nc6
+{ Develop first. You want to play ...e5 and win the pawn back with tempo. } 5. Nf3 { This stops ...e5. } 5...
+Bg4 { So pin the knight that stops it. Now ...e5 is a threat again. } 6. Be2 e6
+{ The simplest way to win the pawn back. } 7. O-O Bxc5 { Level material and easy moves: castle, rook to c8. }
+8. c4 O-O 9. Nbd2 Be7 10. h3 Bxf3 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-b4e5"]
+[Line "Holding on with b4"]
+[Plan "london"]
+
+{ White protects the extra pawn with the b-pawn and falls behind. The e-pawn does the work. } 1. d4 d5 2. Bf4
+Nf6 3. e3 c5 4. dxc5 Nc6 5. b4 $6 { Greedy. White has no pieces out except one bishop. } 5... e5 $1
+{ You attack the bishop and open the line for your own bishop on f8. The pawn on b4 hangs. } 6. Bg3 Nxb4
+{ You have your pawn back and a big centre. White will take on e5, and you take on c5. } 7. Bxe5 Bxc5
+{ All your pieces come out quickly, White's king is still in the middle. } 8. Nf3 O-O 9. c3 Ne4 10. Nbd2 Qe7
+*
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-h3"]
+[Line "The little move to h3"]
+[Plan "london"]
+
+{ White saves the bishop from ...Nh5 with h3. That costs a move, and you use it. } 1. d4 d5 2. Bf4 Nf6 3. h3
+{ Now the bishop can hide on h2. But it is slow. } 3... c5 { The same rule. } 4. e3 Nc6 5. Nf3 Qb6
+{ You know the set-up by heart now. } 6. Nc3 { The poison again: don't take on b2. } 6... a6 $1
+{ Quiet and good. The knight can't jump to b5 any more, and your queen can go back to a7. } 7. a3
+{ White sets a trap: if you take, the knight goes to a4 and catches your queen. } 7... cxd4
+{ Swap in the centre and go on with ...Bf5. } 8. exd4 Bf5 9. b4 e6 10. Na4 Qd8 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-c4"]
+[Line "The London player changes plan"]
+[Plan "london"]
+
+{ White pushes c4 after all. You already have ...c5 on the board, so you swap and get active pieces. } 1. d4
+d5 2. Bf4 Nf6 3. e3 c5 4. c4 { Now all four centre pawns touch. } 4... cxd4 { Swap first. } 5. exd4 Bg4 $1
+{ It develops with an attack on the queen. } 6. Be2 { White blocks. } 6... Bxe2 7. Nxe2 dxc4
+{ White has a lonely pawn on d4. It needs protection for the rest of the game. } 8. Nd2 e6 9. O-O Be7 10.
+Nxc4 O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "london"]
+[Id "lon-nf3first"]
+[Line "The other move order"]
+[Plan "london"]
+
+{ White plays the knight before the e-pawn. Your moves are exactly the same. } 1. d4 d5 2. Bf4 Nf6 3. Nf3
+{ Only the order is different. } 3... c5 { You don't have to change anything. } 4. c3 Nc6
+{ White has no pawn on e3 yet, but don't take on d4: you want ...Qb6. } 5. dxc5
+{ Without a pawn on e3 this looks tempting. } 5... e6 $1
+{ Here ...e5 is not possible because of the knight on f3. But your bishop wins the pawn back. } 6. b4 a5 $1
+{ Attack the pawn chain at once, before White can support it. } 7. b5 Ne7 8. b6 Nc6 9. Bc7 Qd7 10. e3 Bxc5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-colle"]
+[Line "The Colle System"]
+[Plan "nf3"]
+
+{ The Colle player wants the bishop on d3 and the push e4. You swap that bishop and take the sting out of the whole system. }
+1. d4 d5 2. Nf3 Nf6 3. e3 Bf5 4. Bd3 Bxd3 5. Qxd3 c6 $1 6. c4 { White plays for space. } 6... e6 7. Nc3 Nbd7
+{ Protects f6 and supports ...e5 or ...c5 later. } 8. O-O Bd6
+{ You are ready to castle. This is also a very common position in the Slav. } 9. e4 dxe4 10. Nxe4 Nxe4 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-cxd3"]
+[Line "The pawn takes back"]
+[Plan "nf3"]
+
+{ White takes back with the c-pawn and wants a big centre with e4. You stay solid. } 1. d4 d5 2. Nf3 Nf6 3.
+e3 Bf5 4. Bd3 Bxd3 5. cxd3 { White gets a c-file and more centre pawns, but the pawn on d3 is a bit weak. }
+5... c6 { The same wall. The pawn on d5 is now rock solid. } 6. O-O e6 7. Nc3 Be7
+{ Castle, then play ...c5 when you are ready. } 8. e4 O-O 9. Be3 b6 10. Rc1 c5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-slav"]
+[Line "The Colle turns into a Slav"]
+[Plan "nf3"]
+
+{ White plays e3 and then c4. With ...c6 you reach a good Slav: your bishop is already outside. } 1. d4 d5 2.
+Nf3 Nf6 3. e3 Bf5 4. c4 { White attacks the centre and plans the queen to b3. } 4... c6
+{ Protects d5, and your queen can go to c7 or b6. This is a Slav: the course "Slav" goes on from here. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-qg"]
+[Line "Knight first, then the gambit"]
+[Plan "nf3"]
+
+{ White plays the Queen's Gambit one move later. Your answer is the Slav. } 1. d4 d5 2. Nf3 Nf6 3. c4
+{ Now it is a Queen's Gambit. } 3... c6
+{ The Slav, exactly as after 1.d4 d5 2.c4 c6. The course "Slav" goes on from here. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-quiet"]
+[Line "The timid bishop"]
+
+{ White doesn't challenge your bishop at all. Then keep it, finish the set-up and take over the centre. } 1.
+d4 d5 2. Nf3 Nf6 3. e3 Bf5 4. Be2 { White avoids the swap. } 4... e6 { Bishop out, door closed. } 5. O-O Bd6
+{ A more active square than e7. It looks at h2. } 6. b3 { White wants the other bishop on b2. } 6... Nbd7
+{ Supports ...e5 and ...c5. } 7. Bb2 O-O 8. Nbd2 Ne4
+{ A strong square: your bishop on f5 and the d-pawn both support the knight. } 9. a4 Qf6 10. c3 c6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-london"]
+[Line "The London by the other door"]
+[Plan "nf3"]
+
+{ Knight first and then the bishop to f4: it is the London again. Rule one: ...c5, ...Nc6, ...Qb6. } 1. d4 d5
+2. Nf3 Nf6 3. Bf4 { The London after all. The bishop stands on f4, so rule one counts. } 3... c5 4. e3 Nc6 5.
+c3 { You have reached the main position of the London chapter. } 5... Qb6 6. Qb3 c4 7. Qc2 Bf5 $1 8. Qc1 e6
+9. Nbd2 Be7 10. Be2 O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-lontake"]
+[Line "White grabs on c5"]
+[Plan "nf3"]
+
+{ White takes on c5 before playing e3. You develop, and the attempt to keep the pawn costs more than it brings. }
+1. d4 d5 2. Nf3 Nf6 3. Bf4 c5 4. dxc5 { White takes, and hopes to keep the pawn with b4. } 4... Nc6
+{ The same calm answer as in the London chapter. } 5. b4 $2 { Now it goes wrong. } 5... Nxb4
+{ Just take it. The pawn on c5 falls later as well. } 6. Nc3 e6 { Your bishop on f8 looks at c5 now. } 7. a3
+Nc6 8. e4 Bxc5 9. exd5 exd5 10. Bd3 O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-lonnc3"]
+[Line "Two knights and a bishop"]
+[Plan "nf3"]
+
+{ White develops everything quickly but leaves d4 without a pawn's support. } 1. d4 d5 2. Nf3 Nf6 3. Bf4 c5
+4. Nc3 Nc6 { Keep the pressure on d4. } 5. Nb5 { The jump again. And again nobody protects it. } 5... Qa5+ $1
+{ The check that wins the knight. By now you play it in one second. } 6. Bd2 $2
+{ White blocks and attacks your queen. But the knight is still not protected. The only good move was back to c3. }
+6... Qxb5 { Take the knight. White's bishop on f1 is still shut in. } 7. e4 Qb6 8. exd5 Nxd4 9. a4 a6 10. Bc4
+Qc7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-nc3"]
+[Line "Knights before pawns"]
+[Plan "nf3"]
+
+{ White blocks the c-pawn with the knight. So White will never be fast in the centre, and rule two gives you a comfortable game. }
+1. d4 d5 2. Nf3 Nf6 3. Nc3 { White wants e4. Your knight and soon your bishop stop that. } 3... Bf5
+{ It covers e4. No bishop on f4 at this moment, so rule two. } 4. Bf4
+{ Now it comes, but your bishop is already out. So just go on. } 4... e6 5. e3 c6
+{ Keeps the knight away from b5, for good. } 6. Bd3 Bxd3 7. Qxd3 Nbd7
+{ Next ...Be7 and castle. Later ...c5. } 8. O-O Be7 9. h3 Rc8 10. Rfd1 c5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-nc3e3"]
+[Line "The knight behind its own pawn"]
+[Plan "nf3"]
+
+{ White combines the knight on c3 with e3. That is the slowest set-up of all, and you play your usual moves. }
+1. d4 d5 2. Nf3 Nf6 3. Nc3 Bf5 4. e3 { White's bishop on c1 is shut in, yours is not. } 4... e6 5. Bd3 Bxd3
+6. Qxd3 c6 { Again the wall, and no check on b5. } 7. O-O Nbd7 { Next ...Bd6 or ...Be7 and castle. } 8. e4
+dxe4 9. Nxe4 Be7 10. Rd1 O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-torre"]
+[Line "The Torre Attack"]
+[Plan "nf3"]
+
+{ White's bishop goes to g5. It isn't on f4, so rule two: bishop to f5 and then the wall. } 1. d4 d5 2. Nf3
+Nf6 3. Bg5 { The Torre Attack. White wants to pin or take your knight. } 3... Bf5 { Your usual answer. } 4.
+e3 e6 5. Bd3 Bxd3 6. Qxd3 c6 { The wall. It also stops the check on b5. } 7. O-O Nbd7
+{ This protects the knight on f6. Next ...Be7 and castle. } 8. Nbd2 Be7 9. c4 a5 10. Rfc1 h6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-torretake"]
+[Line "The bishop takes the knight"]
+[Plan "nf3"]
+
+{ White gives a bishop for your knight. Take back with the e-pawn and enjoy the open lines. } 1. d4 d5 2. Nf3
+Nf6 3. Bg5 Bf5 4. Bxf6 { White doubles your pawns. } 4... exf6
+{ Take with this pawn. Your bishop on f8 and your rook get free at once, and you have the two bishops. } 5.
+e3 c6 { Protects d5, which has lost its neighbour. } 6. Bd3 Bxd3 7. Qxd3 Bd6 8. O-O O-O
+{ Your king is safe. Put a rook on e8 and play ...f5 to hold e4. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-g3"]
+[Line "The quiet bishop on g2"]
+[Plan "nf3"]
+
+{ White plays like in the Catalan. Your bishop takes the good diagonal, and the wall on d5 stops the one on g2. }
+1. d4 d5 2. Nf3 Nf6 3. g3 { White's bishop goes to g2 and looks at d5. } 3... Bf5 4. Bg2 e6
+{ The wall on d5 makes the bishop on g2 short-sighted. } 5. O-O Be7
+{ Simple development. You castle on the next move. } 6. c4 { White tries to open the diagonal. } 6... c6
+{ Keep it closed. } 7. Nc3 O-O { Next ...h6 and ...Nbd7. The bishop gets a house on h7. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-qb3"]
+[Line "The queen attacks b7"]
+[Plan "nf3"]
+
+{ White uses the absence of your bishop and attacks b7. The queen protects it from c8. } 1. d4 d5 2. Nf3 Nf6
+3. c3 { A shy pawn move. } 3... Bf5 4. Qb3
+{ The usual question for players who bring this bishop out early: what about b7? } 4... Qc8
+{ It looks passive, but everything is protected and the queen comes out again later. } 5. Bf4 e6 6. e3 c5
+{ Now you play in the centre while White's queen stands in front of the b-pawn. } 7. c4 a6 8. Nbd2 cxd4 9.
+Nxd4 Bg6 10. cxd5 Nxd5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-h3"]
+[Line "The pawn hunt on the right"]
+[Plan "nf3"]
+
+{ White chases your bishop with h3 and g4. The bishop drops back, and White's king has lost its shelter. } 1.
+d4 d5 2. Nf3 Nf6 3. h3 { It prepares g4. } 3... Bf5 4. g4 { White pushes forward. } 4... Bg6
+{ Just go back one step. The bishop still looks at the whole diagonal. } 5. Ne5 { White wants to take it. }
+5... Nbd7
+{ Ask the knight to swap. If White takes on g6, take back with the h-pawn: your rook gets an open file. } 6.
+Nxg6 hxg6 7. Bg2 e6 8. c4 c6 9. Qb3 Qc7 10. Nc3 Nb6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-nbd2"]
+[Line "A knight without a plan"]
+[Plan "nf3"]
+
+{ White develops slowly. You play the rule-two moves and are already equal. } 1. d4 d5 2. Nf3 Nf6 3. Nbd2
+{ White thinks about e4. } 3... Bf5 { This stops e4. } 4. e3 e6 5. Be2 h6
+{ It makes a hole on h7 for your bishop, so White can't win it with the knight to h4. } 6. O-O Bd6
+{ Castle next. Later push ...e5 or ...c5. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-b3"]
+[Line "The second bishop goes to b2"]
+
+{ White prepares a bishop on the long diagonal. But the pawn on d4 blocks it. } 1. d4 d5 2. Nf3 Nf6 3. b3 Bf5
+4. Bb2 { The bishop looks at its own pawn on d4. } 4... e6 5. e3 Be7 6. Bd3 Bxd3 7. Qxd3 O-O
+{ You are castled, and the attacker on d3 is gone. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-colle"]
+[Line "Pin the Colle knight"]
+
+{ White puts the bishop on d3 early. You answer ...c5 and pin the knight on f3 as soon as it appears. } 1. d4
+d5 2. e3 { White shuts in the bishop on c1, so b2 stays protected. } 2... Nf6 3. Bd3 c5 4. c3
+{ The triangle c3, d4, e3: that is the Colle and the Stonewall. } 4... Nc6 5. Nf3 Bg4 $1
+{ The bishop couldn't go to f5, so it goes to g4 and pins the knight. White's push e4 is now difficult. } 6.
+Nbd2 e6 7. O-O Bd6 { Your pieces stand actively and you will castle next. } 8. h3 Bh5 { Keep the pin. } 9.
+dxc5 Bxc5 10. a3 O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-queenb3"]
+[Line "The queen walks into a fork"]
+
+{ White breaks the pin by attacking b7. Your c-pawn attacks queen and bishop at the same time. } 1. d4 d5 2.
+e3 Nf6 3. Bd3 c5 4. c3 Nc6 5. Nf3 Bg4 6. Qb3 $2 { White attacks b7 and thinks you have to protect it. } 6...
+c4 $1 { A pawn fork: queen and bishop. White loses a piece. } 7. Qxb7
+{ White takes a pawn and attacks your knight. } 7... Na5 $1
+{ The knight saves itself and attacks the queen. The bishop on d3 still hangs. } 8. Qb5+ Bd7
+{ Block with another attack on the queen. } 9. Qa6 cxd3 { There is the bishop. } 10. Ne5 e6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-nf3"]
+[Line "The Colle without c3"]
+
+{ White castles quickly. You pin the knight all the same. } 1. d4 d5 2. e3 Nf6 3. Bd3 c5 4. Nf3 Nc6 5. O-O
+Bg4 { The pin comes in every line with the bishop on d3. } 6. c3 e6 7. h3 Bh5
+{ Don't take yet. The pin annoys White more than the lost bishop would. } 8. Nbd2 Be7 9. b3 O-O 10. Bb2 Qc7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-dxc5"]
+[Line "White hangs on to the extra pawn"]
+
+{ White takes on c5 and protects with b4. You break up the pawns with ...a5 and ...b6. } 1. d4 d5 2. e3 Nf6
+3. Bd3 c5 4. dxc5 $6 e5 $1 5. b4 { White holds on to the pawn. } 5... a5 $1 { Attack the chain at once. } 6.
+c3 axb4 7. cxb4 b6 $1 { The second hit. The chain falls apart. } 8. cxb6 Bxb4+
+{ Check, and soon you take on b6. You have the centre, White has none. } 9. Nd2 Qxb6 10. Ne2 Nbd7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-stonewall"]
+[Line "The Stonewall Attack"]
+
+{ White builds a wall with c3, d4, e3 and f4 and dreams of an attack on h7. The hole on e4 is yours. } 1. d4
+d5 2. e3 Nf6 3. Bd3 c5 4. c3 Nc6 5. f4
+{ The Stonewall. White wants a knight on e5 and the queen on h5. The price: White can never chase you from e4 with a pawn, and the bishop on c1 is buried. }
+5... Bg4 $1 { You bring your bishop out in front of your own wall. } 6. Nf3
+{ Now it is pinned and can't go to e5. } 6... e6 7. O-O Bd6 { This bishop also looks at e5. } 8. Nbd2 O-O
+{ Castle now. The pin stops White's attack before it starts. } 9. Qe1 Bf5 $1
+{ White left the pin and wants to swing the queen to h4. Offer the swap of the bishop that aims at h7. } 10.
+Bxf5 exf5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-ne2"]
+[Line "The knight on e2"]
+
+{ White keeps the f-pawn free and puts the knight on e2. Then nobody watches e5, so you take it. } 1. d4 d5
+2. e3 Nf6 3. Bd3 c5 4. c3 Nc6 5. Ne2 { No knight on f3 means: no control of e5. } 5... e5 $1
+{ Take the centre. You threaten ...e4 with an attack on the bishop. } 6. dxe5 Nxe5
+{ Your knight attacks the bishop on d3. } 7. O-O Nxd3 { Take the bishop that wanted to attack h7. } 8. Qxd3
+Bd6 { You have the two bishops and an open game. } 9. Nd2 O-O 10. Rd1 Qc7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-early-f4"]
+[Line "The Stonewall in a hurry"]
+
+{ White plays f4 before the bishop goes to d3. Then your bishop gets to f5 and the Stonewall has lost its point. }
+1. d4 d5 2. e3 Nf6 3. f4 { White shows the plan too early. } 3... Bf5 $1
+{ f5 is free, so rule two. From here the bishop controls e4 and White's attack on h7 will never come. } 4.
+Nf3 e6 5. Bd3 Bxd3 6. Qxd3 c5
+{ Here you already have ...e6 on the board, so go straight for the centre. You can block the check on b5. }
+7. Qb5+ Qd7 { Offer the queens. White is left with weak squares and a bad bishop. } 8. Qxd7+ Nbxd7 9. c3 h6
+10. Nbd2 Rc8 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-nc3"]
+[Line "The locked-in knight"]
+
+{ White blocks the c-pawn. You use rule two and have an easy game. } 1. d4 d5 2. e3 Nf6 3. Nc3
+{ The knight blocks its own c-pawn. } 3... Bf5 4. Bd3 Bxd3 5. Qxd3 c6
+{ Before ...e6, because of the check on b5. } 6. Nf3 e6 7. e4 { White gets the push in. } 7... dxe4 8. Nxe4
+Nxe4 9. Qxe4 Nd7 { White has a bit more space. You will play ...Nf6 with an attack on the queen. } 10. c3 Bd6
+*
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-knight"]
+[Line "The knight before the bishop"]
+
+{ White plays the Colle in the usual order and leaves f5 free for one moment. That moment is enough. } 1. d4
+d5 2. e3 Nf6 3. Nf3 { White's bishop isn't on d3 yet, so f5 is free. } 3... Bf5 4. Ne5
+{ White tries to be active with one piece. } 4... Nbd7
+{ Offer the swap at once. White has moved this knight twice already. } 5. Bd3 Bxd3 { The usual swap. } 6.
+Qxd3 c6 { And the usual wall. The check on b5 is impossible now. } 7. O-O e6 8. Nd2 Nxe5 9. dxe5 Nd7 10. f4
+a5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-c4"]
+[Line "The gambit in slow motion"]
+
+{ White plays e3 and then c4. You are in the Slav, and your bishop can go to f5. } 1. d4 d5 2. e3 Nf6 3. c4
+c6 { The Slav. The course "Slav" goes on from here. } 4. Nc3 Bf5
+{ White has shut in one bishop, you bring yours out. That is all you want. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-bb5check"]
+[Line "The check that helps you"]
+
+{ Beginners love this check. You gain time with the c-pawn. } 1. d4 d5 2. e3 Nf6 3. Bb5+ $6
+{ It attacks nothing. } 3... c6 { A useful move for you, and the bishop has to move again. } 4. Bd3 c5
+{ White's bishop is on d3, so you play ...c5 here too. You used two moves for this pawn, White used two for the bishop. }
+5. Nf3 Nc6 6. O-O { Now it is a Colle, so you know the pin. } 6... Bg4 7. Be2 e6 8. h3 Bh5 9. b3 Rc8 10. Bb2
+Bxf3 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-greek"]
+[Line "The sacrifice on h7"]
+[Drill "no"]
+
+{ This is what Colle and Stonewall players dream of. Watch how it works, and why your bishop goes out early in this course. }
+1. d4 d5 2. e3 Nf6 3. Bd3 e6
+{ Not our move! Your bishop on c8 is shut in now, and the one on d3 stays alive. } 4. Nf3 Bb4+ 5. Nc3 O-O 6.
+O-O b6 { You make normal moves, but there is no pressure on White. } 7. e4 Bb7 $2
+{ It allows the push that everything depends on. } 8. e5 Nfd7
+{ The knight had to leave f6, and it was the guard of h7. } 9. Bxh7+ $1
+{ The Greek gift. White gives a bishop to pull your king out. } 9... Kxh7 10. Ng5+
+{ With the bishop on c1 behind it, this knight is protected. } 10... Kg8 { Going to g6 loses too. } 11. Qh5
+{ Threatens mate on h7. The only way out is to give the queen for the knight on g5. } 11... Re8
+{ Making room for the king loses faster. } 12. Qxf7+ Kh8 13. Qh5+ Kg8 14. Qh7+ Kf8 15. Qh8+ Ke7
+{ Now the queen takes on g7 and it is mate. So remember the three pieces White needs: bishop on d3, knight to g5, queen to h5. Take one away and the attack is dead. That is why you swap the bishop with ...Bf5 or pin the knight with ...Bg4. }
+*
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-be2"]
+[Line "The bishop on e2"]
+
+{ White develops without any threat. The square f5 is free, so your bishop goes there. } 1. d4 d5 2. e3 Nf6
+3. Be2 { The bishop does not look at f5, so rule two applies. } 3... Bf5 4. Nf3 e6 5. O-O Bd6 6. c4 c6
+{ With a white pawn on c4 you support d5 with the c-pawn. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-h3"]
+[Line "The careful h-pawn"]
+
+{ White stops a pin that you were not planning. Use the free move. } 1. d4 d5 2. e3 Nf6 3. h3 Bf5
+{ No bishop on f4 and none on d3, so yours comes out. } 4. Bd3 Bxd3 { Swap the attacker, as always. } 5. Qxd3
+c6 { First this pawn, because the queen wants to give check on b5. } 6. Nf3 e6 7. O-O Nbd7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-jobava"]
+[Line "The Jobava London"]
+
+{ White's knight and bishop both look at c7. You swap in the centre, and one small pawn move takes away the jump. }
+1. d4 d5 2. Nc3 { The knight blocks the c-pawn. White wants quick play with pieces. } 2... Nf6 3. Bf4
+{ The Jobava London, the most popular set-up here. } 3... c5 4. e3
+{ Rule one: bishop on f4, ...c5. Now the bishop on f1 protects b5. So from here the jump is a real threat. }
+4... cxd4 { Swap first. } 5. exd4 a6 $1
+{ Remember this one! It stops the knight. If you play ...Nc6 at once, the knight goes to b5 and you are in trouble on c7. }
+6. Nf3 Nc6 7. Bd3 Bg4 { Pin the knight that protects d4. White has to watch that pawn all the time. } 8. Be2
+e6 9. O-O Bd6 10. Ne5 Bxe2 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-ne5"]
+[Line "The Jobava knight on e5"]
+
+{ White's best try is a quick knight to e5. You meet it with a modest bishop move, and the usual bishop to d3 then loses a pawn. }
+1. d4 d5 2. Nc3 Nf6 3. Bf4 c5 4. e3 cxd4 5. exd4 a6 $1 6. Nf3 Nc6 7. Ne5
+{ White wants to attack and stops your bishop from going to g4. } 7... Bd7
+{ It protects c6. If White takes this bishop, White has lost the best knight. } 8. Bd3 $6
+{ Natural, but look at d4: the bishop now stands between the queen and the pawn. } 8... Nxd4 $1
+{ A free pawn. } 9. Be3 $6 { White attacks your knight. } 9... Nc6 { Back again, with a healthy extra pawn. }
+10. Nxd7 Qxd7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-dxc5"]
+[Line "Two knights, one check"]
+
+{ White takes on c5. Your d-pawn chases the knight, and the familiar check wins it. } 1. d4 d5 2. Nc3 Nf6 3.
+Bf4 c5 4. dxc5 $6 { White gives up the centre. } 4... d4 $1 { Attack the knight. Where can it go? } 5. Nb5 $2
+{ The square everybody chooses. } 5... Qa5+ $1 { Check, and the knight on b5 falls. } 6. c3 Qxb5 7. e4 $6
+{ White opens an attack on your queen. } 7... Qxb2
+{ The safe square, and one more pawn. Don't go back to b6: the pawn on c5 would take you. } 8. Rb1 Qxc3+ 9.
+Bd2 Qa3 10. Qc2 Nc6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-dxc5back"]
+[Line "The knight goes home"]
+
+{ White knows the check and goes back to b1. You have won time and take the centre. } 1. d4 d5 2. Nc3 Nf6 3.
+Bf4 c5 4. dxc5 $6 d4 $1 5. Nb1 { Two moves for nothing. } 5... e5 $1
+{ A second attack with tempo. White can take, but it costs time. } 6. Bxe5 Nc6
+{ Now the bishop is attacked. You develop with every move. } 7. Bxf6 Qxf6
+{ You are a pawn or two down for a moment, but all your pieces come out and b2 and c5 are weak. } 8. Nf3 Bxc5
+9. g3 Bf5 10. a3 h5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-veresov"]
+[Line "The Veresov Attack"]
+
+{ White pins the knight and wants to push e4. Bishop to f5 stops it and keeps your game simple. } 1. d4 d5 2.
+Nc3 Nf6 3. Bg5 { The Veresov Attack. White wants e4. } 3... Bf5
+{ The bishop isn't on f4, so rule two. Yours now guards e4. } 4. e3 e6 5. Bd3 Bxd3 6. Qxd3 c6
+{ The usual wall. } 7. Nf3 Nbd7 8. O-O Be7 9. Ne2 Ne4 10. Bxe7 Qxe7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-vertake"]
+[Line "The Veresov swap"]
+
+{ White takes the knight. You get the bishop pair and open lines. } 1. d4 d5 2. Nc3 Nf6 3. Bg5 Bf5 4. Bxf6
+{ White hopes the doubled pawns are weak. } 4... exf6
+{ Always with the e-pawn in this course: quick development comes first. } 5. e3 c6 { Protects d5. } 6. Bd3
+Bxd3 7. Qxd3 Bb4 { Get ready to castle. You can also take on c3 if White wants to push e4. } 8. Ne2 O-O 9. a3
+Bxc3+ 10. Nxc3 Nd7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-verf3"]
+[Line "The hidden threat of e4"]
+
+{ White plays f3 and wants to push e4 against your bishop. The automatic ...e6 would be a mistake here. } 1.
+d4 d5 2. Nc3 Nf6 3. Bg5 Bf5 4. f3 { White wants e4 with an attack on your bishop. } 4... Nbd7 $1
+{ Careful, this is the one place where ...e6 is wrong: White pushes e4, and with the knight on f6 pinned to your queen you lose material. This move breaks the pin. }
+5. e4 { White does it anyway. } 5... dxe4 { Now you can take. } 6. fxe4 Nxe4 7. Nxe4 Bxe4 8. Qe2 Bg6
+{ The bishop is safe at g6. You have a healthy extra pawn. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-knights"]
+[Line "Two knights and the pin"]
+
+{ White develops both knights and then the bishop to g5. The square f5 is waiting for your bishop. } 1. d4 d5
+2. Nc3 Nf6 3. Nf3 { No bishop on f4, so rule two: your bishop goes to f5. } 3... Bf5 4. Bg5 e6
+{ Now the bishop on f8 can go to e7 and break the pin. } 5. e3 c6 6. Bd3 Bxd3 7. Qxd3 Nbd7
+{ The usual position. Next ...Be7, castle, and ...c5 later. } 8. e4 h6 9. Bh4 dxe4 10. Nxe4 Qa5+ *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-bdg"]
+[Line "The Blackmar-Diemer Gambit"]
+
+{ White gives a pawn for quick development. Take it, bring the bishop to f5, play ...e6 and give White nothing to attack. }
+1. d4 d5 2. Nc3 Nf6 3. e4 { The move White was aiming for. It is a gambit. } 3... dxe4
+{ Take. White needs an extra move to get the pawn back. } 4. f3
+{ The Blackmar-Diemer Gambit. White wants open lines, not the pawn. } 4... exf3
+{ Accept it. You are allowed to be a pawn up. } 5. Nxf3 Bf5
+{ Rule two again. The bishop controls c2 and d3, where White wants to build the attack. } 6. Bc4 e6
+{ A stone wall in front of the bishop on c4. } 7. O-O c6
+{ The wall again. It takes d5 and b5 away from White's pieces. } 8. Ne5 Bg6
+{ Keep the bishop. Next come ...Nbd7, ...Be7 and castling. You are a pawn up with a solid position. } 9. g4
+Bd6 10. Nxg6 hxg6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-bdgg4"]
+[Line "The gambit storm"]
+
+{ White chases your bishop with the knight and the g-pawn. It steps back to e6 and guards f7. } 1. d4 d5 2.
+Nc3 Nf6 3. e4 dxe4 4. f3 exf3 5. Nxf3 Bf5 6. Ne5
+{ White wants to push the g-pawn against your bishop. The knight also looks at f7. } 6... c6 $1
+{ Wait with ...e6 for one move, so that your bishop can go back along the diagonal. } 7. g4
+{ The storm begins. } 7... Be6 $1
+{ Back in front of the king. It covers f7, and White has weakened the right side. } 8. g5 Nd5
+{ A strong square in the middle. You are still a pawn up. Continue with ...g6 and ...Bg7. } 9. Ne4 g6 10. Nc5
+Bf5 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-bdgqueen"]
+[Line "The double gambit"]
+
+{ White takes back with the queen and offers d4 as well. You may take it if you know where your queen goes next. }
+1. d4 d5 2. Nc3 Nf6 3. e4 dxe4 4. f3 exf3 5. Qxf3 { The Ryder Gambit. It gives a second pawn. } 5... Qxd4
+{ Take it. } 6. Be3 { White attacks your queen and sets a trap. } 6... Qg4 $1
+{ This is the move to know. It offers a queen swap, and you are two pawns up. If you go to b4, White castles, and then ...Bg4 loses to the knight jump to b5. }
+7. Qf2 e5 $1 { You open your bishops. The pawn also stops a White piece from coming to f4 or d4. } 8. h3 Qf5
+9. Nf3 Bb4 10. Bc4 Bxc3+ *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-bdgbg5"]
+[Line "The gambit with the pin"]
+
+{ White pins the knight instead of pushing the f-pawn. You protect the extra pawn. } 1. d4 d5 2. Nc3 Nf6 3.
+e4 dxe4 4. Bg5 { White wants to take on f6 and then on e4. } 4... Bf5
+{ Protects the pawn on e4 and brings the bishop out: two jobs in one move. } 5. Bxf6 exf6
+{ Still a pawn up, with the two bishops. } 6. Nge2 Bd6 { Develop and get ready to castle. } 7. Ng3 Bxg3
+{ The knight attacked the pawn on e4. Swap it, and your extra pawn lives on. } 8. hxg3 Bg6 9. Qe2 Nd7 10. Qb5
+O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-f3"]
+[Line "The big centre that falls"]
+
+{ White prepares e4 with the f-pawn. You bring the bishop out and count the attackers on e4. } 1. d4 d5 2.
+Nc3 Nf6 3. f3 { White wants e4 at any price. } 3... Bf5 4. e4 $6 dxe4 5. fxe4 $2
+{ White takes back, but e4 has only one protector. } 5... Nxe4 $1
+{ Your knight and your bishop both attack this square. } 6. Nxe4 Bxe4
+{ You are a pawn up, and White's king has lost its f-pawn. Next ...e6, ...Be7 and castle. } 7. Nf3 e6 8. Bd3
+Bxd3 9. Qxd3 Nc6 10. Be3 Bd6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-g3"]
+[Line "The knight and the long diagonal"]
+
+{ White mixes two systems. The knight on c3 blocks the c-pawn, so nothing attacks d5. } 1. d4 d5 2. Nc3 Nf6
+3. g3 Bf5 4. Bg2 e6 5. Nf3 Be7 6. O-O O-O
+{ You are castled, d5 is safe, and White has no easy way to push e4. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-caro"]
+[Line "The Blackmar gambit becomes a Caro-Kann"]
+
+{ White gives a pawn on move two. You don't take it: with ...c6 you are in your own main opening. } 1. d4 d5
+2. e4 { White hopes for a wild gambit. } 2... c6
+{ The surprise: this is your Caro-Kann, 1.e4 c6 2.d4 d5. White prepared a gambit and gets a normal game that you know. }
+3. e5 Bf5 { The Advance Variation. The course "Caro-Kann" goes on from here. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-caronc3"]
+[Line "The gambit player wants more"]
+
+{ White protects e4 and still hopes for a gambit. You play the Caro-Kann moves. } 1. d4 d5 2. e4 c6 3. Nc3
+dxe4 { Now you take, as in every Caro-Kann. } 4. Nxe4 Bf5
+{ Bishop out with an attack on the knight. The course "Caro-Kann" goes on from here. } *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-bg5take"]
+[Line "The early bishop swap"]
+
+{ White's bishop jumps to g5 on move two and takes your knight. You get easy development for it. } 1. d4 d5
+2. Bg5
+{ A funny detail: your e-pawn is pinned to your queen. So don't play ...e6 now, it would lose the queen! }
+2... Nf6 { The usual move. It blocks the line, and after that ...e6 is possible again. } 3. Bxf6 exf6 4. e3
+Bf5 { Rule two. } 5. Bd3 Bxd3 6. Qxd3 c6 { The pawn on d5 is protected. Then ...Bd6 and castle. } 7. Nf3 Bd6
+8. O-O O-O *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-bg5"]
+[Line "The bishop waits on g5"]
+
+{ White pins nothing and takes nothing. You build your normal set-up. } 1. d4 d5 2. Bg5 Nf6 3. e3 Bf5 4. Nf3
+e6 { Now the knight is pinned, but it is only a small problem: ...Be7 solves it. } 5. Bd3 Bxd3 6. Qxd3 c6 7.
+Nbd2 Nbd7 8. c4 Be7 9. O-O a5 10. Rfc1 h6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-c3"]
+[Line "The shy start"]
+
+{ White plays c3 and waits. You take the active squares. } 1. d4 d5 2. c3
+{ White plays the moves of a system, but gives you time. } 2... Nf6 3. e3
+{ Now White can still go for the Colle or the Stonewall. } 3... Bf5 { You are faster: f5 is free. } 4. Bd3
+Bxd3 5. Qxd3 c6 6. f4 { A Stonewall without its bishop. } 6... e6 7. Nf3 c5
+{ You may play ...c5 in two steps. White has no active plan, so there is time. } 8. Qb5+ Qd7 9. Qxd7+ Nbxd7
+10. Nbd2 Rc8 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-c3bf4"]
+[Line "The London in slow motion"]
+
+{ White starts with c3 and then plays the bishop to f4. It is the London again, so use rule one. } 1. d4 d5
+2. c3 Nf6 3. Bf4 c5 { Don't look at the move order, look at the bishop. } 4. e3
+{ This is the main line of the London chapter. Queen to b6 comes next. } 4... Nc6 5. Nf3 Qb6 6. Qc2 Bf5 $1 7.
+dxc5 Bxc2 8. cxb6 axb6 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-stonewall"]
+[Line "The Stonewall on move two"]
+
+{ White plays the f-pawn at once. The hole on e4 stays for the whole game, and your bishop looks at it. } 1.
+d4 d5 2. f4 { White weakens e4 and shuts in the bishop on c1. } 2... Nf6 3. Nf3 Bf5
+{ From here you control e4. } 4. e3 e6 5. Be2 c5 { Attack the wall at its strongest point, d4. } 6. c3 Nc6 7.
+O-O Bd6 8. Ne5 h6 9. Bd3 O-O 10. g4 Bxd3 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-g3"]
+[Line "The early fianchetto"]
+
+{ White puts the bishop on g2 first. Your wall on d5 stands against it. } 1. d4 d5 2. g3 Nf6 3. Bg2
+{ The bishop looks at d5. } 3... Bf5 4. Nf3 e6 5. Nbd2 { White prepares e4. } 5... h6
+{ A house for your bishop on h7, so White can't win it with the knight to h4. } 6. O-O Be7 7. b3 O-O
+{ Next ...Nbd7 and then ...c5. } 8. c4 a5 9. a3 Re8 10. e3 Nbd7 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-h3"]
+[Line "The waiting move"]
+
+{ White plays h3 because somebody once told them to stop pins. You get a free move. } 1. d4 d5 2. h3
+{ It does nothing for the centre. } 2... Nf6 3. Nf3 Bf5 4. e3 e6
+{ You have the set-up of rule two with an extra move. } 5. Bd3 Bxd3 6. Qxd3 c6
+{ First the wall, as always. Then ...Nbd7, ...Bd6, castle and hit the centre with ...c5. } 7. O-O Nbd7 8.
+Nbd2 Bd6 9. e4 Nxe4 10. Nxe4 dxe4 *
+
+[Event "London and quiet systems course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "odd"]
+[Id "odd-c3-bg5"]
+[Line "The small pawn and the pin"]
+
+{ White plays c3 and then bishop to g5. If the bishop takes your knight, take back with the e-pawn. } 1. d4
+d5 2. c3 Nf6 3. Bg5 Bf5 { The bishop comes out before ...e6. } 4. Bxf6 exf6
+{ The e-pawn takes. The road for your other bishop is open. } 5. e3 c6 6. Bd3 Bxd3 7. Qxd3 Bd6
+{ Castle next. You have open lines and a safe king. } *

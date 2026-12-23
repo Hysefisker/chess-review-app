@@ -1,0 +1,183 @@
+{
+ "color": "black",
+ "order": 14,
+ "title": "The Slav",
+ "group": "main",
+ "against": "the Queen's Gambit: 1.d4 and 2.c4",
+ "share": 7.5,
+ "picture": "d4 d5 c4 c6",
+ "start": "1.d4 d5 2.c4",
+ "starts": [
+  "1.d4 d5 2.c4",
+  "1.d4 c6 2.c4 d5",
+  "1.c4 c6 2.d4",
+  "1.Nf3 d5 2.d4 Nf6 3.c4",
+  "1.d4 d5 2.Nf3 Nf6 3.c4",
+  "1.Nf3 d5 2.c4 c6 3.d4"
+ ],
+ "about": "The c-pawn protects d5 as in the Caro-Kann, and your bishop still gets out.",
+ "intro": [
+  "The Queen's Gambit is 1.d4 d5 2.c4: White offers the c-pawn to pull your pawn away from the centre. In the Slav you answer 2...c6. It is the same pawn wall as in the Caro-Kann.",
+  "Two questions decide this opening: when to take on c4, and when to bring the bishop out. The lines show both, and the traps on b7 and d5 when you mix them up."
+ ],
+ "plans": {
+  "main": {
+   "move": "2...c6",
+   "choice": null,
+   "names": {
+    "Nc3": "Main road",
+    "Nf3": "The other knight",
+    "cxd5": "Exchange Variation",
+    "e3": "Quiet move",
+    "c5": "The push",
+    "Bf4": "London with c4",
+    "g3": "Fianchetto",
+    "e4": "Centre gambit"
+   },
+   "tips": {
+    "Nc3": "Play ...Nf6 and decide next move: bishop out or take on c4.",
+    "Nf3": "Play ...Nf6. After e3 or g3 the bishop goes to f5, otherwise take on c4.",
+    "cxd5": "Take back with the pawn, then ...Nf6 and ...Nc6 before the bishop.",
+    "e3": "Play ...Nf6 and then ...Bf5.",
+    "c5": "Hit back at once with ...e5.",
+    "Bf4": "The pawn on c4 is free: take it and play ...b5.",
+    "g3": "Play ...Nf6 and ...Bf5, and keep the wall c6-d5 closed.",
+    "e4": "Take the pawn, then ...Nf6 and ...Bf5."
+   },
+   "title": "The Slav",
+   "map": "d4 d5 c4 c6"
+  },
+  "nc3": {
+   "move": "3...Nf6",
+   "choice": null,
+   "names": {
+    "Nf3": "Main line",
+    "Bg5": "The pin",
+    "e3": "Quiet move",
+    "Bf4": "London bishop",
+    "cxd5": "Exchange Variation",
+    "f3": "The pawn wall",
+    "g3": "Fianchetto",
+    "h3": "The free move",
+    "c5": "The push"
+   },
+   "tips": {
+    "Nf3": "Take on c4.",
+    "Bg5": "Take on c4 and hold the pawn with ...b5.",
+    "e3": "Bring the bishop to f5.",
+    "Bf4": "Take on c4 and hold the pawn with ...b5.",
+    "cxd5": "Take back with the pawn and play ...Nc6 before the bishop.",
+    "f3": "Take on c4 and play ...b5.",
+    "g3": "Bring the bishop to f5.",
+    "h3": "Take on c4 and play ...b5.",
+    "c5": "Bring the bishop to f5 and break with ...b6 later."
+   },
+   "title": "After 3.Nc3",
+   "map": "d4 d5 c4 c6 Nc3 Nf6"
+  },
+  "nf3": {
+   "move": "4...dxc4",
+   "choice": null,
+   "names": {
+    "e4": "Slav Gambit",
+    "e3": "The pawn hunt",
+    "a4": "Classical Slav",
+    "Bg5": "The pin",
+    "Qa4": "The queen check",
+    "Ne5": "The central jump",
+    "Bf4": "London bishop",
+    "g3": "Catalan gambit"
+   },
+   "tips": {
+    "e4": "Protect with ...b5, and meet e5 with ...Nd5.",
+    "e3": "Protect with ...b5, and meet a4 with ...b4.",
+    "a4": "Bishop to f5, then ...e6 and ...Bb4.",
+    "Bg5": "Protect with ...b5, and meet e4 with ...b4.",
+    "Qa4": "Block with ...b5 and hit the queen.",
+    "Ne5": "Challenge the knight with ...Nbd7.",
+    "Bf4": "Protect with ...b5, then ...e6.",
+    "g3": "Protect with ...b5, then ...e6 and castle."
+   },
+   "title": "Main line",
+   "map": "d4 d5 c4 c6 Nc3 Nf6 Nf3 dxc4"
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 16,
+   "text": "The wall on c6 and d5, the bishop outside, the pin on b4: this is what you want."
+  },
+  "start-model": {
+   "show": 22,
+   "text": "Take on c4, bishop out, castle, then hit the centre with ...c5."
+  },
+  "start-quiet": {
+   "show": 16,
+   "text": "White shuts in the bishop with e3, you bring yours out and swap it."
+  },
+  "start-keep": {
+   "show": 16,
+   "text": "One slip and your extra pawn becomes a monster on c3."
+  },
+  "start-check": {
+   "show": 12,
+   "text": "A queen move to a5 wins a piece after the natural b3."
+  },
+  "start-fork": {
+   "show": 14,
+   "text": "White jumps to b5 for a fork, and ...e5 turns the tables."
+  },
+  "start-early": {
+   "show": 9,
+   "text": "Warning: a bishop that goes out too early leaves b7 and d5 hanging."
+  },
+  "start-careless": {
+   "show": 13,
+   "text": "Warning: after a4 the push ...b5 comes too late."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.d4 d5 2.c4 c6",
+   "intro": "The Slav: your pawns on c6 and d5 make a wall, and your bishop gets out before you play ...e6. The rule for move four: after a quiet pawn move (e3, g3 or b3) the bishop goes to f5, after anything else you take on c4. The same positions also come from 1.c4 c6 2.d4 d5 and from 1.Nf3 d5 2.d4 Nf6 3.c4 c6."
+  },
+  {
+   "id": "main",
+   "title": "Both knights out: 3.Nc3 Nf6 4.Nf3",
+   "moves": "1.d4 d5 2.c4 c6 3.Nc3 Nf6 4.Nf3",
+   "intro": "The most common position of the Slav. You take on c4. If White answers a4, your bishop goes to f5. If not, you protect the pawn with ...b5, and then a4 is usually met by ...b4 and e5 by ...Nd5."
+  },
+  {
+   "id": "bishops",
+   "title": "White's bishop comes out: 4.Bg5, 4.Bf4 and others",
+   "moves": "1.d4 d5 2.c4 c6 3.Nc3 Nf6 4.Bg5",
+   "intro": "One game in three after 3.Nc3 Nf6. White develops the bishop and leaves the pawn on c4 alone, so you take it and hold it with ...b5. The rare fourth moves are here too."
+  },
+  {
+   "id": "swap",
+   "title": "The Exchange: cxd5",
+   "moves": "1.d4 d5 2.c4 c6 3.cxd5 cxd5",
+   "intro": "One game in eight, and White can also swap a move later. The position is a mirror. Put the knights on f6 and c6 first, then bring the bishop out: with the knight on c6 you have a good answer to the queen on b3."
+  },
+  {
+   "id": "quiet",
+   "title": "The quiet pawn move: 4.e3",
+   "moves": "1.d4 d5 2.c4 c6 3.Nc3 Nf6 4.e3 Bf5",
+   "intro": "White protects c4 and shuts in the bishop on c1. Yours goes to f5. The one thing to know is the queen on b3: with your pawn on c6 answer ...Qb6."
+  },
+  {
+   "id": "knight",
+   "title": "The other knight: 3.Nf3",
+   "moves": "1.d4 d5 2.c4 c6 3.Nf3 Nf6",
+   "intro": "One game in six. Most of the time the other knight comes to c3 next and you are in the earlier chapters. The rule stays the same: e3 or g3 means bishop out, anything else means take on c4."
+  },
+  {
+   "id": "side",
+   "title": "Rare third moves",
+   "moves": "1.d4 d5 2.c4 c6",
+   "intro": "White protects c4 with 3.e3, pushes past with 3.c5, brings the bishop out with 3.Bf4, prepares 3.g3 or gives up a pawn with 3.e4. You know most of the answers already."
+  }
+ ]
+}

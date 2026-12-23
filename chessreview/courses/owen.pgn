@@ -1,0 +1,1458 @@
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-idea"]
+[Line "The whole opening in eight moves"]
+[Drill "no"]
+
+{ You let White build a big centre and attack it with pieces from far away. Three jobs: the bishop on b7 looks at e4, the bishop goes to b4, the knight goes to f6. Then you hit d4 with a pawn. }
+1. e4 b6
+{ This small move makes room for the bishop. It is unusual, and that is its strength: most players have never prepared for it. }
+2. d4 Bb7
+{ The heart of the opening. The bishop looks down the long diagonal at the pawn on e4, and behind that pawn at g2 and the rook on h1. }
+3. Nc3 { The most popular move. The knight protects e4. } 3... e6
+{ Makes room for the other bishop. Next comes the pin on b4. } 4. Nf3 Bb4
+{ The pin. The knight on c3 may not move, because the king stands behind it. So it can't protect e4 any more, and you threaten to take that pawn. }
+5. Bd3 { The right move. The bishop protects e4, which the pinned knight can't do. } 5... Nf6
+{ A second attacker of e4. Together with the bishop on b7 that makes two, and only the bishop on d3 really defends. }
+6. e5 { Attacks the knight. But the pawn also leaves e4 and opens your bishop's diagonal. } 6... Ne4 $1
+{ The key jump. The knight attacks c3 together with the bishop on b4. } 7. Bd2
+{ Protects c3 and breaks the pin. } 7... Nxd2 { You get a bishop for a knight. } 8. Qxd2 c5
+{ Now the pawn hits d4. White's big centre is under attack from all sides. Whenever White has pushed to e5, this is your plan. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-free"]
+[Line "The pawn White forgets"]
+
+{ White plays the second centre pawn too early and leaves e4 without a defender. You simply take it. This happens a lot after 2.Nf3, so look at e4 on every move. }
+1. e4 b6 2. Nf3 { Watch what this knight does not do: it does not protect e4. } 2... Bb7
+{ The bishop attacks e4 at once. } 3. d4 $2 { Very natural, and it loses a pawn. Nothing protects e4. } 3...
+Bxe4 { Always check this first: is e4 protected? If not, take it. } 4. Nc3
+{ White gains a move by attacking the bishop. } 4... Bb7 { Back to the best diagonal, with an extra pawn. }
+5. Bc4 e6 { Makes the bishop on c4 bite on a wall and opens your own bishop. } 6. O-O d5
+{ Gains a move by attacking the bishop on c4. From here you just develop. } 7. Bd3 Nf6 8. Bg5 Be7
+{ Breaks the pin on the knight. } 9. Re1 O-O { Your king is safe, and White has nothing for the pawn. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-pin"]
+[Line "The pin that wins a pawn"]
+
+{ The most frequent mistake in the main line. White breaks the pin with the bishop to d2 and forgets that e4 is no longer protected. Trade on c3 first, then take on e4. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd2 $2
+{ About one in three players does this. It looks solid, but e4 is still not really protected. } 5... Bxc3
+{ First remove the knight, the only defender of e4. } 6. Bxc3 Bxe4 { A clean pawn, on move six. } 7. Bd3 $6
+{ White offers a trade. } 7... Bxd3 { Take it. When you are a pawn ahead, every trade helps you. } 8. Qxd3 d5
+{ Your pawns take the light squares in the centre, and the position is easy to play. } 9. O-O Nf6
+{ Develop and castle. You have an extra pawn and no problems. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-castle"]
+[Line "Castling one move too early"]
+
+{ White protects e4 and then castles, as everybody does. But castling costs a pawn here, because your knight and bishop attack e4 together. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd3 Nf6 6. O-O $2 { White thinks everything is protected. } 6...
+Bxc3 { Remove the knight. White has to spend a move to take back. } 7. bxc3 Nxe4
+{ You win the pawn. If White takes the knight, your bishop takes back. } 8. Bb2
+{ White's bishop is stuck behind its own pawns. } 8... O-O 9. c4 f5
+{ Holds the knight on e4, right in the middle of the board. You have an extra pawn and the better pieces. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-rook"]
+[Line "The rook in the corner"]
+
+{ White's bishop goes to d3 and then the e-pawn moves on. Now nobody protects g2. Your bishop takes there and wins the rook. Remember this picture: it comes back in many lines. }
+1. e4 b6 2. d4 Bb7 3. Bd3
+{ One of five players does this, and it is White's best third move. The bishop protects e4. But it leaves f1, and from now on nothing protects g2. }
+3... e6 4. e5 $4 { The pawn on e4 was the door on the long diagonal. White opens it. } 4... Bxg2
+{ The bishop takes g2 and attacks the rook on h1. It can't get out. } 5. Qg4
+{ White attacks your bishop and looks at g7. } 5... Bxh1
+{ Take the rook. The pawn on g7 is protected by the bishop on f8. } 6. Nc3 h5
+{ Chase the queen away with a move that helps you. } 7. Qg3 Nc6
+{ Develop. The knight attacks d4 and looks at b4. } 8. Nge2 Nb4 { Heading for the strong bishop on d3. } 9.
+f3 { White tries to lock your bishop in the corner. } 9... Nxd3+ 10. cxd3 Nh6
+{ You are a whole rook up. Bring out the pieces and trade. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-fork"]
+[Line "The queen and bishop fork"]
+
+{ White aims queen and bishop at f7 and hopes for a quick mate. You close the door with ...e6 and your knight jumps to e5, where it attacks both of them. }
+1. e4 b6 2. Bc4 $6 { The bishop looks at f7. } 2... Bb7 3. Qf3 $6
+{ Threatens mate on f7. Many players try this against an unusual opening. } 3... e6
+{ One pawn move and the attack is over: the bishop on c4 no longer sees f7. } 4. Nc3 Nc6
+{ Threatens to jump to d4 or e5. White's queen and bishop stand on squares that a knight can attack together. }
+5. Nge2 $4 { White stops the jump to d4 and misses the other one. } 5... Ne5
+{ A fork. The knight attacks the queen on f3 and the bishop on c4. } 6. Qg3 { The queen saves herself. } 6...
+Nxc4 { And the bishop is gone. } 7. d3 Nd6
+{ The knight comes home. On d6 it also blocks the queen's way to c7. You are a full piece ahead. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-storm"]
+[Line "The cheeky f-pawn"]
+[Plan "queen"]
+
+{ Against 1.d4 with c4 and e4 you may hit the centre with the f-pawn. If White takes it, your bishop goes to g2. The queen check does not hurt, because your king has the square f8. }
+1. d4 b6 { The same first move works against the queen's pawn. } 2. c4
+{ White takes even more space. That gives you more to attack. } 2... Bb7 3. Nc3 e6 4. e4
+{ Three pawns in the middle and few pieces behind them. } 4... Bb4
+{ Pins the knight, exactly like in the main line. You threaten to take on e4. } 5. Bd3
+{ The right way to protect e4. But again g2 has no defender. } 5... f5
+{ Attacks e4 once more. If the pawn on e4 disappears, your bishop sees g2. } 6. exf5 $4
+{ White takes, and the long diagonal opens. } 6... Bxg2 { Now the rook on h1 is attacked. } 7. Qh5+
+{ The check White was counting on. } 7... Kf8
+{ The calm answer. The bishop left f8, so the king has a safe square. The rook on h1 can't run away. } 8. f3
+{ White locks your bishop in, but it can still take the rook. } 8... Nf6
+{ Develop with an attack on the queen first. } 9. Qh4 Bxh1
+{ A rook ahead. Compare this with the line called "The greedy mistake", where the same idea fails. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-queen"]
+[Line "The queen guards e4"]
+[Plan "d4"]
+
+{ A good move for White: the queen protects e4 so that the king can castle later. You answer with ...d5 and open the game while White's king is still in the middle. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd3 Nf6 6. Qe2
+{ The queen helps to protect e4. It is the most frequent good move here. } 6... d5 $1
+{ Now a pawn attacks e4 as well. White has to decide. } 7. exd5 Nxd5
+{ The knight joins the attack on the pinned knight on c3. } 8. Bd2 { Protects c3. } 8... Nd7
+{ Don't castle yet: the queen could go to e4 with a mate threat on h7. This knight can come to f6 and cover h7. }
+9. O-O Nxc3 { Trade before you castle. Fewer attackers near your king. } 10. bxc3 Bd6
+{ The bishop comes back to protect the king. White's pawns on c3 and d4 are your targets. } 11. a4 O-O
+{ A healthy position. Your plan is ...c5 against d4. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-queen-push"]
+[Line "The queen guards, then the push"]
+[Plan "d4"]
+
+{ The same start, but White pushes past your pawn. The rule stays the same: when the pawn goes to e5, your knight goes to e4. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd3 Nf6 6. Qe2 d5 $1 7. e5 Ne4
+{ The knight stands firm on e4, protected by the pawn on d5. It attacks c3 together with the bishop. } 8. O-O
+{ White leaves c3 to its fate. } 8... Nxc3 $1
+{ Take with the knight, and keep the bishop for the next pawn. } 9. bxc3 $6 Bxc3
+{ A pawn, and the rook on a1 is attacked too. } 10. Rb1 Nc6
+{ Attacks d4. Don't castle quickly here: White's bishop on d3 and knight on f3 are ready to attack h7. } 11.
+Qe3 Bb4 { The bishop comes back to protect your king's side. You are a pawn ahead. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-jump"]
+[Line "The push to e5"]
+[Plan "d4"]
+
+{ White pushes the pawn at once and attacks your knight. Don't go back. The knight jumps to e4, where it attacks c3. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd3 Nf6 6. e5 Ne4 $1 7. Bd2 Nxd2 8. Qxd2 c5 9. dxc5 bxc5 10. O-O
+Bxf3
+{ Breaks up the pawns in front of White's king. You can afford it, because you still have the other bishop. }
+11. gxf3 Nc6 { Next you can put pressure on e5. White's king is a little open. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-jump-castle"]
+[Line "The pawn White gives away"]
+[Plan "d4"]
+
+{ White castles and lets you take on c3. The pawn is good, but White gets attacking chances. One rule keeps you safe: don't castle too soon. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd3 Nf6 6. e5 Ne4 $1 7. O-O
+{ A gambit, on purpose or not. White's king is safe and the pawn on c3 falls. } 7... Nxc3
+{ The knight takes first, so that the bishop lands on c3. } 8. bxc3 Bxc3 9. Rb1 Nc6 $1
+{ Develop and attack d4. If you castle here, White takes on h7 with the bishop, checks on g5 with the knight and brings the queen to h5 with a winning attack. }
+10. Be4 d5 { Closes the long diagonal and attacks the bishop. } 11. exd6 cxd6
+{ About equal. You have an extra pawn, White's pieces are a bit more active. Castle only when h7 is safe. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-retreat"]
+[Line "The quiet retreat"]
+[Plan "d4"]
+
+{ The best answer in theory, but almost nobody at your level finds it. White protects e4 a second time and keeps the big centre. Stay calm and prepare ...c5. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd3 Nf6 6. Nd2
+{ The knight goes back to protect e4. White is a little better, but has spent time. } 6... O-O 7. O-O d6
+{ Stops the push to e5. } 8. a3 Bxc3
+{ Trade. White's c-pawns are now doubled, one behind the other, and hard to protect. } 9. bxc3 c5
+{ Attack the centre from the side. } 10. Re1 cxd4 11. cxd4 Ba6 { Offers to trade White's strongest piece. }
+12. c4 Nc6 { The knight attacks d4. White has more space, you have a solid position and a clear target. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-pin-queen"]
+[Line "The pin wins a pawn again"]
+[Plan "d4"]
+
+{ After losing e4, White hits your bishop with the queen. Protect it with a move you want to make anyway. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd2 $2 Bxc3 6. Bxc3 Bxe4 7. Qe2
+{ The queen attacks your bishop and hopes for an open file. } 7... Nf6 { Develops and protects the bishop. }
+8. O-O-O Bb7 { Back to safety. The pawn is yours. } 9. g4
+{ White attacks. Don't take this pawn, there is something better. } 9... Ne4
+{ The knight takes the centre and attacks the bishop on c3 and the pawn on f2. } 10. Qe3 Nxc3
+{ Trade a strong bishop. Fewer pieces, less attack. } 11. Qxc3 Qf6
+{ Queen and bishop both hit the knight on f3. White has no time to attack. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-ask"]
+[Line "White chases the bishop"]
+[Plan "d4"]
+
+{ White attacks your bishop with the a-pawn. That move does not protect e4, so you trade and take the pawn. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. a3 $2 { White asks the bishop what it wants. The answer is easy. }
+5... Bxc3+ { Never go back here. The trade removes the defender of e4. } 6. bxc3 Bxe4
+{ A free pawn, and White's c-pawns are doubled. } 7. Bd3 Bxd3 { A trade helps the player who is ahead. } 8.
+Qxd3 d6 { Takes the square e5 away from White. } 9. O-O Nd7 10. Re1 Ngf6
+{ Castle next. You are a healthy pawn up. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-push"]
+[Line "The early push"]
+[Plan "d4"]
+
+{ White pushes before your knight has come to f6. Now there is no knight to chase. Attack the front pawn with ...d6. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Nf3 Bb4 5. e5 { The diagonal of your bishop on b7 is wide open now. } 5... d6
+{ Hit the front of the pawn chain. } 6. Bd3 Nd7 { A second attacker of e5. } 7. O-O dxe5 8. dxe5 Bxc3
+{ Breaks White's pawns. The pawns on c3 and c2 can't protect each other. } 9. bxc3 Ne7
+{ From here the knight can go to g6 and attack e5. } 10. Re1 Nc5
+{ The knight attacks the strong bishop on d3. You have a good game. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-guard"]
+[Line "The bishop guards first"]
+[Plan "d4"]
+
+{ White protects e4 with the bishop before the knight comes out. You pin and attack e4 just the same. White has a solid centre here, so wait with ...d6 and then play ...e5. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Bd3
+{ White sees that e4 needs help. But remember: the bishop has left f1, so g2 is weak. } 4... Bb4
+{ The same pin. } 5. Bd2
+{ The most frequent move. White breaks the pin. This time e4 is protected by the bishop on d3. } 5... Nf6
+{ Attacks e4. If White now plays the knight to f3, you take on c3 and then on e4 and win a pawn. } 6. Nge2
+{ The right square for this knight: it protects c3. } 6... d6 { Stops the push to e5. } 7. a3 Bxc3 8. Nxc3
+O-O 9. O-O e5 { Your share of the centre. } 10. d5 c6
+{ Attack the front pawn. White has more space, but you have no weak points. } 11. Qf3 Nbd7
+{ The knight can go to c5, where it attacks the bishop on d3. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-guard-push"]
+[Line "The open door to g2"]
+[Plan "d4"]
+
+{ White pushes to e5 to chase your knight. But with the bishop on d3 and no knight on f3, nobody protects g2. Forget your own knight and take there. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Bd3 Bb4 5. Bd2 Nf6 6. e5 $2 { The normal reflex, and a big mistake. } 6...
+Bxg2 $1 { Your knight is attacked, but the rook on h1 is worth more. } 7. exf6 Bxh1 8. fxg7
+{ White has two pieces out and a pawn on g7, but you have won a rook. } 8... Rg8
+{ Attack this pawn. It will not live long. } 9. Qh5 Rxg7
+{ Now count: you have a rook and two pawns for a knight and a pawn. } 10. O-O-O Qf6
+{ Your queen protects the king's side. Next develop the knight and castle on the long side. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-guard-ne2"]
+[Line "The solid knight"]
+[Plan "d4"]
+
+{ White protects c3 with the other knight, so the pin does less. Answer in the centre with ...d5 and then ...c5. Watch White's bishop on d3: it can get trapped. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Bd3 Bb4 5. Ne2
+{ A careful setup. The knight protects c3 and leaves the way free for the f-pawn. } 5... d5
+{ Attack e4 before White has castled. A knight on f6 would only be chased by e5 later. } 6. e5 Be7
+{ The pin has done its work. The bishop comes home before a pawn chases it. } 7. O-O $6 c5
+{ The usual attack on d4. } 8. Be3 $2
+{ Protects d4, but look at the bishop on d3: it has almost no squares left. } 8... c4 $1
+{ The trap closes. White's own pawns and pieces stand in the bishop's way. } 9. Bxc4 dxc4
+{ A bishop for a pawn. The normal squares were taken by White's own knight and pawns. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-stop"]
+[Line "White prevents the pin"]
+[Plan "d4"]
+
+{ White spends a move to keep your bishop away from b4. Use that move: develop and hit the centre with ...c5. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. a3 { No pin today. But this move does nothing for the centre. } 4... Nf6
+{ Attack e4 anyway. } 5. Bd3 c5 { Since the bishop can't go to b4, the pawn attacks d4. } 6. Nf3 cxd4 7. Nxd4
+Nc6 { Offer a trade. You have less space, so trades make your life easier. } 8. Nxc6 Bxc6 9. Qe2 d5
+{ Now you are free. The pawn trade clears the centre. } 10. exd5 Nxd5 11. Nxd5 Qxd5
+{ Your queen stands in the middle of the board and attacks g2. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-three"]
+[Line "Three pawns in a row"]
+[Plan "d4"]
+
+{ White puts a third pawn next to the others. It looks scary, but there are now more holes behind them. Pin, attack e4 and wait for the push. }
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. f4 $6 { Greedy. White has no piece on the king's side yet. } 4... Bb4
+{ Pin, as always. You threaten to take on e4. } 5. Bd3 Nf6
+{ Two attackers on e4. If White protects it with the queen, hit the centre with ...c5. } 6. e5 $4
+{ The push you are waiting for. } 6... Bxg2 $1
+{ The bishop on d3 no longer protects g2. The rook in the corner is attacked. } 7. exf6 Qxf6
+{ Take the pawn first. The rook can't escape anyway, and your queen now attacks d4 and f4. } 8. Qh5 Bxh1
+{ A rook and two pawns for a knight, and White's king is wide open. } 9. Bd2 Nc6
+{ Attack d4 and get ready to castle on the long side. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-be3"]
+[Line "The bishop behind the pawns"]
+[Plan "d4"]
+
+{ White protects d4 instead of e4. That is the wrong pawn. Pin, attack e4 and then hit d4 with ...c5. } 1. e4
+b6 2. d4 Bb7 3. Nc3 e6 4. Be3 { Protects d4. But the pawn on e4 is the one in danger. } 4... Bb4
+{ Same answer to every slow bishop move: pin and threaten e4. The same works when the bishop goes to f4. } 5.
+Bd3 Nf6 { If White pushes to e5 now, take on g2. } 6. Qf3 { Protects e4 and g2. } 6... c5
+{ White is busy with e4, so attack d4. } 7. Ne2 cxd4 8. Nxd4 Bxc3+
+{ Gives White a weak pawn on c3 that nobody can protect with a pawn. } 9. bxc3 O-O 10. O-O d6
+{ Safe king, no weak points, and a target on the c-file. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "pin"]
+[Id "e4-bc4"]
+[Line "The bishop on the wrong square"]
+[Plan "d4"]
+
+{ White wants to look at f7, but your pawn on e6 is a wall. And from c4 the bishop does not protect e4. } 1.
+e4 b6 2. d4 Bb7 3. Nc3 e6 4. Bc4 $6
+{ Active in many openings, but not against ...e6. The pawn on e4 is left to the knight. } 4... Bb4
+{ Pin the only defender. } 5. Ne2 { Protects c3 but not e4. } 5... Bxe4 { Take the pawn. } 6. a3 Bxc3+ 7.
+Nxc3 Bb7 { Keep this bishop, it is your best piece. White has active pieces for the pawn. } 8. Qg4
+{ Attacks g7. } 8... Nf6 { Develop with an attack on the queen. You may give the pawn on g7. } 9. Qxg7 Rg8
+{ The queen is chased and your rook gets an open file. } 10. Qh6 Rxg2
+{ The rook takes g2, protected by the bishop on b7. Both kings are a little open, but your pieces are very active. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-order"]
+[Line "The knights first, then the pawn"]
+
+{ White brings out both knights and plays the d-pawn one move later. You have reached the main line of this opening. Everything you know works here too. }
+1. e4 b6 2. Nf3 Bb7 3. Nc3 { Protects e4. This is the most popular move. } 3... e6 4. d4
+{ The same position as after 2.d4 and 3.Nc3. } 4... Bb4 5. Bd3 Nf6 6. Bd2 $2
+{ Breaks the pin, but e4 is attacked twice and only one piece protects it. } 6... Bxc3
+{ Remove the knight first. } 7. Bxc3 Nxe4
+{ The pawn falls. If White takes the knight, your bishop takes back. } 8. O-O Nxc3
+{ Trade a knight for the bishop. The fewer pieces, the better for your extra pawn. } 9. bxc3 O-O
+{ You are a clean pawn up, and White's c-pawns are weak. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-bc4"]
+[Line "The Italian setup"]
+
+{ White plays the moves that work after 1...e5. Here the bishop on c4 stands in front of your pawn wall. Pin the knight and hit the bishop with ...d5. }
+1. e4 b6 2. Nf3 Bb7 3. Nc3 e6 4. Bc4
+{ One of four players does this. The bishop does nothing against the pawn on e6. } 4... Bb4
+{ Now you threaten to take on c3 and then on e4. } 5. d3 { Protects e4. } 5... d5
+{ Gains a move: the pawn attacks both the bishop and e4. } 6. exd5 exd5 7. Bb3 Nf6 8. O-O O-O
+{ Both sides have castled, and you have no problems at all. } 9. Bg5 Bxc3
+{ Gives White doubled pawns on the c-file. } 10. bxc3 Nbd7
+{ Protects the knight on f6. Your plan is a rook to e8 and then ...c5. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-bc4-net"]
+[Line "The net around the bishop"]
+
+{ White answers ...d5 with a check. That check loses a piece. Your pawns chase the bishop and then attack the pinned knight. }
+1. e4 b6 2. Nf3 Bb7 3. Bc4
+{ It attacks f7 and sets a trap: if you take on e4 now, White takes on f7 with check, checks again on g5 with the knight and wins the piece back. Your king would be left in the open. }
+3... e6 $1 { Close the diagonal first. Now you really threaten to take on e4. } 4. Nc3 Bb4 5. d3 d5 6. Bb5+
+$2 { A check that looks good. In fact it helps your pawns. } 6... c6
+{ Blocks the check and attacks the bishop. } 7. Ba4 $6 b5 { Chases it again. } 8. Bb3 d4 $1
+{ Now the pawn attacks the knight on c3. It is pinned to the king, so it can't move. } 9. a3
+{ White attacks your bishop in return. } 9... Ba5 { Step back and keep the pin. The knight is still lost. }
+10. Nxd4 { White takes a pawn for the piece. } 10... Qxd4 { You are winning. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-bc4-ask"]
+[Line "White chases the bishop with the a-pawn"]
+
+{ The same mistake as in the main line. The a-pawn attacks your bishop but does not protect e4. } 1. e4 b6 2.
+Nf3 Bb7 3. Nc3 e6 4. Bc4 Bb4 5. a3 $6 { White wants to know where the bishop goes. } 5... Bxc3
+{ It takes the defender of e4. } 6. dxc3 Bxe4
+{ A free pawn. The bishop is safe there, because White has no quick attack on it. } 7. O-O d5
+{ Hits the bishop on c4 and supports your own bishop on e4. } 8. Bd3 Nf6 9. Re1 O-O
+{ All your pieces have good squares, and you are a pawn ahead. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-small"]
+[Line "The small centre"]
+
+{ White protects e4 with the d-pawn and plays quietly. You develop in the usual order and then take the centre with ...d5. }
+1. e4 b6 2. Nf3 Bb7 3. d3 { Safe and slow. White's bishop on f1 is locked in for now. } 3... e6 4. Nc3 Bb4
+{ A knight on c3 means a bishop on b4. } 5. Bd2 Nf6 6. Be2 O-O 7. O-O d5
+{ With your king safe you take your share of the centre. } 8. e5 Nfd7
+{ Here the knight goes back. The square e4 is covered by the pawn on d3. } 9. d4 Be7
+{ The bishop steps back so that White's knight can't bother it from b5. } 10. Re1 c5
+{ The usual attack on d4. This is like a French Defence with your problem bishop already outside on b7. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-small-be2"]
+[Line "White hides behind small moves"]
+
+{ White plays as quietly as possible. Then you may take the centre yourself. There is no danger in this line, only good development. }
+1. e4 b6 2. Nf3 Bb7 3. d3 e6 4. Be2 { White only wants to castle. } 4... d5
+{ No knight on c3, so there is nothing to pin. Take the centre instead. } 5. exd5 exd5
+{ Take back with the pawn. Your pieces get free squares. } 6. O-O Nf6 7. d4 Be7 8. c3 O-O 9. Re1 Nbd7
+{ An equal and healthy position. A good square for a knight is e4. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-italian"]
+[Line "The bishop bounces off"]
+
+{ White plays the bishop to c4 and protects e4 with the d-pawn. The pawn push ...d5 comes with an attack on the bishop. }
+1. e4 b6 2. Nf3 Bb7 3. Bc4 e6 $1 4. d3 { Protects e4. } 4... d5
+{ A bishop on c4 means ...d5. You gain a move. } 5. exd5 exd5 6. Bb5+ { A check to gain time. } 6... c6
+{ Block and attack the bishop. } 7. Ba4 Nf6 8. O-O Be7 9. Re1 O-O
+{ Your king is safe before White can use the open e-file. The game is equal. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-italian-castle"]
+[Line "White castles and forgets e4"]
+
+{ After ...e6 the trap on f7 is gone. If White castles without protecting e4, you take it. } 1. e4 b6 2. Nf3
+Bb7 3. Bc4 e6 $1 4. O-O $2 { White still believes that e4 can't be taken. } 4... Bxe4
+{ Now it can. The pawn on e6 blocks the bishop on c4. } 5. d4 d5 { Protects your bishop and chases White's. }
+6. Bb3 Nf6 7. Ne5 Bd6 { Develop and challenge the strong knight. } 8. Re1 O-O 9. Nd2 Bf5
+{ The bishop keeps out of trouble. You are a pawn ahead with a solid position. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-gift"]
+[Line "White defends one move too late"]
+
+{ Here White gives the e-pawn and develops the bishop with an attack on yours. Go back and enjoy the extra pawn. }
+1. e4 b6 2. Nf3 Bb7 3. d4 $2 Bxe4 4. Bd3 { Offers a trade or chases the bishop. } 4... Bb7
+{ Keep the bishop. It has a great view towards White's king. } 5. O-O Nf6 6. c4 e6 7. Nc3 Bb4
+{ The pin works here too. White's knight gets no peace. } 8. Bg5 h6 { Ask the bishop what it wants. } 9. Bh4
+O-O { A pawn up and castled. Next ...d6 and ...Nbd7. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-push"]
+[Line "The lonely e-pawn"]
+
+{ White pushes at once. The pawn on e5 takes space but it needs help. Attack its base on d4 with ...c5. } 1.
+e4 b6 2. Nf3 Bb7 3. e5 { The long diagonal is open from move three. Your bishop is happy. } 3... e6 4. d4 c5
+{ Attack d4, the pawn that holds e5. } 5. c3 Nc6 { A second attacker of d4. } 6. Bd3 cxd4 7. cxd4 Nb4
+{ The knight attacks the good bishop. If White lets you, you take it. } 8. Be2 Ne7
+{ The other knight goes to f5 and looks at d4. } 9. O-O Nf5 10. Nc3 Be7
+{ You own the square d5. A knight there can't be chased by a pawn. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-bd3"]
+[Line "The clumsy bishop"]
+
+{ White protects e4 with the bishop, but it blocks the d-pawn. White will need extra moves. You use them to take the centre. }
+1. e4 b6 2. Nf3 Bb7 3. Bd3 { It protects e4, but now the d-pawn can't move. } 3... e6 4. O-O c5
+{ Take space and stop White from playing d4 easily. } 5. c3 Nc6 6. Bc2 d5
+{ White has moved the bishop twice. You take the centre. } 7. d3 dxe4 8. dxe4 Qxd1 9. Rxd1 Nf6
+{ The queens are gone. You have easy development and an equal game. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "space"]
+[Id "e4-d5-chain"]
+[Line "The wall of pawns"]
+[Plan "d4"]
+
+{ White shuts your bishop out with d5 and protects the pawn with c4. The wall has a weak brick: e4. A check on b4 brings a knight to c3, and then you attack e4 as always. }
+1. e4 b6 2. d4 Bb7 3. d5
+{ One of four players does this. The pawn blocks your bishop, but it leaves the square c5 and has to be protected. }
+3... e6 { Attack the wall at once. } 4. c4 Bb4+
+{ Check. White must block, and every block has a small problem. } 5. Nc3 Nf6
+{ The knight on c3 is pinned, so e4 is in danger. } 6. Bd3 Bxc3+
+{ Doubles White's pawns. Now the pawn on c4 can't be protected by another pawn. } 7. bxc3 d6 8. Nf3 Nbd7
+{ This knight wants to go to c5. } 9. O-O Nc5
+{ A great square. It attacks the bishop on d3 and the pawn on e4. } 10. Re1 e5
+{ Close the centre. Your knight on c5 stands there for a long time, and White's c-pawns are weak. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "space"]
+[Id "e4-d5-bd2"]
+[Line "The bishop blocks the check"]
+[Plan "d4"]
+
+{ White blocks with the bishop. Protect your bishop with the queen and trade. Less space is no problem when pieces leave the board. }
+1. e4 b6 2. d4 Bb7 3. d5 e6 4. c4 Bb4+ 5. Bd2 Qe7
+{ Protects the bishop. A knight on f6 would be wrong now, because the bishop on b4 would hang. } 6. Bxb4
+Qxb4+ { Check, and the queen also looks at b2 and c4. } 7. Qd2 Qxd2+
+{ Trade queens. White has the space, but no attack. } 8. Nxd2 Nf6 { Attack e4. } 9. Bd3 c6
+{ Attack the front of the wall. The game is even and easy to play. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "space"]
+[Id "e4-d5-knight"]
+[Line "The pawn falls at last"]
+[Plan "d4"]
+
+{ White protects d5 with the knight. Pin that knight, and d5 becomes weak. After a careless bishop move you win the pawn. }
+1. e4 b6 2. d4 Bb7 3. d5 e6 4. Nc3 Bb4
+{ The knight protects both d5 and e4. The pin takes away both. If White answers with the bishop to d2, develop with ...Nf6 and castle. }
+5. Bd3 { Protects only e4. } 5... Bxc3+ { Take the defender of d5. } 6. bxc3 exd5 7. exd5 Bxd5
+{ The pawn is gone, and your bishop is free again. It also attacks g2. } 8. Nf3 $6 Nf6
+{ Develop and castle quickly. The e-file is open, so your king should not wait. } 9. O-O O-O
+{ A pawn ahead. White's pawns on the c-file are weak. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "space"]
+[Id "e4-d5-queen"]
+[Line "The early queen"]
+[Plan "d4"]
+
+{ White brings the queen out to attack your bishop and the pawn on g7. Trade on c3, then develop with an attack on e4. There is a nice trick if White pins your knight. }
+1. e4 b6 2. d4 Bb7 3. d5 e6 4. Nc3 Bb4 5. Qd4 { A double attack: b4 and g7. } 5... Bxc3+
+{ The bishop leaves with a check, so White has no time for g7. } 6. Qxc3
+{ The queen still looks at g7 and c7. } 6... Nf6
+{ Protects g7 by standing in the way, and attacks e4 and d5. } 7. f3 $6 { Protects e4. } 7... O-O
+{ Your king is safe. White's king is still in the middle. } 8. Bg5 $6 { A pin that isn't one. } 8... Nxe4 $1
+{ Attacks the queen on c3 and the bishop on g5. } 9. Bxd8 Nxc3
+{ Queen for queen, and your knight still attacks d5 and a2. } 10. dxe6 dxe6 11. Bxc7 Nd5
+{ With an attack on the bishop. Equal material, but your pieces are the better ones. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "space"]
+[Id "e4-d5-trade"]
+[Line "White opens the door"]
+[Plan "d4"]
+
+{ White gives up the wall and takes on e6. Your bishop is free again. Take back with the f-pawn: you get the open f-file and a strong centre. }
+1. e4 b6 2. d4 Bb7 3. d5 e6 4. dxe6 $6 { White opens the long diagonal for you. } 4... fxe6
+{ Towards the centre. The rook on f8 will have an open file. } 5. Bd3 Nf6
+{ Attacks e4 and stops the queen check on h5. } 6. Nc3 Bb4 { The usual pin. } 7. Bd2 O-O
+{ Your rook looks at f2. } 8. Nf3 $6 Na6 { On its way to c5, where it attacks e4 and the bishop on d3. } 9.
+O-O Nc5 { All your pieces look at e4. You have the easier game. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "space"]
+[Id "e4-d5-bc4"]
+[Line "Too many targets"]
+[Plan "d4"]
+
+{ White protects d5 with the bishop, but now e4 has no defender. Attack it with the knight and pin the helper. }
+1. e4 b6 2. d4 Bb7 3. d5 e6 4. Bc4 $6 { Protects d5 and forgets e4. } 4... Nf6
+{ Attack e4 and d5 at the same time. } 5. Nc3 Bb4 { Pins the only defender of e4. } 6. dxe6 $6 fxe6 7. Bd2
+Nxe4 { A free centre pawn. } 8. Nxe4 Bxd2+ { Trade the bishops first. It comes with check. } 9. Qxd2 Bxe4
+{ A pawn ahead. Next you castle, and your rook gets the open f-file. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-castle"]
+[Line "The hanging centre pawn"]
+[Plan "d4"]
+
+{ White castles as usual, but e4 is attacked twice and protected once. Take it with the knight. This happens again and again. }
+1. e4 b6 2. d4 Bb7 3. Bd3 e6 4. Nf3 Nf6 { Two attackers on e4. Only the bishop on d3 protects it. } 5. O-O $2
+{ White relaxes one move too early. } 5... Nxe4
+{ A free pawn. If White takes the knight, your bishop takes back. } 6. Re1
+{ Attacks the knight a second time. } 6... Nf6
+{ The knight goes home with the pawn. Don't try to hold it on e4. } 7. c4 Be7
+{ Close the e-file in front of your king. } 8. Nc3 O-O 9. Bg5 d6
+{ A solid position with an extra pawn. White has a bit more space for it. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-pin"]
+[Line "The bishop trades on f6"]
+[Plan "d4"]
+
+{ A different order leads to the main line. White pins your knight with the bishop. Ask the question with ...h6 and take back with the queen. }
+1. e4 b6 2. d4 Bb7 3. Bd3 e6 4. Nf3 Nf6 5. Nc3 Bb4 6. Bg5 { Now both sides have a pin. } 6... h6
+{ White has to decide. } 7. Bxf6 Qxf6 { The queen looks at f3 and d4. } 8. O-O Bxc3
+{ Take now. If you wait, the knight jumps to b5 and attacks c7. } 9. bxc3 d6
+{ Prepares ...e5 and stops White's push. } 10. Re1 O-O 11. e5 Qe7
+{ The queen leaves the attacked square. White's c-pawns are weak, and your bishop has a long open diagonal. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-bh4"]
+[Line "White keeps the pin"]
+[Plan "d4"]
+
+{ White doesn't want to trade and keeps the bishop. Then you break the pin with the g-pawn and win e4. } 1.
+e4 b6 2. d4 Bb7 3. Bd3 e6 4. Nf3 Nf6 5. Nc3 Bb4 6. Bg5 h6 7. Bh4 $6 { Keeps the pin, but it costs a pawn. }
+7... g5 $1 { Break the pin at once. Your king has not castled yet, so this is safe. } 8. Bg3 Nxe4
+{ The knight is free and e4 falls. } 9. Bxe4 Bxe4 { A pawn ahead, and your bishop rules the light squares. }
+10. h4 g4 { Keep the file closed and chase the knight. } 11. Qe2 Bb7
+{ Safe again. Next ...d6 and ...Nc6, and your king goes to the long side. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-queen"]
+[Line "The queen helps the bishop"]
+[Plan "d4"]
+
+{ White protects e4 properly. Close the game with ...d5 and play against d4. White is a little better here, so be patient. }
+1. e4 b6 2. d4 Bb7 3. Bd3 e6 4. Nf3 Nf6 5. Qe2 { A strong move. e4 is well protected and e5 is coming. } 5...
+d5 { Take the square e4 away. } 6. e5 Ne4
+{ The pawn moved to e5, so the knight goes to e4. The pawn on d5 holds it there. } 7. Nbd2 Nxd2
+{ You have less space, so trade when you can. } 8. Bxd2 c5 { Now attack d4. } 9. c3 Nc6
+{ A second attacker of d4. } 10. O-O Be7 { Castle next and keep the pressure on d4. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-push"]
+[Line "White pushes at once"]
+[Plan "d4"]
+
+{ White chases the knight early. The knight goes to e4 again, and the f-pawn supports it. } 1. e4 b6 2. d4
+Bb7 3. Bd3 e6 4. Nf3 Nf6 5. e5 Ne4 { Now White can't open the long diagonal without a fight. } 6. O-O
+{ White gets the king safe and will attack your knight next. } 6... f5
+{ Holds the knight and gives your rook a future on the f-file. } 7. exf6 Nxf6
+{ The knight is back and the pawn on e5 is gone. } 8. Re1 Be7 { Get ready to castle. } 9. Nc3 O-O
+{ White is a little better in the centre. You have the f-file and the strong bishop on b7. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-c4"]
+[Line "The big centre with c4"]
+[Plan "d4"]
+
+{ White adds a third centre pawn. Check on b4, trade the bishop, and break the centre with ...f5. } 1. e4 b6
+2. d4 Bb7 3. Bd3 e6 4. c4 { More space, but now b4 is free for your bishop. } 4... Bb4+
+{ Check. If White blocks with the knight, play ...f5: you know this position from the chapter against 1.d4. }
+5. Bd2 Bxd2+ { Trade. White's dark squares get weaker. } 6. Qxd2 f5 $1
+{ Attack e4 before White is ready. If White takes on f5, you take on g2 and attack the rook. } 7. Nc3 fxe4 8.
+Bxe4 Bxe4 9. Nxe4 Nf6 { Develop with an attack on the knight. } 10. Nxf6+ Qxf6
+{ The big centre is gone. Your queen looks at d4 and f2. } 11. Nf3 O-O
+{ A safe king and an open file. White is only a tiny bit better. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-be3"]
+[Line "The solid build-up"]
+[Plan "d4"]
+
+{ White protects everything and plays slowly. Then you have time for the best plan: ...c5, ...Be7 and castle. }
+1. e4 b6 2. d4 Bb7 3. Bd3 e6 4. Be3 Nf6
+{ If White answers with the push to e5, take on g2 and win the rook. } 5. Nd2
+{ Protects e4 a second time. White has no knight on c3, so you can't pin. } 5... c5
+{ No pin? Then attack d4 with the pawn. } 6. c3 Be7 7. Ngf3 O-O 8. O-O d6
+{ A small but strong wall. White can't easily push any pawn. } 9. Re1 Nbd7
+{ Your next moves are ...cxd4 and a rook to c8. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-ne2"]
+[Line "The knight on e2"]
+[Plan "d4"]
+
+{ White keeps the f-pawn free. The knight on e2 does not attack e5 or d4 as strongly, so hit d4 at once. } 1.
+e4 b6 2. d4 Bb7 3. Bd3 e6 4. Ne2
+{ From here the knight does not block the long diagonal, so White has to be careful with the push to e5. }
+4... c5 { Attack d4 first. If your knight went to f6 now, the pawn would chase it. } 5. c3 Nf6 6. Nd2 Be7 7.
+O-O O-O 8. Re1 d6 { The same wall as in the other quiet lines. } 9. Ng3 Nbd7
+{ Finish your development, then trade on d4 and use the c-file. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-bd3-f4"]
+[Line "The attacker's setup"]
+[Plan "d4"]
+
+{ White wants to roll over you with pawns. Hit d4 at once, then chase the strong bishop on d3 with your knight. }
+1. e4 b6 2. d4 Bb7 3. Bd3 e6 4. f4 $6 { It looks strong, but the king's side gets drafty. } 4... c5
+{ Attack the centre before White's knights are out. } 5. Nf3 cxd4 6. Nxd4 Na6 $1
+{ A knight on the rim, but only for a moment. It goes to c5 or b4 and hunts the bishop on d3. } 7. Nc3 Nc5 8.
+O-O Nxd3 { The bishop that wanted to attack your king is gone. } 9. Qxd3 a6
+{ Keeps the knights away from b5. Develop next with ...Qc7 and ...Nf6. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bd3"]
+[Id "e4-dont"]
+[Line "The greedy mistake"]
+[Plan "d4"]
+[Drill "no"]
+
+{ A famous old trap, and here you are the victim. Never play ...f5 on move three. The pawn on g2 is poisoned when your king has no way out. }
+1. e4 b6 2. d4 Bb7 3. Bd3 f5 { It looks clever: if White takes, your bishop takes on g2. Don't do it. } 4.
+exf5 $6 Bxg2 { The rook on h1 will fall. But the king comes first. } 5. Qh5+
+{ Check. The king has no square, so a pawn has to block. } 5... g6 6. fxg6 Nf6
+{ Attacks the queen and loses at once. Even the better move ...Bg7 leaves White with a winning attack. } 7.
+gxh7+ { Check from the queen on h5, because the g-pawn has gone. } 7... Nxh5 { You take the queen. } 8. Bg6#
+{ Mate. Remember when ...f5 is good: only after ...e6 and ...Bb4, when your king can go to f8. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bc4"]
+[Id "side-bc4-d3"]
+[Line "The bishop on c4"]
+
+{ White aims at f7 and protects e4 with the d-pawn. Close the diagonal with ...e6 and gain a move with ...d5. }
+1. e4 b6 2. Bc4 $6 Bb7 3. d3 { The most popular move. It protects e4. } 3... e6
+{ The bishop on c4 now looks at a wall. } 4. Nf3 d5 5. exd5 exd5 6. Bb3 Nf6 7. O-O Be7 8. Re1 O-O
+{ You are fully safe before White gets an attack on the e-file. } 9. Bg5 c5
+{ Take space. You also threaten to lock up the bishop on b3 later with ...c4. } 10. Nbd2 Nc6
+{ All your pieces are out. The game is equal. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bc4"]
+[Id "side-bc4-nc3"]
+[Line "Bishop out, knight out"]
+
+{ White develops naturally. The two rules work together here: a knight on c3 means ...Bb4, a bishop on c4 means ...d5. }
+1. e4 b6 2. Bc4 $6 Bb7 3. Nc3 e6 4. d3 Bb4
+{ Pins the knight. White's bishop on c4 and pawn on e4 wait for your ...d5. } 5. Bd2 d5
+{ Attacks the bishop and e4. } 6. exd5 exd5 7. Bb3 Nf6 8. Nf3 O-O 9. O-O c5
+{ You have more space in the centre and the easier game. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bc4"]
+[Id "side-bc4-qf3"]
+[Line "The queen aims at f7"]
+
+{ White threatens mate in one. After ...e6 the threat is over, and the queen on f3 becomes a target for your knight. }
+1. e4 b6 2. Bc4 $6 Bb7 3. Qf3 $6 e6 4. d3 Nc6 { Threatens to jump to d4 or to e5. } 5. c3 $2
+{ Covers d4 but not e5. } 5... Ne5 { The fork: queen and bishop. } 6. Qe2
+{ The queen protects the bishop, but it is still lost for a knight. } 6... Nxc4 7. dxc4 f5 $1
+{ Attack e4, where White's pawns are now weak. Don't take on e4 with the bishop: the queen would simply take it. }
+8. Nd2 Nf6 { One more attacker on e4. } 9. f3 fxe4 10. fxe4 e5
+{ White's pawns on c4 and e4 can only be protected by pieces. You are much better. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bc4"]
+[Id "side-bc4-qf3-d4"]
+[Line "The queen in the line of fire"]
+
+{ Look at the long diagonal: your bishop, White's pawn on e4, White's queen. That pawn can't leave without losing the queen. So attack it. }
+1. e4 b6 2. Bc4 $6 Bb7 3. Qf3 $6 e6 4. d4 $6
+{ White wants everything at once: a centre and a mating attack. } 4... f5 $1
+{ The pawn on e4 can't take on f5, because your bishop would take the queen. } 5. exf5 $4
+{ It happens anyway. } 5... Bxf3 { Queen for a pawn. } 6. Nxf3 d5
+{ Block the bishop on c4 and develop calmly. } 7. Bd3 exf5 8. O-O Bd6
+{ You have a queen for a bishop. Castle and trade pieces. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bc4"]
+[Id "side-bc4-qh5"]
+[Line "The schoolboy attack"]
+
+{ The queen comes to h5 and threatens mate on f7. Close the diagonal, then chase the queen while you develop. }
+1. e4 b6 2. Bc4 $6 Bb7 3. Qh5 $6 { Threatens mate on f7. } 3... e6
+{ The mate is gone. White's queen now stands badly, and e4 has no defender. } 4. Nf3 $2 { White forgets e4. }
+4... Nf6 { Develop with an attack on the queen. You will also win e4. } 5. Qh4 Bxe4 { A free pawn. } 6. d3
+Bb7 7. Bg5 Be7 { Breaks the pin. } 8. Nc3 d5
+{ Closes the last road of the bishop on c4. You are a pawn up with a better position. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bc4"]
+[Id "side-bc4-sac"]
+[Line "The false sacrifice"]
+
+{ White gives the bishop on f7 to bring out your king. It doesn't work. Take it, block the check with the g-pawn and keep the piece. }
+1. e4 b6 2. Bc4 $6 Bb7 3. Bxf7+ $4 { White hopes that you panic. } 3... Kxf7 4. Qh5+ $6 { Check. } 4... g6 $1
+{ The only good answer. A king walk to e6 would lose. } 5. Qf3+ { Another check. } 5... Nf6
+{ Blocks and develops. The pawn on e4 is stuck again: if it moves, your bishop takes the queen. } 6. Nc3 Bg7
+{ Now your king can hide behind its pieces. } 7. d3 d6 8. Nge2 Rf8
+{ Next the king steps to g8. You are a whole piece ahead. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bc4"]
+[Id "side-bc4-trap"]
+[Line "The trap against you"]
+[Drill "no"]
+
+{ Why you never take on e4 while the bishop on c4 sees f7. White gives the bishop back for a moment and wins yours. }
+1. e4 b6 2. Bc4 $6 Bb7 3. Nf3 { White leaves e4 hanging on purpose. Play ...e6 here. } 3... Bxe4
+{ It looks like a free pawn. } 4. Bxf7+ { The surprise. } 4... Kxf7 5. Ng5+
+{ Check, and the knight attacks your bishop on e4. } 5... Ke8 6. Nxe4
+{ Nobody has more pieces, but your king can never castle and stands in the open. So: first ...e6, then take on e4. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-nc3"]
+[Line "The knight comes first"]
+
+{ White starts with the knight and then builds the centre. After the d-pawn has moved, you are in the main line. }
+1. e4 b6 2. Nc3 Bb7 3. d4 e6 4. Nf3 Bb4 5. Bd2 $2 Bxc3 6. Bxc3 Bxe4 7. Be2
+{ White doesn't chase the bishop and simply castles. } 7... Nf6
+{ Develop. The bishop on e4 is well protected. } 8. O-O O-O { The extra pawn is safe. } 9. Re1 Bb7
+{ Take the bishop out of the rook's line. Next ...d5 or ...d6 and ...Nbd7. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-nc3-nf3"]
+[Line "Knights and small pawns"]
+
+{ Both white knights come out and the centre stays small. Pin, trade, and take the centre with ...d5. } 1. e4
+b6 2. Nc3 Bb7 3. Nf3 e6 4. d3 Bb4 5. a3 { White pays a move to get rid of the pin. } 5... Bxc3+
+{ You give the bishop to double White's pawns. } 6. bxc3 Ne7
+{ From here the knight can't be chased by the push to e5. } 7. Be2 O-O 8. O-O d5
+{ Take space. White's c-pawns are weak and can't attack your centre easily. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-nc3-bc4"]
+[Line "Fast development, lost pawn"]
+
+{ White develops quickly and castles, but nobody looks after e4. Trade the knight and take the pawn. } 1. e4
+b6 2. Nc3 Bb7 3. Bc4 e6 4. Nf3 Bb4 5. O-O $6 { White castles into a lost pawn. } 5... Bxc3
+{ Remove the only defender. } 6. dxc3 Bxe4 { A pawn ahead. } 7. Re1 Nf6 { Protects the bishop. } 8. Bg5 Bb7
+{ Step out of the rook's file. } 9. Qe2 O-O { Safe, and a pawn ahead. Finish with ...h6, ...d6 and ...Nbd7. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-f4"]
+[Line "The f-pawn attack"]
+
+{ White wants a quick attack with the f-pawn. The centre is weak behind it. Pin the knight and hit with ...d5. }
+1. e4 b6 2. f4 $6 { It scores well at your level, because players let White attack in peace. } 2... Bb7 3.
+Nc3 e6 4. Nf3 Bb4 { The pin comes first. } 5. d3 d5 { Now White has to decide in the centre. } 6. e5 $2
+{ Natural, but the knight on c3 is pinned. } 6... d4 $1 { Attack the pinned knight. It can't run away. } 7.
+a3 { White attacks your bishop. } 7... Bxc3+ { Check, so you have time. } 8. bxc3 dxc3
+{ A pawn ahead, and your pawn on c3 is a thorn in White's position. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-f4-d3"]
+[Line "The slow f-pawn attack"]
+
+{ White protects e4 with the d-pawn. Hit it with ...d5. When White pushes past, push past as well: your bishop sees the whole diagonal. }
+1. e4 b6 2. f4 $6 Bb7 3. d3 e6 4. Nf3 d5 5. e5 { White closes the centre and wants to attack your king. }
+5... d4 { Opens the long diagonal. Your knights get the squares d5 and f5. } 6. Be2 Ne7 7. O-O Nf5
+{ A strong square. The knight looks at e3, right in the middle of White's camp. } 8. Nbd2 $2 Ne3 $1
+{ A fork. The knight attacks the queen, the rook on f1 and the pawn on c2. } 9. Qe1 Nxc2
+{ Attacks the queen and the other rook. } 10. Qg3 Nxa1
+{ A rook and a pawn. White can't get enough for that. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-f4-gift"]
+[Line "The f-pawn attack loses a pawn"]
+
+{ White plays the knight to f3 without protecting e4. You know what to do. } 1. e4 b6 2. f4 $6 Bb7 3. Nf3 $6
+{ Natural, and a mistake. } 3... Bxe4 { Take it. } 4. Nc3 Bb7 5. d4 e6 6. Bd3 Nf6 7. O-O c5
+{ Open the diagonal towards White's king. The f-pawn has left, so checks on that line hurt. } 8. dxc5 Bxc5+
+{ Check. Your two bishops both point at White's king, and you are a pawn ahead. } 9. Kh1 O-O
+{ A dream position. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-d3"]
+[Line "The hidden bishop"]
+
+{ White plays d3 and puts the bishop on g2. It then looks at your bishop on b7. Take space with ...c5 and build a small wall. }
+1. e4 b6 2. d3 Bb7 3. Nf3 e6 4. g3 { White's bishop will face yours on the long diagonal. } 4... c5
+{ Take space on the side where White has nothing. } 5. Bg2 d6
+{ Stops the push to e5, which would open the diagonal for White. } 6. O-O Nf6 7. Re1 Be7 8. Nc3 O-O
+{ A solid setup without weak points. Next ...Nc6 and slowly forward on the queen's side. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-qf3"]
+[Line "The impatient queen"]
+
+{ The queen comes out on move two, straight onto your bishop's diagonal. Leave the bishop at home for a moment. The knight is better here. }
+1. e4 b6 2. Qf3 $6 { She hopes for a quick mate on f7. } 2... Nc6 $1
+{ Better than ...Bb7. The knight wants to jump to d4 or e5 with an attack on the queen. } 3. Bc4
+{ Threatens mate on f7. } 3... Ne5
+{ Stops the mate, because the knight protects f7. It also attacks the queen and the bishop. } 4. Qe2 Nxc4
+{ You win a bishop for a knight and White's attack is over. } 5. Qxc4 e6 6. Nf3 Bb7 7. d3 Nf6 8. O-O d5
+{ With an attack on the queen. You have two good bishops and an easy game. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-g3"]
+[Line "The two long diagonals"]
+
+{ White wants the bishop on g2, opposite yours. Attack e4 with the knight. The bishop on g2 has no protection, and that makes the push to e5 impossible. }
+1. e4 b6 2. g3 Bb7 3. Bg2 Nf6 { Attacks e4. If White pushes the pawn, your bishop takes on g2. } 4. Nc3 e6 5.
+d4 Bb4 { The normal setup, even against this plan. } 6. e5 $4
+{ White attacks the knight and forgets the bishop. } 6... Bxg2
+{ It has no protection, and the rook on h1 is next. } 7. exf6 Qxf6
+{ Take back first. The rook in the corner can't escape. } 8. Ne2 $6 Bxh1 { You are a rook and a pawn ahead. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-e5"]
+[Line "The runaway pawn"]
+
+{ The pawn runs to e5 on move two. It takes space but has no friends. Develop and attack d4. } 1. e4 b6 2. e5
+$6 { White opens the long diagonal for you. } 2... Bb7 3. d4 e6 4. Nf3 c5 5. dxc5
+{ White gives up the centre. } 5... Bxc5 { Your bishop gets a great square and looks at f2. } 6. Bd3 Nc6
+{ Attacks e5. } 7. O-O Nge7 8. Nc3 Ng6 { Two knights attack e5. White has to defend all the time. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-c4"]
+[Line "The clamp"]
+
+{ White puts pawns on c4 and e4. The engine likes other setups a little more here, but the normal one is sound and you know it. }
+1. e4 b6 2. c4 $6 { This leaves a hole on d4, which no white pawn can cover any more. } 2... Bb7 3. Nc3 e6
+{ If White now plays d4, you pin on b4 and play ...f5, as in the chapter against 1.d4. } 4. d3 Bb4 5. Bd2 Ne7
+{ Not to f6 this time, because the push to e5 would chase the knight. From e7 it also supports ...d5. } 6.
+Nf3 $6 O-O 7. Be2 d5 { Strike in the centre with your king already safe. } 8. cxd5 exd5 9. O-O d4
+{ Gains a move on the knight and takes the hole on d4. } 10. Nb5 Bxd2 11. Qxd2 c5
+{ The pawn on d4 is well protected. The game is equal. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-be2"]
+[Line "The bishop blocks its own knight"]
+
+{ White wants to protect e4 with the bishop from f3. That takes the best square from the knight. So you may take the centre with ...e5. }
+1. e4 b6 2. Be2 Bb7 3. Bf3 { Protects e4, but the knight on g1 has lost its square. } 3... e5
+{ The exception to ...e6: White can't attack this pawn with a knight on f3. } 4. Nc3 Nf6 5. Nge2 Bc5
+{ With the pawn on e5 this bishop gets an active diagonal towards f2. } 6. O-O O-O 7. d3 d6
+{ You have an equal game and easy moves. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "side"]
+[Id "side-f4-e5"]
+[Line "The f-pawn and the push"]
+
+{ White grabs space with two pawns and has no piece out yet. Hit the centre with ...c5. } 1. e4 b6 2. f4 Bb7
+3. e5 { The long diagonal is open now, and your bishop looks at g2. } 3... e6 4. Nf3 c5
+{ It makes d4 harder for White. } 5. d4 cxd4 6. Nxd4 Nc6 { Attacks the knight in the centre. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "more"]
+[Id "e4-f3"]
+[Line "The pawn that blocks the diagonal"]
+[Plan "d4"]
+
+{ White protects e4 with a pawn. That is solid, but it takes the best square from the knight. Play ...d5 and trade your blocked bishop. }
+1. e4 b6 2. d4 Bb7 3. f3 $6 { Very solid. But the knight on g1 has lost its best square. } 3... e6
+{ If a knight comes to c3, pin it. If White plays c4, give the check on b4. } 4. Be3 d5
+{ Your bishop is blocked on e4, so take the centre with pawns. } 5. e5 c5 { The usual attack on d4. } 6. c3
+Nc6 7. Bd3 Qc8 { A clever small move. It prepares ...Ba6 to trade the light-squared bishops. } 8. Ne2 Ba6
+{ Your worst piece for White's best one. } 9. Bxa6 Qxa6
+{ White has lost the attacking bishop. Your queen makes it hard for White to castle. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "more"]
+[Id "e4-c4"]
+[Line "Too many pawns, no defender"]
+[Plan "d4"]
+
+{ White takes the whole centre and forgets e4 again. Take it. } 1. e4 b6 2. d4 Bb7 3. c4 $2
+{ Three pawn moves and no piece. e4 is free. } 3... Bxe4 { Of course. } 4. Nc3 Bb7
+{ Step back. White has some development for the pawn, not more. } 5. Nf3 e6 6. Bd3 Nf6 7. O-O Bb4 8. Bg5 h6
+9. Bh4 O-O *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "more"]
+[Id "e4-nd2"]
+[Line "The knight you can't pin"]
+[Plan "d4"]
+
+{ White puts the knight on d2 so that you can't pin it. But there it doesn't protect d4. Attack that pawn. }
+1. e4 b6 2. d4 Bb7 3. Nd2 { Protects e4 without allowing ...Bb4 to hurt. } 3... e6 4. Ngf3 c5
+{ No pin, so play ...c5. } 5. c3 Nf6 6. Bd3 cxd4 7. cxd4 Be7 8. O-O Ba6
+{ Offer to trade White's best bishop. A good plan when nothing happens on e4. } 9. Bxa6 Nxa6 10. Qe2 Nc7
+{ The knight protects d5 and e6. You have a solid position. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "more"]
+[Id "e4-nf3"]
+[Line "The knight forgets the pawn"]
+[Plan "d4"]
+
+{ White develops the knight one move too early. The centre pawn has no defender, so you take it. } 1. e4 b6
+2. d4 Bb7 3. Nf3 $2 { A good move in most openings. Here it leaves e4 alone. } 3... Bxe4 4. Nc3 Bb7 5. Bd3
+{ White wants a quick attack for the pawn. } 5... e6 6. O-O Nf6 7. Bg5 Be7 8. Qe2 O-O
+{ A full pawn ahead and a safe king. Next ...d6 and ...Nbd7. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "more"]
+[Id "e4-e5"]
+[Line "The big wall of dark pawns"]
+[Plan "d4"]
+
+{ White pushes to e5 and supports it with the f-pawn. The wall is tall but slow. Hit its base on d4. } 1. e4
+b6 2. d4 Bb7 3. e5 { Opens the long diagonal and takes the square f6 from your knight. } 3... e6
+{ If White now plays the knight to f3, answer ...c5 as in the lines against 2.Nf3. If the knight goes to c3, ...d6 is good. }
+4. f4 $6 c5 { The base of the wall is d4. } 5. c3 Nc6 6. Nf3 Nh6
+{ The knight goes to f5, because f6 is taken. } 7. Bd3 $6 cxd4 8. cxd4 Nb4
+{ Chase the bishop that wanted to attack your king. } 9. Be2 Nf5
+{ Both your knights stand on great squares, and d4 is weak. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-big"]
+[Line "The big centre"]
+[Plan "queen"]
+
+{ White plays d4, c4 and e4. Pin, then break with ...f5. It is the sharpest idea of this course and White has to know the answers. }
+1. d4 b6 2. c4 Bb7 3. Nc3 e6 4. e4 Bb4 5. Bd3 f5 6. Qe2 $6
+{ The careful move: the queen protects e4 and g2 stays safe for now. } 6... Bxe4
+{ Trade on e4. The big centre gets smaller. } 7. Bxe4 fxe4 8. Qxe4 { White's queen attacks the rook on a8. }
+8... Nc6 { Protects the rook by blocking the diagonal, and attacks d4. } 9. Nf3 Nf6
+{ Develop with an attack on the queen. } 10. Qe2 Bxc3+ { Double White's pawns before you castle. } 11. bxc3
+O-O 12. O-O Qe8
+{ The queen goes to h5 or g6. White's pawns on c3 and c4 are easy targets. The game is about equal. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-big-f3"]
+[Line "The big centre with a pawn guard"]
+[Plan "queen"]
+
+{ White protects e4 with a pawn and opens a line to the king. Use it with a queen check, then go back. } 1.
+d4 b6 2. c4 Bb7 3. Nc3 e6 4. e4 Bb4 5. f3 { Solid, but the king is a little open now. } 5... Qh4+
+{ Check. White has to weaken the king's side. } 6. g3 Bxc3+ { Doubles White's pawns with check. } 7. bxc3 Qe7
+{ The queen has done her job. White's pawn on g3 weakens f3 and the long diagonal. } 8. Bd3 c5
+{ Attack d4. The pawn on c4 will become weak. } 9. Ne2 Nc6 10. Be3 d6
+{ A closed position in which knights are strong. Aim for ...Na5 against c4. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-big-bd2"]
+[Line "The same old mistake"]
+[Plan "queen"]
+
+{ The bishop goes to d2 to break the pin, and e4 falls. It is the same trick as in the main line against 1.e4. }
+1. d4 b6 2. c4 Bb7 3. Nc3 e6 4. e4 Bb4 5. Bd2 { You have seen this one before. } 5... Bxc3
+{ The defender of e4 goes. } 6. Bxc3 Bxe4 { And the pawn too. White gets some play, but a pawn is a pawn. }
+7. Nf3 $2 Nf6 8. Bd3 Bxd3 { Trade when you are ahead. } 9. Qxd3 d5
+{ Stops White's push to d5 and gives you a firm centre. } 10. O-O O-O { You are a pawn up with a safe king. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-nf3"]
+[Line "The careful queen's pawn player"]
+[Plan "queen"]
+
+{ White doesn't play e4 but develops. You have a well-known, solid position. Pin, castle and hit d4 with ...c5. }
+1. d4 b6 2. c4 Bb7 3. Nf3 { White stops ...e5 ideas and gets ready to castle. } 3... e6 4. Nc3 Bb4
+{ This time the pin stops White from playing e4. } 5. e3 Nf6 6. Bd3 O-O 7. O-O c5
+{ Your usual attack on d4. } 8. Bd2 cxd4 9. exd4 d5 { Now White gets a lonely pawn on d4 after the trades. }
+10. cxd5 Nxd5 { Put a knight in front of the lonely pawn. You have a comfortable game. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-bf4"]
+[Line "The bishop outside the chain"]
+[Plan "queen"]
+
+{ White brings the bishop to f4 before the e-pawn moves. Pin, double the pawns and control the light squares. }
+1. d4 b6 2. c4 Bb7 3. Nc3 e6 4. Bf4 Bb4 { Pins the knight, so White can't play e4. } 5. e3 Bxc3+
+{ Break White's pawns. The pawn on c4 becomes weak. } 6. bxc3 Nf6 { Covers e4 and gets ready to castle. } 7.
+Nf3 d6 8. Bd3 Nbd7 9. O-O Ne4 { The knight takes the best square on the board and attacks c3. } 10. Qc2 f5
+{ Holds the knight there. White has two bishops, you have the better pawns. Castle next. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-c4-d5"]
+[Line "The early lock"]
+[Plan "queen"]
+
+{ White closes your bishop's diagonal at once. Attack the lock with ...e6 and pin the knight that protects it. }
+1. d4 b6 2. c4 Bb7 3. d5 { White locks the door. } 3... e6 { Knock on it. } 4. Nc3 Bb4
+{ The knight protects d5, so pin it. } 5. dxe6 $2 { A mistake. White had to protect the knight. } 5... Bxc3+
+{ First this trade, with check. White's pawns are ruined. } 6. bxc3 fxe6
+{ Now your bishop on b7 has a free view of g2. } 7. Nf3 Nf6 8. e3 O-O 9. Bd3 d6
+{ White's c-pawns are weak for the rest of the game. You are clearly better. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-london"]
+[Line "The London bishop hunt"]
+[Plan "queen"]
+
+{ In the London System White's bishop goes to f4. Hunt it with the knight. You get the bishop pair and an easy plan. }
+1. d4 b6 2. Bf4 $6 { The London System. White plays the same moves against everything. } 2... Bb7 3. e3 e6
+{ Watch g2 from now on. It works too after 2.e3 Bb7 3.Bd3. } 4. Nf3 Nf6 5. Nbd2 Nh5 $1
+{ The knight attacks the bishop. White has no good way to keep it. } 6. Bg3 Nxg3 { A bishop for a knight. }
+7. hxg3 { White gets an open h-file. So don't castle short too quickly. } 7... g6
+{ Takes h7 away from White's pieces and prepares ...Bg7. } 8. Bd3 Bg7 9. c3 d6
+{ Next ...Nd7 and ...c5. Castle when White can no longer attack on the h-file. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-london-bd3"]
+[Line "The London bishop steps aside"]
+[Plan "queen"]
+
+{ White moves the bishop to g5 instead of losing it. Then trade it with ...Be7. Your king is safe and the centre is yours. }
+1. d4 b6 2. Bf4 $6 Bb7 3. Nf3 e6 4. e3 Nf6 5. Bd3 Nh5
+{ The same hunt. One rule for the London: knight to h5. } 6. Bg5 Be7
+{ Offers a trade and protects your queen. } 7. Bxe7 Qxe7 { You have developed the queen with a trade. } 8.
+O-O O-O 9. c4 d6 { A small wall that keeps White out of e5. } 10. Nc3 Nf6
+{ The knight has done its job and comes back. Next ...Nbd7 and ...c5. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-london-gift"]
+[Line "The unlocked corner"]
+[Plan "queen"]
+
+{ White develops the bishop to d3 before the knight has come to f3. Nothing protects g2, and the long diagonal is open. The rook is yours. }
+1. d4 b6 2. Bf4 $6 Bb7 3. e3 e6 4. Bd3 $4 { The bishop leaves f1, and with it g2. } 4... Bxg2
+{ The pawn, and then the rook. } 5. Qg4 { White attacks your bishop. } 5... Bxh1
+{ Take the rook. g7 is protected by your bishop. } 6. Nc3 Nf6 { Develop with an attack on the queen. } 7. Qh3
+{ Now she attacks your bishop in the corner. } 7... Bb7 { It walks home. You are a rook and a pawn ahead. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-colle"]
+[Line "The quiet pyramid"]
+[Plan "queen"]
+
+{ White builds a small pyramid of pawns. It is called the Colle System. Take the centre with ...d5, put the bishop on d6 and castle. }
+1. d4 b6 2. Nf3 Bb7 { Without a white pawn on e4 this bishop has a clear view. } 3. e3 e6 4. Bd3
+{ With the knight on f3, taking on g2 is not possible. } 4... Nf6 5. O-O d5
+{ Stops White from playing e4, the move that this setup wants. } 6. b3 Bd6 7. Bb2 O-O 8. Nbd2 Nbd7
+{ Both sides are ready. } 9. Ne5 c5 { Fight for the centre. Your knight can also use the square e4. Equal. }
+*
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-g3"]
+[Line "The bishop duel"]
+[Plan "queen"]
+
+{ White puts the bishop on g2 against yours. This is close to a well-known opening, the Queen's Indian. Castle, then put a knight on e4. }
+1. d4 b6 2. Nf3 Bb7 3. g3 e6 4. Bg2 Nf6 5. O-O Be7
+{ There is no knight on c3 to pin, so the bishop goes to e7. } 6. c4 O-O 7. Nc3 Ne4
+{ The key move. The knight stops White from playing e4 and offers a trade. } 8. Qc2 Nxc3 9. Qxc3 f5
+{ Holds e4 for good. Your next moves are ...d6 and ...Nd7. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-nc3"]
+[Line "The knight in front of the pawn"]
+[Plan "queen"]
+
+{ White wants to play e4. Stop it with ...Nf6. Then pin the knight and use the square d5. } 1. d4 b6 2. Nc3
+{ White prepares e4. } 2... Bb7 3. Bf4 $6 Nf6
+{ The rule for this chapter: if White has a knight on c3 and no pawn on e4 or c4, stop e4 first. } 4. Nf3 e6
+5. e3 Bb4 { Pin. } 6. Bd3 { White doesn't see the danger. } 6... Bxc3+ 7. bxc3 Nd5 $1
+{ A double attack on the bishop on f4 and the pawn on c3. } 8. O-O Nxc3 { You win the pawn. } 9. Qd2 Ne4
+{ With another attack on the queen. If White takes the knight, your bishop takes back. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-nc3-bg5"]
+[Line "The pin on both sides"]
+[Plan "queen"]
+
+{ White pins your knight and pushes e4. Break the pin with ...h6 and ...g5. You reach a trick you already know. }
+1. d4 b6 2. Nf3 Bb7 3. Nc3 Nf6 { Stops e4 for a moment. } 4. Bg5
+{ Pins the knight, so e4 is possible again. } 4... e6 5. e4 h6
+{ Ask the question. If White takes on f6, take back with the queen. } 6. Bh4 g5
+{ Breaks the pin. e4 is in danger. } 7. Bg3 Bb4 { Pin the defender of e4. } 8. Bd3
+{ You also get this position from 1.e4, with another move order. } 8... Nxe4 *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-e4"]
+[Line "White changes to the e-pawn"]
+[Plan "queen"]
+
+{ White plays d4 first and e4 second. It is the same position as after 1.e4 b6 2.d4, so all those lines apply. }
+1. d4 b6 2. e4 { Now you are in the main course. } 2... Bb7 3. Nc3 e6 4. Nf3 Bb4 5. Bd3 Nf6 6. Qe2 d5 $1 7.
+exd5 Nxd5 8. O-O { White offers the pawn on c3. } 8... Bxc3 { Accept it. } 9. bxc3 Nxc3
+{ A pawn, and the queen is attacked. } 10. Qe1 Bxf3
+{ Take this knight, because your own knight is attacked. Now each side loses one. } 11. Qxc3 Bd5
+{ The bishop stands like a rock on d5. You are a pawn ahead, but White has more pieces out. Castle soon. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "d4-e3-f4"]
+[Line "The stone wall"]
+[Plan "queen"]
+
+{ White puts pawns on d4, e3 and f4 and wants to attack your king. The square e4 becomes weak, and your bishop looks straight at it. }
+1. d4 b6 2. e3 $6 Bb7 3. f4 { The pawns look strong, but the square e4 has become weak. } 3... e6 4. Nf3 c5
+{ Attack d4. } 5. Bd3 Nf6 6. O-O Be7 7. c3 O-O { Safe and simple. } 8. Nbd2 d5
+{ Your grip on e4 is complete. } 9. Ne5 Ne4
+{ The knight sits on the square that no white pawn can attack easily. } *
+
+[Event "Owen Defence course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "queen"]
+[Id "queen-d5"]
+[Line "The early d-pawn push"]
+[Plan "queen"]
+
+{ White closes your diagonal before you use it. Attack the pawn from the side. } 1. d4 b6 2. d5 Bb7
+{ The bishop comes out and attacks d5. } 3. c4 e6 { Another attacker. White cannot keep the wall for ever. }
+4. Nc3 Bb4 { The pin takes a guard away from d5. } *

@@ -1,0 +1,190 @@
+{
+ "color": "black",
+ "order": 13,
+ "title": "London and quiet systems",
+ "group": "main",
+ "against": "1.d4, no early c4",
+ "share": 17.2,
+ "picture": "d4 d5 Bf4",
+ "start": "1.d4 d5",
+ "starts": [
+  "1.d4 d5 2.Bf4",
+  "1.d4 d5 2.Nf3",
+  "1.d4 d5 2.e3",
+  "1.d4 d5 2.Nc3",
+  "1.d4 d5 2.Bg5",
+  "1.d4 d5 2.c3",
+  "1.d4 d5 2.g3",
+  "1.d4 d5 2.f4",
+  "1.d4 d5 2.h3",
+  "1.d4 d5 2.a3",
+  "1.d4 d5 2.b3",
+  "1.d4 d5 2.f3",
+  "1.d4 d5 2.Bd2",
+  "1.d4 d5 2.Qd3",
+  "1.d4 d5 2.Be3",
+  "1.d4 d5 2.h4",
+  "1.d4 d5 2.a4",
+  "1.d4 d5 2.Nd2",
+  "1.d4 d5 2.b4",
+  "1.d4 d5 2.g4",
+  "1.d4 d5 2.Bh6",
+  "1.d4 d5 2.Nh3",
+  "1.d4 d5 2.Na3",
+  "1.d4 d5 2.Kd2",
+  "1.d4 d5 2.Qd2",
+  "1.d4 d5 2.e4",
+  "1.Nf3 d5 2.d4"
+ ],
+ "about": "The London, the Colle and other setups people play without thinking. Hit d4 and b2.",
+ "intro": [
+  "After 1.d4 d5 only three in ten opponents play the Queen's Gambit. The others set up the same way whatever you do: the London with Bf4, the Colle with e3 and Bd3, or a queen's knight on c3.",
+  "These openings are easy to play, so White hopes you just develop quietly. You do develop, but with a target: the pawn on d4, and the pawn on b2 when the bishop has left it."
+ ],
+ "plans": {
+  "main": {
+   "move": "1...d5",
+   "choice": null,
+   "names": {
+    "Bf4": "London System",
+    "Nf3": "Knight first",
+    "e3": "Colle or Stonewall",
+    "Nc3": "Jobava or Veresov",
+    "e4": "Blackmar-Diemer Gambit",
+    "Bg5": "Early bishop to g5",
+    "c3": "Waiting move",
+    "g3": "Early fianchetto",
+    "f4": "Stonewall at once",
+    "h3": "Waiting move on the edge"
+   },
+   "tips": {
+    "Bf4": "Knight to f6, then ...c5, ...Nc6 and the queen to b6.",
+    "Nf3": "Knight to f6, then look where White's bishop goes.",
+    "e3": "Knight to f6. Bishop to f5 if it is free, ...c5 if White's bishop is on d3.",
+    "Nc3": "Knight to f6. Remember the check on a5 when a knight jumps to b5.",
+    "e4": "Play ...c6: this is your Caro-Kann.",
+    "Bg5": "Knight to f6 and take back with the e-pawn. Never play ...e6 at once.",
+    "c3": "Knight to f6, bishop to f5, unless the bishop comes to f4.",
+    "g3": "Knight to f6, bishop to f5, wall on d5.",
+    "f4": "Knight to f6 and bishop to f5: the square e4 is yours.",
+    "h3": "Knight to f6 and use the free move."
+   },
+   "title": "Second move",
+   "map": "d4 d5"
+  },
+  "london": {
+   "move": "2...Nf6",
+   "choice": null,
+   "names": {
+    "e3": "Main line",
+    "Nf3": "Knight before pawn",
+    "Nc3": "Jobava London",
+    "h3": "A home for the bishop"
+   },
+   "tips": {
+    "e3": "Play ...c5, then ...Nc6 and ...Qb6.",
+    "Nf3": "The same moves: ...c5, ...Nc6, ...Qb6.",
+    "Nc3": "Play ...c5, and check on a5 if the knight jumps to b5 too early.",
+    "h3": "Play ...c5: White has lost a move."
+   },
+   "title": "London",
+   "map": "d4 d5 Bf4 Nf6"
+  },
+  "nf3": {
+   "move": "2...Nf6",
+   "choice": null,
+   "names": {
+    "e3": "Colle System",
+    "Bf4": "London System",
+    "c4": "Queen's Gambit",
+    "Nc3": "Knight in front of the pawn",
+    "Bg5": "Torre Attack",
+    "g3": "Quiet Catalan set-up",
+    "c3": "Slow pawn move",
+    "h3": "Preparing g4",
+    "Nbd2": "Slow knight move"
+   },
+   "tips": {
+    "e3": "Bishop to f5, swap on d3, then ...c6 and ...e6.",
+    "Bf4": "Play ...c5, ...Nc6 and ...Qb6.",
+    "c4": "Play ...c6: this is the Slav.",
+    "Nc3": "Bishop to f5, then ...e6 and ...c6.",
+    "Bg5": "Bishop to f5, and take on f6 with the e-pawn.",
+    "g3": "Bishop to f5, then ...e6, ...Be7 and castle.",
+    "c3": "Bishop to f5, and the queen to c8 if b7 is attacked.",
+    "h3": "Bishop to f5, and back to g6 when chased.",
+    "Nbd2": "Bishop to f5: it stops e4."
+   },
+   "title": "After 2.Nf3",
+   "map": "d4 d5 Nf3 Nf6"
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 12,
+   "text": "One question decides everything: is there a bishop on f4?"
+  },
+  "start-b2": {
+   "show": 16,
+   "text": "White forgets b2 and loses two pawns."
+  },
+  "start-rook": {
+   "show": 18,
+   "text": "You offer a bishop on f5 and take the rook on a1."
+  },
+  "start-check": {
+   "show": 8,
+   "text": "One queen check attacks the king and the knight on b5."
+  },
+  "start-fork": {
+   "show": 16,
+   "text": "Your e-pawn wins the bishop, and then the queen falls too."
+  },
+  "start-colle": {
+   "show": 14,
+   "text": "Bishop out, swap it, build the wall, castle: no attack for White."
+  },
+  "start-centre": {
+   "show": 10,
+   "text": "A pawn on e4 attacks bishop and knight at the same time."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.d4 d5",
+   "intro": "One question decides your set-up: is there a White bishop on f4? If yes, play ...c5, ...Nc6 and ...Qb6 against b2 and d4. If no, bring your bishop to f5 and then play ...e6. In these lines everything goes right, with the tricks that win games."
+  },
+  {
+   "id": "london",
+   "title": "The London: 2.Bf4",
+   "moves": "1.d4 d5 2.Bf4 Nf6",
+   "intro": "The most common system after 1.d4 d5 without c4: about one game in three of this course. White wants the same solid set-up every time. You attack the pawn on b2, which the bishop has left alone."
+  },
+  {
+   "id": "nf3",
+   "title": "The knight first: 2.Nf3",
+   "moves": "1.d4 d5 2.Nf3 Nf6",
+   "intro": "White develops and decides later: Colle, London, Torre or Queen's Gambit. With the bishop on f4 you play ...c5 and ...Qb6. Against nearly everything else your bishop goes to f5, and after c4 you are in the Slav."
+  },
+  {
+   "id": "e3",
+   "title": "Colle and Stonewall: 2.e3",
+   "moves": "1.d4 d5 2.e3 Nf6",
+   "intro": "White shuts in one bishop and aims the other one at h7. If it goes to d3 at once, you play ...c5 and pin the knight with ...Bg4. If f5 is free, your bishop goes there."
+  },
+  {
+   "id": "nc3",
+   "title": "Jobava, Veresov and gambits: 2.Nc3",
+   "moves": "1.d4 d5 2.Nc3 Nf6",
+   "intro": "White wants quick piece play, a jump to b5 or the push e4. You need three things: the check on a5, the small pawn move ...a6, and a calm answer to the gambit."
+  },
+  {
+   "id": "odd",
+   "title": "Rare second moves",
+   "moves": "1.d4 d5",
+   "intro": "Gambits and shy pawn moves. Against 2.e4 you play 2...c6 and have your Caro-Kann. Against the rest you develop with 2...Nf6 and nearly always bring the bishop to f5."
+  }
+ ]
+}

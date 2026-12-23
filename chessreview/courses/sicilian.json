@@ -1,0 +1,251 @@
+{
+ "order": 3,
+ "title": "Against the Sicilian",
+ "color": "white",
+ "group": "main",
+ "against": "1...c5",
+ "share": 13.7,
+ "picture": "e4 c5 Nf3 Nc6 Bb5",
+ "start": "1.e4 c5",
+ "starts": [
+  "1.e4 c5",
+  "1.Nf3 c5 2.e4"
+ ],
+ "about": "The bishop goes to b5 again. Where it can't, play c3 and d4. Far less to remember than the Open Sicilian.",
+ "intro": [
+  "Against 1...c5 you play 2.Nf3. If Black answers 2...Nc6 or 2...d6, the bishop goes to b5 (the Rossolimo and the Moscow). If the bishop has nothing to do there, for example after 2...e6, you play c3 and d4.",
+  "The Open Sicilian with 3.d4 is a good opening too, but Black picks between a dozen systems there and usually knows them better. This way you use the ideas you already have from the Ruy Lopez, and you choose the battlefield."
+ ],
+ "plans": {
+  "main": {
+   "title": "Second move",
+   "move": "2.Nf3",
+   "choice": null,
+   "map": "e4 c5 Nf3",
+   "names": {
+    "Nc6": "Old Sicilian",
+    "d6": "Moscow Variation",
+    "e6": "French Variation",
+    "g6": "Hyperaccelerated Dragon",
+    "a6": "O'Kelly Variation",
+    "e5": "The copied pawn",
+    "Nf6": "Nimzowitsch Variation",
+    "d5": "The early centre strike",
+    "b6": "Katalimov Variation"
+   },
+   "tips": {
+    "Nc6": "Bishop to b5: the Rossolimo.",
+    "d6": "Bishop to b5 with check, then castle.",
+    "e6": "Play c3, then d4 with a big centre.",
+    "g6": "Play c3, then d4 with a big centre.",
+    "a6": "Play c3, then d4. Not d4 at once.",
+    "Nf6": "Push e5 and chase the knight.",
+    "d5": "Take the pawn, then hit the queen with Nc3.",
+    "b6": "Play d4 at once and take the centre.",
+    "e5": "Take the pawn: it is free."
+   }
+  },
+  "rossolimo": {
+   "title": "Rossolimo",
+   "move": "3.Bb5",
+   "choice": null,
+   "map": "e4 c5 Nf3 Nc6 Bb5",
+   "names": {
+    "g6": "The bishop to g7",
+    "e6": "The small centre",
+    "a6": "The question",
+    "d6": "The solid pawn",
+    "Nd4": "The knight jump",
+    "Qc7": "The queen on c7",
+    "Nf6": "The knight attack",
+    "Qb6": "The queen attacks the bishop",
+    "e5": "The Ruy Lopez look",
+    "d5": "The centre strike",
+    "b6": "The hidden bishop"
+   },
+   "tips": {
+    "g6": "Take on c6, castle, Re1, then e5 or c3 and d4.",
+    "e6": "Take on c6 at once, castle, Re1, and do not trade on d5.",
+    "a6": "Take on c6. b-pawn back: castle and Re1. d-pawn back: d3 and h3.",
+    "d6": "Castle first, then Re1 and c3. Take only if a pawn must take back.",
+    "Nd4": "Take the knight and castle. Never d3 before castling.",
+    "Qc7": "Castle, Re1, and take on c6 when ...a6 comes.",
+    "Nf6": "Take on c6. b-pawn back: push e5. d-pawn back: d3.",
+    "Qb6": "Take on c6, because your bishop is attacked. Then castle, even if e4 hangs.",
+    "e5": "Castle first. Then taking on c6 can win the pawn on e5.",
+    "d5": "Take the pawn, then Nc3 attacks the queen.",
+    "b6": "Take on c6, then d3 and h3."
+   }
+  },
+  "moscow": {
+   "title": "Moscow",
+   "move": "3.Bb5+",
+   "choice": null,
+   "map": "e4 c5 Nf3 d6 Bb5",
+   "names": {
+    "Bd7": "The bishop trade",
+    "Nc6": "Back to the Rossolimo",
+    "Nd7": "The knight blocks",
+    "Qd7": "The queen blunder"
+   },
+   "tips": {
+    "Bd7": "Take it, castle, then Re1, c3 and d4.",
+    "Nc6": "Castle; the Rossolimo chapter with ...d6 shows the rest.",
+    "Nd7": "Castle. After ...a6 take on d7, but go back to f1 if the rook has already left it.",
+    "Qd7": "Take the queen: she is pinned."
+   }
+  },
+  "e6": {
+   "title": "Against 2...e6",
+   "move": "3.c3",
+   "choice": null,
+   "map": "e4 c5 Nf3 e6 c3",
+   "names": {
+    "Nc6": "The knight comes out",
+    "d5": "The French way",
+    "a6": "The Kan set-up",
+    "Nf6": "The knight attacks e4",
+    "d6": "The small wall"
+   },
+   "tips": {
+    "Nc6": "Play d4 and take back with the pawn.",
+    "d5": "Push e5, then d4: it is the Advance French.",
+    "a6": "Play d4 and take the whole centre.",
+    "Nf6": "Push e5 and chase the knight, then d4.",
+    "d6": "Play d4 and develop behind your two pawns."
+   }
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 17,
+   "text": "The plan in one picture: doubled black pawns, your king safe, your knight strong on e5."
+  },
+  "start-perfect": {
+   "show": 17,
+   "text": "Black develops normally, and the push e5 already breaks Black: Black's king is stuck and Black's c-pawns are weak."
+  },
+  "start-loose-pawn": {
+   "show": 11,
+   "text": "Black forgets that their knight is gone, and you win the pawn on e5 for free."
+  },
+  "start-open-file": {
+   "show": 15,
+   "text": "The knight jumps away with check from the rook and wins the queen."
+  },
+  "start-greedy-queen": {
+   "show": 21,
+   "text": "The queen eats one pawn, and four of your pieces hunt her down."
+  },
+  "start-h-file-trap": {
+   "show": 13,
+   "text": "You take the bishop, put the knight on h2, and the attack on the h-file is over."
+  },
+  "start-lost-knight": {
+   "show": 9,
+   "text": "One small pawn move, and Black's knight has no square left."
+  },
+  "start-knight-jump": {
+   "show": 13,
+   "text": "Your queen on h5 attacks e5 and f7 at the same time."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 c5 2.Nf3",
+   "intro": "The idea of your whole system against the Sicilian, and the tricks that win games. After ...Nc6 or ...d6 the bishop goes to b5, after ...e6 or ...g6 you play c3 and d4. The rule after 3.Bb5: take on c6 at once, but castle first against ...d6, ...e5 and ...Qc7. If the b-pawn took back: castle, Re1, then e5 or c3 and d4. If the d-pawn took back: d3, h3 and calm development."
+  },
+  {
+   "id": "ros-g6",
+   "title": "The bishop to g7: 3...g6",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 g6",
+   "intro": "Together with ...e6, ...a6 and ...d6 the most common answer, about one game in five. Black wants a strong bishop on g7. You take on c6, castle, and open the centre before Black is ready."
+  },
+  {
+   "id": "ros-e6",
+   "title": "The small centre: 3...e6",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 e6",
+   "intro": "About one game in six. Black wants to bring a knight to e7 and protect c6 with it. You take at once and play against Black's weak c-pawns. Do not trade pawns on d5."
+  },
+  {
+   "id": "ros-a6",
+   "title": "The question: 3...a6",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 a6",
+   "intro": "About one game in six. Black asks your bishop, and you take the knight every time. Black has used a move and got weak pawns for it."
+  },
+  {
+   "id": "ros-d6",
+   "title": "The solid pawn: 3...d6",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 d6",
+   "intro": "This also comes from 2...d6 3.Bb5+ Nc6. Here you castle first. If ...a6 comes and a pawn must take back, take. If the black bishop stands on d7, your bishop goes back to f1 and you play c3 and d4 as in the Ruy Lopez."
+  },
+  {
+   "id": "ros-nd4",
+   "title": "The knight jump: 3...Nd4",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 Nd4",
+   "intro": "About one game in eleven. Trade knights, then castle at once. Never play d3 before castling: ...Qa5+ would win your bishop. After that you play d3, and f4 or c3."
+  },
+  {
+   "id": "ros-queen",
+   "title": "The early queen: 3...Qc7 and 3...Qb6",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 Qc7",
+   "intro": "The queen comes out so that she can take back on c6. Against ...Qc7 you castle first. Against ...Qb6 you must take, because your bishop is attacked. Then open the centre and chase the queen."
+  },
+  {
+   "id": "ros-nf6",
+   "title": "The knight attack: 3...Nf6",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 Nf6",
+   "intro": "Black attacks your pawn on e4. Take on c6 first. If the b-pawn takes back, push e5. If the d-pawn takes back, protect e4 with d3."
+  },
+  {
+   "id": "ros-rare",
+   "title": "Rare answers: 3...e5, 3...d5, 3...b6",
+   "moves": "1.e4 c5 2.Nf3 Nc6 3.Bb5 e5",
+   "intro": "These come up seldom. Against ...e5 you castle and then win the e-pawn if Black is careless. Against ...d5 you take the pawn. Against ...b6 you take on c6."
+  },
+  {
+   "id": "mos",
+   "title": "The Moscow: 2...d6",
+   "moves": "1.e4 c5 2.Nf3 d6 3.Bb5+",
+   "intro": "One Sicilian in four. You give a check, trade the bishop and castle on move five. After that comes the plan of the whole course: rook to e1, then c3 and d4. Blocking with the knight on c6 leads to the Rossolimo chapters."
+  },
+  {
+   "id": "e6-nc6",
+   "title": "Against 2...e6: the knight on c6",
+   "moves": "1.e4 c5 2.Nf3 e6 3.c3 Nc6 4.d4",
+   "intro": "One Sicilian in six starts with 2...e6. You play c3 and then d4. When ...d5 comes you push e5 and have the Advance French from your French course. If Black delays ...d5, you own the centre, and your pawns can chase Black's knights."
+  },
+  {
+   "id": "e6-d5",
+   "title": "Against 2...e6: the quick 3...d5",
+   "moves": "1.e4 c5 2.Nf3 e6 3.c3 d5 4.e5",
+   "intro": "The best answer to c3, played in almost three games out of ten. You push e5. Usually it becomes the Advance French, where your French course takes over. Here you learn what to do when Black pushes one of their pawns past yours."
+  },
+  {
+   "id": "e6-rest",
+   "title": "Against 2...e6: ...a6, ...Nf6 and ...d6",
+   "moves": "1.e4 c5 2.Nf3 e6 3.c3 a6 4.d4",
+   "intro": "Everything else after c3. Play d4 against ...a6 and ...d6, and push e5 against ...Nf6. Many of these games end with an attack on h7 or with a double attack, so learn the tricks here well."
+  },
+  {
+   "id": "g6",
+   "title": "The bishop to g7: 2...g6",
+   "moves": "1.e4 c5 2.Nf3 g6 3.c3",
+   "intro": "About one Sicilian in twenty-five. Black's bishop wants to look down the long line to b2. You put a pawn on c3, play d4 and get two pawns in the centre. When a knight comes to c6, look for the push d5."
+  },
+  {
+   "id": "side-a6",
+   "title": "The O'Kelly: 2...a6",
+   "moves": "1.e4 c5 2.Nf3 a6 3.c3",
+   "intro": "About one Sicilian in forty. A clever waiting move, but only against an early d4. With c3 first you get your normal centre, and Black has spent a move."
+  },
+  {
+   "id": "side",
+   "title": "Rare second moves",
+   "moves": "1.e4 c5 2.Nf3",
+   "intro": "The knight on f6, and the pawns on d5, b6 and e5. All of them are rare, and most of them are not good. Here you do not play c3: you go forward at once, because Black has given you a target."
+  }
+ ]
+}

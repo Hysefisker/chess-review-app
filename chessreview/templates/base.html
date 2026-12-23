@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% block title %}{% endblock %}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="{{ url_for('static', filename='fonts/figtree.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ url_for('static', filename='shell.css') }}">
+{% block css %}{% endblock %}
+<link rel="icon" type="image/png" href="{{ url_for('static', filename='icon.png') }}">
+</head>
+<body class="op {% block bodyclass %}{% endblock %}" {% block data %}{% endblock %}>
+<nav class="rail" aria-label="Pages">
+  <a class="logo" href="/" title="Chess Review"><img src="{{ url_for('static', filename='icon.png') }}" alt="Chess Review"></a>
+  <a href="/"{% if page == "today" %} class="on" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg>Today</a>
+  <a href="/games"{% if page == "games" %} class="on" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 12h16M12 4v16"/></svg>Games</a>
+  <a href="/practice"{% if page == "practice" %} class="on" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Practice</a>
+  <a href="/openings"{% if page == "openings" %} class="on" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h5M10 12c4 0 3-6 9-6M10 12c4 0 3 6 9 6M10 12h9"/></svg>Openings</a>
+  <a href="/progress"{% if page == "progress" %} class="on" aria-current="page"{% endif %}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7"/></svg>Progress</a>
+  <button id="update-btn" title="A new version is ready" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Update</button>
+  <button id="settings-btn" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Settings</button>
+</nav>
+<dialog class="op-pop" id="settings" aria-label="Settings">
+  <div class="op-pop-card">
+    <div class="op-pop-head"><b>Settings</b><button class="btn ghost sm" id="quit" hidden>Quit Chess Review</button><button class="op-x" id="settings-close" aria-label="Close">✕</button></div>
+    <div id="update-box" class="update" hidden></div>
+    <div class="op-pop-label">Colours</div>
+    <div class="op-themes" id="themes"></div>
+    <div class="op-pop-label">Page</div>
+    <div class="op-modes" id="modes"><button data-appear="dark">Dark</button><button data-appear="light">Light</button></div>
+    <div class="op-pop-label">Board</div>
+    <label class="op-check"><input type="checkbox" id="opt-coords"> Coordinates on the board</label>
+    <label class="op-check"><input type="checkbox" id="opt-legal"> Show legal moves</label>
+    <label class="op-check"><input type="checkbox" id="opt-anim"> Animate moves</label>
+    <label class="op-check"><input type="checkbox" id="opt-sound"> Move sounds</label>
+    <label class="op-check"><input type="checkbox" id="opt-arrow"> Arrow for the next move in opening lessons</label>
+    <label class="op-check"><input type="checkbox" id="opt-branch"> Start opening drills where the line begins, not at move 1</label>
+    <p class="op-hint">Drag pieces or click a piece and then a square. Right-click a square to mark it, right-drag to draw an arrow; left-click clears them.</p>
+    <div class="about"><p class="op-hint"><b id="version">Chess Review</b> is free software (GPL-3). Your games stay on this computer. <a id="source" target="_blank" rel="noopener" hidden>See the source code</a></p></div>
+  </div>
+</dialog>
+<script src="{{ url_for('static', filename='shell.js') }}"></script>
+<script src="{{ url_for('static', filename='setup.js') }}"></script>
+
+{% block main %}{% endblock %}
+{% block scripts %}{% endblock %}
+</body>
+</html>

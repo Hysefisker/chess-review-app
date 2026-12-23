@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% set page = "openings" %}
+{% block title %}Openings · Chess Review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='openings.css') }}">{% endblock %}
+{% block main %}
+<main class="op-main openings">
+  <header class="op-head"><div class="op-titles"><h1>Openings</h1><div class="op-sub" id="sub"></div></div><nav class="chips" id="sides" aria-label="Your colour"></nav></header>
+  <div id="home" class="op-home"></div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='repertoire.js') }}"></script>{% endblock %}

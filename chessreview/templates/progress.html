@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% set page = "progress" %}
+{% block title %}Progress · Chess Review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='progress.css') }}">{% endblock %}
+{% block main %}
+<main class="op-main progress-page">
+  <header class="op-head"><h1>What costs you games</h1><div id="filters"></div></header>
+  <p id="msg" class="muted" role="status"></p>
+  <div id="content"></div>
+  <p class="muted small footnote" id="footnote" hidden>Your opponents have about your rating and play the same time control, so they are a fair comparison.
+    A difference is only called a finding when luck alone would rarely explain it (about 1 time in 80).</p>
+</main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='progress.js') }}"></script>{% endblock %}

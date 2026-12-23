@@ -1,0 +1,29 @@
+{% extends "base.html" %}{% set page = "games" %}
+{% block title %}Games · Chess Review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='games.css') }}">{% endblock %}
+{% block data %}data-depth="{{ default_depth }}"{% endblock %}
+{% block main %}
+<main class="op-main">
+  <header class="op-head"><h1>Games</h1><button class="btn" id="get-btn" aria-expanded="false" aria-controls="get">Get new games</button></header>
+  <div id="engine-card" hidden></div>
+  <section class="op-card get" id="get" hidden>
+    <form id="fetch-form"><div id="sites"></div>
+      <label>Your name there<input id="username" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+      <label>How far back<select id="months">
+        <option value="1">Last month</option>
+        <option value="3" selected>Last 3 months</option>
+        <option value="12">Last 12 months</option>
+        <option value="all">All games</option>
+      </select></label>
+      <button type="submit" class="btn">Get games</button>
+    </form>
+    <p class="muted small" id="from-file"></p>
+    <div id="pgn-out" hidden></div>
+  </section>
+  <p id="msg" role="status" hidden></p>
+  <div class="chips" id="filters"></div>
+  <section class="op-card row between" id="todo" hidden><span id="todo-text"></span><div class="row" id="todo-btns"><button id="analyze-some" class="btn ghost">Newest 50</button><button id="analyze-all" class="btn ghost">Analyse them all</button></div></section>
+  <div id="games"><p class="muted">Loading your games…</p></div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='games.js') }}"></script>{% endblock %}

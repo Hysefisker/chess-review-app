@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# your games and your own notes
+*.db
+*.db-shm
+*.db-wal
+.private-words
+.env
+
+# built downloads
+build/
+dist/
+
+# editors and systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/worktrees/
+.claude/settings.local.json
+.update/

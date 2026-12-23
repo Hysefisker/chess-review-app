@@ -1,0 +1,239 @@
+{
+ "order": 5,
+ "title": "Scandinavian, Pirc and the rest",
+ "color": "white",
+ "group": "main",
+ "against": "anything else",
+ "share": 21.5,
+ "picture": "e4 d5 exd5 Qxd5 Nc3",
+ "starts": [
+  "1.e4 d5 2.exd5",
+  "1.e4 d6",
+  "1.e4 g6",
+  "1.e4 b6",
+  "1.e4 Nc6",
+  "1.e4 Nf6",
+  "1.e4 a6",
+  "1.e4 h6",
+  "1.e4 f6",
+  "1.e4 g5",
+  "1.e4 a5",
+  "1.e4 f5",
+  "1.e4 h5",
+  "1.e4 Na6",
+  "1.e4 Nh6",
+  "1.e4 b5"
+ ],
+ "start": "1.e4",
+ "about": "Scandinavian, Pirc, Modern, Owen, Alekhine and rare first moves: take the centre and develop fast.",
+ "intro": [
+  "Everything else Black can play against 1.e4. Each one is rare on its own, but together they are about one game in five.",
+  "The recipe is the same everywhere: put pawns in the centre, develop with threats, castle. Against 1...d5 this part takes the pawn (2.exd5), which is the sound move. The Tennison Gambit, 2.Nf3, is the trick version and has its own course: pick one of the two."
+ ],
+ "plans": {
+  "main": {
+   "title": "First move",
+   "move": "1.e4",
+   "choice": null,
+   "map": "e4",
+   "names": {
+    "d5": "Scandinavian Defence",
+    "d6": "Pirc Defence",
+    "g5": "Borg Defence",
+    "b6": "Owen Defence",
+    "Nc6": "Nimzowitsch Defence",
+    "Nf6": "Alekhine Defence",
+    "a6": "St. George Defence",
+    "h6": "The little h-pawn",
+    "f6": "Barnes Defence",
+    "f5": "Duras Gambit",
+    "a5": "Pawn at the edge",
+    "g6": "Modern Defence"
+   },
+   "tips": {
+    "d5": "Take on d5 and attack the queen with Nc3. See the Scandinavian tab.",
+    "d6": "Play d4, then Nc3, Be3, Qd2 and castle long. See the Pirc tab.",
+    "g5": "Play d4. If the f-pawn moves too, look for Qh5 mate.",
+    "b6": "Play d4 and Bd3, and let Black take on g2 if Black dares.",
+    "Nc6": "Play Nf3. After ...e5 it is your Ruy Lopez, otherwise push d4.",
+    "Nf6": "Push e5, then d4. Chase the knight and take the centre.",
+    "a6": "Play d4, Nf3 and Bd3 and castle.",
+    "h6": "Play d4, Nf3 and Bd3. Black has lost a move.",
+    "f6": "Play d4 and wait for the check on h5.",
+    "f5": "Take the pawn and look at the check on h5.",
+    "a5": "Play d4, Nf3 and Bd3. Black has lost a move.",
+    "g6": "The Pirc setup: d4, Nc3, Be3, Qd2 and castle long."
+   }
+  },
+  "scandi": {
+   "title": "Scandinavian",
+   "move": "2.exd5",
+   "choice": null,
+   "map": "e4 d5 exd5",
+   "names": {
+    "Qxd5": "Main line",
+    "Nf6": "Modern Variation",
+    "c6": "The c-pawn gambit",
+    "e6": "The e-pawn gambit",
+    "e5": "The pawn that runs past",
+    "Bf5": "The bishop first",
+    "Bg4": "The hanging bishop"
+   },
+   "tips": {
+    "Qxd5": "Attack the queen with Nc3, then play d4 and Nf3.",
+    "Nf6": "Play d4 and let Black have the pawn. Then chase the knight with c4.",
+    "c6": "Take the pawn, then Nf3 and castle quickly.",
+    "e6": "Take the pawn, then Nf3, d4 and Be2.",
+    "e5": "Take it in passing. You are a pawn up.",
+    "Bf5": "Check on b5 and keep the pawn.",
+    "Bg4": "Take it: nothing protects the bishop."
+   }
+  },
+  "pirc": {
+   "title": "Pirc and Modern",
+   "move": "2.d4",
+   "choice": null,
+   "map": "e4 d6 d4",
+   "names": {
+    "Nf6": "Pirc Defence",
+    "e5": "The early queen swap",
+    "e6": "The small moves",
+    "Nc6": "The knight in front of the pawns",
+    "g6": "Modern Defence",
+    "c6": "Czech setup",
+    "Nd7": "The knight on d7",
+    "c5": "The c-pawn strike"
+   },
+   "tips": {
+    "Nf6": "Protect e4 with Nc3, then Be3, Qd2, f3 and castle long.",
+    "e5": "Take, swap the queens, and Black's king can never castle.",
+    "e6": "Play Nc3, Nf3 and Bd3, and push e5 when Black's knight stands on f6.",
+    "Nc6": "Play Nf3 and push d5 when Black pins the knight.",
+    "g6": "The same setup: Nc3, Be3, Qd2, f3 and castle long.",
+    "c6": "The same setup: Nc3, Be3, Qd2 and f3.",
+    "Nd7": "Play Nc3, Nf3 and Bc4, then castle.",
+    "c5": "Take on c5, then attack the queen with Be3."
+   }
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 9,
+   "text": "Two pawns in the centre, two pieces out and a safe king, while Black has only moved pawns."
+  },
+  "start-fool": {
+   "show": 5,
+   "text": "Black moves the g-pawn and the f-pawn, and the queen on h5 gives mate on move three."
+  },
+  "start-greco": {
+   "show": 15,
+   "text": "Black takes your pawn and even your queen, and one bishop gives mate."
+  },
+  "start-queen": {
+   "show": 7,
+   "text": "The queen steps onto the line of her own king, and your bishop pins and wins her."
+  },
+  "start-legal": {
+   "show": 11,
+   "text": "You let Black take your queen, and the bishop check wins everything back."
+  },
+  "start-attack": {
+   "show": 33,
+   "text": "The bishop swap, the open h-file and the knight on f4 break the castled king."
+  },
+  "start-chase": {
+   "show": 13,
+   "text": "Your pawns chase both knights until one of them is lost."
+  },
+  "start-greedy": {
+   "show": 19,
+   "text": "The queen takes a pawn and is chased around the board while you develop."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4",
+   "intro": "Everything that is not 1...e5, 1...c5, 1...e6 or 1...c6 is in this course. The idea is always the same: take the centre, develop fast, castle, then attack. Against the Scandinavian you take with 2.exd5; that is the sound alternative to the Tennison Gambit from your other course. First see how it looks when everything goes right."
+  },
+  {
+   "id": "scandi-qd8",
+   "title": "Scandinavian: the queen goes home",
+   "moves": "1.e4 d5 2.exd5 Qxd5 3.Nc3 Qd8",
+   "intro": "The Scandinavian is the most common opening in this course, about one game in ten after 1.e4. Going back to d8 is the most popular retreat. Black wants a solid game, and you use your extra moves: d4, Nf3, and h3 against every pin."
+  },
+  {
+   "id": "scandi-qa5",
+   "title": "Scandinavian: the queen on a5",
+   "moves": "1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5",
+   "intro": "The classical main line and nearly as common as the retreat to d8. The queen looks at your knight on c3. You play d4, Nf3, Bc4 and Bd2, and then the knight on c3 can jump away with an attack on the queen."
+  },
+  {
+   "id": "scandi-checks",
+   "title": "Scandinavian: the queen checks",
+   "moves": "1.e4 d5 2.exd5 Qxd5 3.Nc3 Qe6+",
+   "intro": "One in four players gives a check on e6 or e5. It only helps you: block with Be2, play Nf3 and d4, and castle. The black queen gets attacked again and again."
+  },
+  {
+   "id": "scandi-qd6",
+   "title": "Scandinavian: the queen on d6",
+   "moves": "1.e4 d5 2.exd5 Qxd5 3.Nc3 Qd6",
+   "intro": "A rarer but good square, popular with stronger players. Play d4 and Nf3 and remember the jump Nb5, which attacks the queen and c7."
+  },
+  {
+   "id": "scandi-nf6",
+   "title": "Scandinavian: the knight takes back",
+   "moves": "1.e4 d5 2.exd5 Nf6 3.d4",
+   "intro": "About one Scandinavian in five. Black wants to take on d5 with the knight, so that Black's queen is not chased. Let Black take, build a centre with d4 and c4, and chase the knight."
+  },
+  {
+   "id": "scandi-gambits",
+   "title": "Scandinavian: the gambits",
+   "moves": "1.e4 d5 2.exd5 c6",
+   "intro": "Black sometimes gives a pawn with ...c6, ...e6 or ...e5 to get Black's pieces out faster. Take the pawn, put your own pawn on d4, castle, and swap pieces. You are simply a pawn up."
+  },
+  {
+   "id": "pirc",
+   "title": "Pirc: castle long and attack",
+   "moves": "1.e4 d6 2.d4 Nf6 3.Nc3 g6 4.Be3",
+   "intro": "Black gives you the centre and hides behind the bishop on g7. You always use the same setup: Be3, Qd2, f3, castle long, then Bh6 and the h-pawn. Learn the order, not single moves."
+  },
+  {
+   "id": "pirc-queens",
+   "title": "Pirc without the bishop on g7",
+   "moves": "1.e4 d6 2.d4 e5",
+   "intro": "Against ...d6 followed by ...e5 you swap the queens, and Black's king can never castle. Against ...e6 you develop simply and push e5 as soon as you can."
+  },
+  {
+   "id": "modern",
+   "title": "Modern: the bishop comes first",
+   "moves": "1.e4 g6 2.d4 Bg7 3.Nc3",
+   "intro": "Black plays ...g6 and ...Bg7 before the knight comes out. Most of the time you use your Pirc setup: Be3, Qd2 and long castling. Only when Black closes the centre with ...c5 do you develop quietly."
+  },
+  {
+   "id": "owen",
+   "title": "Owen Defence",
+   "moves": "1.e4 b6 2.d4 Bb7 3.Bd3",
+   "intro": "Black attacks e4 from b7. Protect it with Bd3 and, when needed, Qe2. Then push e5 at the right moment. And do not fear for your g2 pawn: taking it is usually a mistake."
+  },
+  {
+   "id": "nimzo",
+   "title": "Nimzowitsch Defence",
+   "moves": "1.e4 Nc6 2.Nf3",
+   "intro": "Your move 2.Nf3 invites Black to go back to 1...e5 openings, and almost half of the players do so. All other moves let you chase the knight on c6 with your d-pawn or e-pawn."
+  },
+  {
+   "id": "alekhine",
+   "title": "Alekhine Defence",
+   "moves": "1.e4 Nf6 2.e5",
+   "intro": "Black lets their knight be chased and hopes that your pawns go too far. Push e5, play d4 and Nf3, and castle before you chase further. If the knight goes to a bad square, you win it."
+  },
+  {
+   "id": "odd",
+   "title": "The odd first moves",
+   "moves": "1.e4 a6",
+   "intro": "Moves that look strange and usually are. You do not need to know much: take the centre, develop, and look at the line from h5 to e8 whenever the f-pawn has moved."
+  }
+ ]
+}

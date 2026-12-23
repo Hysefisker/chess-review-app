@@ -1,0 +1,259 @@
+{
+ "color": "black",
+ "order": 11,
+ "title": "Caro-Kann",
+ "group": "main",
+ "against": "1.e4 and 2.d4",
+ "share": 25.8,
+ "picture": "e4 c6 d4 d5 e5 Bf5",
+ "start": "1.e4 c6 2.d4",
+ "starts": [
+  "1.e4 c6 2.d4",
+  "1.d4 c6 2.e4",
+  "1.d4 d5 2.e4 c6"
+ ],
+ "about": "Pawns to c6 and d5, the bishop out to f5, then ...e6. Solid, and the plan stays the same.",
+ "intro": [
+  "The Caro-Kann is 1.e4 c6, followed by 2...d5. You attack the e4 pawn with a pawn that is well supported, and unlike in the French your bishop on c8 gets out before you close the door with ...e6.",
+  "Why this one: at your level White scores 50% against it, compared with 53% against 1...e5, and against 1...e5 White picks from many more openings with traps. Here the same setup works nearly every time.",
+  "White has three main ways: push past you (3.e5), swap (3.exd5) or defend (3.Nc3). Learn the basics first, then the Advance, because you will meet it most."
+ ],
+ "plans": {
+  "main": {
+   "move": "1...c6",
+   "choice": null,
+   "names": {
+    "e5": "Advance Variation",
+    "exd5": "Exchange Variation",
+    "Nc3": "Classical Variation",
+    "Nd2": "Modern move order",
+    "f3": "Fantasy Variation",
+    "Bd3": "Bishop protects e4",
+    "Nf3": "Tennison style gambit",
+    "c4": "Gambit with the c-pawn",
+    "Be3": "Gambit with Be3",
+    "Qf3": "Early queen"
+   },
+   "tips": {
+    "e5": "Bishop to f5 first, then ...e6 and ...c5.",
+    "exd5": "Take back with the c-pawn, then ...Nc6 and the bishop to g4.",
+    "Nc3": "Take on e4, then bishop to f5.",
+    "Nd2": "Take on e4, then bishop to f5: the same as after Nc3.",
+    "f3": "Take on e4 and play ...e5 at once.",
+    "Bd3": "Take on e4 and attack the bishop with ...Nf6.",
+    "Nf3": "Take on e4; the knight has to move and you keep the pawn or give it back for a good game.",
+    "c4": "Take on e4 and protect the pawn with ...Nf6.",
+    "Be3": "Take on e4 and protect the pawn with ...Nf6.",
+    "Qf3": "Take on e4, then attack the queen with ...Nf6."
+   },
+   "title": "The Caro-Kann",
+   "map": "e4 c6 d4 d5"
+  },
+  "advance": {
+   "move": "3...Bf5",
+   "choice": null,
+   "names": {
+    "Nf3": "Main line",
+    "Bd3": "Bishop trade",
+    "f4": "The big wall",
+    "Nc3": "Knight storm setup",
+    "c3": "Solid support",
+    "h4": "Tal Variation",
+    "g4": "Bayonet Attack",
+    "c4": "Early c-pawn strike",
+    "h3": "Slow storm",
+    "Bf4": "London style",
+    "Ne2": "Knight to g3",
+    "Be3": "Early bishop",
+    "Qf3": "Early queen"
+   },
+   "tips": {
+    "Nf3": "Play ...e6, then ...c5 against d4.",
+    "Bd3": "Take on d3, then ...e6 and ...c5.",
+    "f4": "Play ...e6 and ...c5; the king's knight goes to h6 and f5.",
+    "Nc3": "Play ...e6; after g4 the bishop goes to g6.",
+    "c3": "Play ...e6 and ...c5 as always.",
+    "h4": "Play ...h5 at once, never ...e6.",
+    "g4": "Bishop back to g6, and answer h4 with ...h5.",
+    "c4": "Play ...e6, then the bishop goes to b4.",
+    "h3": "Play ...e6 and ...c5; answer g4 with ...Bg6 and ...h5.",
+    "Bf4": "Play ...e6, then ...Qb6 against b2.",
+    "Ne2": "Play ...e6; after Ng3 go to g6 and answer h4 with ...h5.",
+    "Be3": "Play ...e6, then ...Qb6 before ...c5.",
+    "Qf3": "Take the free pawn on c2."
+   },
+   "title": "Advance",
+   "map": "e4 c6 d4 d5 e5 Bf5"
+  },
+  "exchange": {
+   "move": "3...cxd5",
+   "choice": null,
+   "names": {
+    "Nf3": "Quiet Exchange",
+    "Nc3": "Two Knights setup",
+    "Bd3": "Classic Exchange",
+    "c4": "Panov Attack",
+    "c3": "Early triangle",
+    "Bb5": "Early check",
+    "Bf4": "Early London bishop",
+    "h3": "Waiting move",
+    "f4": "Big f-pawn"
+   },
+   "tips": {
+    "Nf3": "Play ...Nc6, then the bishop to g4 and ...e6.",
+    "Nc3": "Play ...Nc6. The bishop goes to g4 after Nf3, otherwise to f5.",
+    "Bd3": "Play ...Nc6 and ...Nf6, then the bishop to g4. After h3 on move six, strike with ...e5.",
+    "c4": "Play ...Nf6 and ...Nc6, then the bishop to g4.",
+    "c3": "Play ...Nc6 and bring the bishop out before ...e6.",
+    "Bb5": "Block with ...Nc6 and take back on c6 with the b-pawn.",
+    "Bf4": "Play ...Nc6, then the bishop to f5 or g4 and offer a trade with ...Bd6.",
+    "h3": "g4 is taken away, so play ...Nc6 and put the bishop on f5.",
+    "f4": "Play your usual setup and put a knight on e4."
+   },
+   "title": "Exchange",
+   "map": "e4 c6 d4 d5 exd5 cxd5"
+  },
+  "classical": {
+   "move": "4...Bf5",
+   "choice": null,
+   "names": {
+    "Ng3": "Classical main line",
+    "Ng5": "The jump to g5",
+    "Bd3": "The d4 gift",
+    "f3": "The propped-up knight",
+    "Nc3": "The knight walks back",
+    "Qd3": "Queen behind the knight",
+    "Nc5": "The raid on b7",
+    "Qf3": "Queen attacks the bishop",
+    "Qe2": "Smothered mate trap"
+   },
+   "tips": {
+    "Ng3": "Bishop to g6, and answer h4 with ...h6.",
+    "Ng5": "Chase it with ...h6. If it takes on f7, you win a piece.",
+    "Bd3": "Take the pawn on d4 with the queen and go back to d8.",
+    "f3": "Protect the bishop with ...e6 and develop.",
+    "Nc3": "Develop with ...Nf6 and ...e6.",
+    "Qd3": "Play ...e6 to protect the bishop.",
+    "Nc5": "Chase the knight with ...b6.",
+    "Qf3": "Play ...e6 to protect the bishop.",
+    "Qe2": "Take on d4 with the queen. Never play ...Nd7 here: it is mate on d6."
+   },
+   "title": "Classical",
+   "map": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5"
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 18,
+   "text": "The whole plan in one picture: bishop outside, pawns on light squares, and everything looks at d4."
+  },
+  "start-model": {
+   "show": 24,
+   "text": "Bishops traded, d4 gone, and all your pieces are active after quite normal moves by White."
+  },
+  "start-check": {
+   "show": 14,
+   "text": "White took one pawn too many: check, fork, and your queen wins the rook in the corner."
+  },
+  "start-g4": {
+   "show": 12,
+   "text": "A queen check in the middle of the bishop hunt, and the rook on h1 is attacked too."
+  },
+  "start-b2": {
+   "show": 14,
+   "text": "White's bishop left c1 too early, and your queen collects pawns on the queenside."
+  },
+  "start-knight-gift": {
+   "show": 10,
+   "text": "Your little move ...e6 opened the line for the queen, and the knight on h4 is free."
+  },
+  "start-exchange-gift": {
+   "show": 16,
+   "text": "First you win the pawn on d4, then White's greedy queen."
+  },
+  "start-fork": {
+   "show": 20,
+   "text": "Queen to b6, knight to b4, knight to c2: the rook in the corner is lost."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 c6 2.d4 d5",
+   "intro": "First see what you are building, then the games where everything goes right, with the tricks that really win at your level. If you only have ten minutes, play these."
+  },
+  {
+   "id": "adv-swap",
+   "title": "The bishop trade: 4.Bd3",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.Bd3 Bxd3",
+   "intro": "About one Advance game in three gets here, also by 4.Nf3 e6 5.Bd3. White trades the bishops, and that solves your only opening problem. Then: ...e6, ...c5, ...Nc6, take on d4, knight to e7 and f5."
+  },
+  {
+   "id": "adv-knight",
+   "title": "The natural knight: 4.Nf3",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6",
+   "intro": "The most common fourth move, one game in three. Play ...e6 and nearly always ...c5. Two exceptions to remember: if White's bishop leaves c1 early, first ...Qb6, and against c4 give the check on b4."
+  },
+  {
+   "id": "adv-f4",
+   "title": "The big wall: 4.f4",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.f4 e6",
+   "intro": "White takes even more space with the f-pawn. No pieces are out and the light squares are weak. Hit d4 with ...c5, and send your knight by way of h6 to f5 or g4."
+  },
+  {
+   "id": "adv-nc3",
+   "title": "The knight on c3: 4.Nc3",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nc3 e6",
+   "intro": "The knight blocks White's c-pawn, so d4 is hard to support. But watch out for the storm with g4 and h4: bishop to g6, and answer h4 with ...h5."
+  },
+  {
+   "id": "adv-hunt",
+   "title": "The bishop hunt: 4.h4, 4.g4, 4.h3",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 Bf5",
+   "intro": "White tries to trap your bishop with pawns. Here you have to know something: after 4.h4 always play ...h5 and never ...e6. After 4.g4 go back to g6."
+  },
+  {
+   "id": "adv-quiet",
+   "title": "Quiet and rare moves: 4.c3, 4.c4 and others",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 Bf5",
+   "intro": "White supports d4 first, attacks d5 or just develops. You need no new plan: ...e6, ...c5 and ...Qb6. Only against c4 the bishop goes to b4."
+  },
+  {
+   "id": "exchange",
+   "title": "The Exchange: 3.exd5",
+   "moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5",
+   "intro": "More than one game in four goes this way. White trades and develops quietly. Your setup: ...Nc6, ...Nf6, the bishop to g4 when a knight stands on f3 (otherwise to f5), then ...e6, ...Bd6 and castle."
+  },
+  {
+   "id": "classical",
+   "title": "The Classical: 3.Nc3 and 3.Nd2",
+   "moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5",
+   "intro": "Almost one game in four. You take on e4 and bring your bishop to f5 with an attack on the knight. Remember two things: answer h4 with ...h6, and watch out for a knight jump to d6 when White's queen is on e2."
+  },
+  {
+   "id": "panov",
+   "title": "The Panov Attack: 4.c4",
+   "moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4",
+   "intro": "The sharpest line after the exchange. White attacks d5 and gets open lines, but often also a lone pawn on d4. You play ...Nf6, ...Nc6 and ...Bg4 and put pressure on that pawn."
+  },
+  {
+   "id": "fantasy",
+   "title": "The Fantasy: 3.f3",
+   "moves": "1.e4 c6 2.d4 d5 3.f3 dxe4 4.fxe4 e5",
+   "intro": "Rare, but dangerous if you don't know it. White wants a big centre and weakens the king for it. Take on e4 and play ...e5 at once: if White takes that pawn, a queen check on h4 decides the game."
+  },
+  {
+   "id": "gambit",
+   "title": "White does not take back on e4",
+   "moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.f3",
+   "intro": "Some players offer a pawn with f3 or Bc4 to attack quickly. Take the pawn, develop with ...Nf6, bring the bishop out and play ...e6. White then has to prove that the attack is worth a pawn."
+  },
+  {
+   "id": "odd",
+   "title": "Other third moves",
+   "moves": "1.e4 c6 2.d4 d5",
+   "intro": "Moves like 3.Bd3, 3.Nf3 or 3.c4 protect e4 badly or not at all. The answer is the same every time: take on e4, attack or protect with ...Nf6 and bring the bishop out."
+  }
+ ]
+}

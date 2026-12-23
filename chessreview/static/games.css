@@ -1,0 +1,37 @@
+/* Games: one card per game, with the moment it turned. */
+.get form { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+.get form > label { display: grid; gap: 6px; font-size: 14px; font-weight: 600; color: var(--soft); }
+.get p { margin-top: 14px; }
+.get .filebtn { font-size: 14px; }
+.empty { max-width: 640px; } .empty p { margin: 8px 0 18px; }
+#todo-btns { flex: none; }
+.get, #todo, #msg { margin-bottom: 18px; }
+#filters { margin-bottom: 18px; }
+#todo { padding: 14px 20px; }
+.day { font-size: 16px; color: var(--soft); margin: 22px 0 10px; }
+.game { display: grid; grid-template-columns: 126px 150px minmax(0, 1fr) minmax(200px, 380px) auto; gap: 22px; align-items: center;
+  padding: 12px 20px 12px 12px; margin-bottom: 12px; text-decoration: none; }
+a.game:hover { outline: 2px solid var(--line); }
+.game .res { font-size: 20px; font-weight: 650; }
+.game .meta { min-width: 0; font-size: 14px; color: var(--soft); }
+.game .meta > * { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.game h3 { margin-bottom: 4px; }
+.game .story p { color: var(--soft); }
+.game .story .small { margin-top: 4px; }
+.game .prog { height: 8px; border-radius: 4px; background: var(--card2); overflow: hidden; }
+.game .prog i { display: block; height: 100%; background: var(--accent); }
+#more { display: block; margin: 18px auto 0; }
+@media (max-width: 1240px) {
+  .game { grid-template-columns: 126px 130px minmax(0, 1fr) auto; }
+  .game .rib { display: none; }
+}
+@media (max-width: 760px) {
+  .game { grid-template-columns: 104px minmax(0, 1fr); gap: 10px 14px; padding: 12px; --size: 104px; align-items: start; }
+  .game .story { grid-column: 1 / -1; }
+  .game .rib { display: block; grid-column: 1 / -1; }
+  #todo { flex-direction: column; align-items: stretch; }
+  .game .go { display: none; }
+  .game .go:is(button) { display: inline-flex; grid-column: 1 / -1; }
+  #filters { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px 16px; padding: 0 16px; scrollbar-width: none; }
+  .get form > *, .get input, .get select { width: 100%; }
+}

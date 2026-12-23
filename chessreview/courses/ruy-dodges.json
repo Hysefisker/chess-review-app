@@ -1,0 +1,241 @@
+{
+ "order": 2,
+ "title": "When Black dodges the Ruy Lopez",
+ "color": "white",
+ "group": "main",
+ "against": "1...e5, not 2...Nc6",
+ "share": 16.5,
+ "picture": "e4 e5 Nf3 d6",
+ "starts": [
+  "1.e4 e5 2.Nf3 d6",
+  "1.e4 e5 2.Nf3 Nf6",
+  "1.e4 e5 2.Nf3 Bc5",
+  "1.e4 e5 2.Nf3 Qf6",
+  "1.e4 e5 2.Nf3 d5",
+  "1.e4 e5 2.Nf3 f6",
+  "1.e4 e5 2.Nf3 f5",
+  "1.e4 e5 2.Nf3 Bd6",
+  "1.e4 e5 2.Nf3 Qe7",
+  "1.e4 e5 2.Nf3 h6",
+  "1.e4 e5 2.Nf3 Bb4",
+  "1.e4 e5 2.Nf3 c5",
+  "1.e4 e5 2.Nf3 c6",
+  "1.e4 e5 2.Nf3 a6",
+  "1.e4 e5 2.Nf3 g6",
+  "1.e4 e5 2.Nf3 Be7",
+  "1.e4 e5 2.Nf3 b6",
+  "1.e4 e5 2.Nf3 Nh6",
+  "1.e4 e5 2.Nf3 Ne7",
+  "1.e4 e5 2.Nf3 g5",
+  "1.e4 e5 2.Nf3 a5",
+  "1.e4 e5 2.Nf3 h5",
+  "1.e4 e5 2.Nf3 Na6",
+  "1.e4 e5 2.Nf3 b5",
+  "1.e4 e5 2.Nf3 Qg5",
+  "1.e4 e5 2.Nf3 Qh4"
+ ],
+ "start": "1.e4 e5 2.Nf3",
+ "about": "Philidor, Petrov, Stafford and the odd second moves. Many of them lose material by force.",
+ "intro": [
+  "After 1.e4 e5 2.Nf3 a third of your opponents don't play 2...Nc6, so you never get the Ruy Lopez. This part has an answer to each of those moves.",
+  "Two rules cover most of it: take the centre with d4, and take on e5 when that is safe. Some of these lines are traps set for you, such as the Stafford Gambit, so learn what not to touch."
+ ],
+ "plans": {
+  "main": {
+   "title": "Second move",
+   "move": "2.Nf3",
+   "choice": null,
+   "map": "e4 e5 Nf3",
+   "names": {
+    "d6": "Philidor Defence",
+    "Nf6": "Petrov Defence",
+    "Bc5": "Busch-Gass Gambit",
+    "Qf6": "Greco Defence",
+    "d5": "Elephant Gambit",
+    "f6": "Damiano Defence",
+    "f5": "Latvian Gambit",
+    "Bd6": "Bishop on d6",
+    "Qe7": "Queen on e7",
+    "c6": "Small pawn move"
+   },
+   "tips": {
+    "d6": "Attack e5 again with 3.d4.",
+    "Nf6": "Take on e5, and go back when the d-pawn attacks you.",
+    "Bc5": "Take the free pawn on e5; answer the tricks with d4.",
+    "Qf6": "Play 3.Nc3 and jump to d5.",
+    "d5": "Take with the pawn, and pin the e-pawn with Qe2.",
+    "f6": "Take on e5 anyway; Qh5+ wins if Black takes back.",
+    "f5": "Take on e5 and look for Qh5+.",
+    "Bd6": "Attack e5 again with 3.d4.",
+    "Qe7": "Play 3.Nc3, then Bc4 and castle.",
+    "c6": "Take on e5 and go back when you are attacked."
+   }
+  },
+  "philidor": {
+   "title": "Philidor",
+   "move": "3.d4",
+   "choice": null,
+   "map": "e4 e5 Nf3 d6 d4",
+   "names": {
+    "exd4": "Exchange Variation",
+    "Bg4": "The pin (Opera Game)",
+    "Nc6": "Into the Steinitz Ruy Lopez",
+    "f6": "The f-pawn wall",
+    "Nf6": "Nimzowitsch Variation",
+    "Nd7": "Hanham Variation",
+    "Qe7": "Queen on e7",
+    "f5": "Philidor Countergambit"
+   },
+   "tips": {
+    "exd4": "Take back with the knight, then Nc3, Bf4, Qd2 and castle queenside.",
+    "Bg4": "Take on e5, then Bc4 and Qb3.",
+    "Nc6": "Pin the knight with Bb5.",
+    "f6": "Play Bc4 and look at f7.",
+    "Nf6": "Protect e4 with Nc3.",
+    "Nd7": "Play Bc4 and watch for tricks on f7.",
+    "Qe7": "Develop with Nc3 and Bc4.",
+    "f5": "Play Bc4, and if Black takes on e4, take on e5."
+   }
+  },
+  "petrov": {
+   "title": "Petrov",
+   "move": "3.Nxe5",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nf6 Nxe5",
+   "names": {
+    "Nc6": "Stafford Gambit",
+    "Nxe4": "The copycat",
+    "d6": "Main line",
+    "Qe7": "Queen on e7",
+    "Bc5": "Bishop on c5"
+   },
+   "tips": {
+    "Nc6": "Swap on c6, then d3, Be2, c3 and d4.",
+    "Nxe4": "Pin the knight with 4.Qe2.",
+    "d6": "Go back to f3, then Nc3 and castle queenside.",
+    "Qe7": "Go back to f3 and play Be2 next.",
+    "Bc5": "Block the bishop with 4.d4."
+   }
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 15,
+   "text": "You have your dream setup: all pieces out, kings on opposite sides, and pawns ready to run."
+  },
+  "start-opera": {
+   "show": 33,
+   "text": "Morphy gives Black's queen and mates with a rook and a bishop."
+  },
+  "start-copycat": {
+   "show": 9,
+   "text": "The knight on c6 gives a discovered check and attacks the queen on d8."
+  },
+  "start-damiano": {
+   "show": 21,
+   "text": "The black king has walked to the edge, and the queen mates on f7."
+  },
+  "start-queen": {
+   "show": 15,
+   "text": "The knight on c7 forks the king and the queen."
+  },
+  "start-kingwalk": {
+   "show": 17,
+   "text": "The king has walked from e8 to a4, and the b-pawn mates."
+  },
+  "start-f7": {
+   "show": 13,
+   "text": "After the sacrifice on f7 the knight takes on e5 with check, and Black loses material whatever Black does."
+  },
+  "start-legal": {
+   "show": 13,
+   "text": "White gave the queen and mates with three small pieces."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 e5 2.Nf3",
+   "intro": "The first chapter shows what goes right for you: famous mates and won queens. Look at the first line, then drill the others until the patterns feel familiar."
+  },
+  {
+   "id": "philidor-takes",
+   "title": "Philidor: Black takes on d4",
+   "moves": "1.e4 e5 2.Nf3 d6 3.d4 exd4",
+   "intro": "2...d6 is the most common reply after 2...Nc6, about one game in six. Half of the time Black then takes on d4. Your plan is almost always the same: Nc3, Bf4, Qd2, castle queenside and push the g-pawn."
+  },
+  {
+   "id": "philidor-pin",
+   "title": "Philidor: Black pins the knight",
+   "moves": "1.e4 e5 2.Nf3 d6 3.d4 Bg4",
+   "intro": "The pin comes in about one of five games after 3.d4. It is a mistake: take on e5 and Black must give up their bishop. Then you attack f7 and b7 together, as Morphy did."
+  },
+  {
+   "id": "philidor-other",
+   "title": "Philidor: everything else",
+   "moves": "1.e4 e5 2.Nf3 d6 3.d4",
+   "intro": "Black protects e5 with a knight, the f-pawn or the queen, or attacks e4. Against the knight on c6 you play Bb5, in most other cases Nc3 or Bc4 with an eye on f7."
+  },
+  {
+   "id": "petrov-stafford",
+   "title": "Petrov: the Stafford Gambit",
+   "moves": "1.e4 e5 2.Nf3 Nf6 3.Nxe5 Nc6",
+   "intro": "The most popular third move against you in the Petrov, and full of traps. Black gives a pawn for an attack on f2. Learn the four quiet moves d3, Be2, c3 and d4, and the gambit simply loses a pawn."
+  },
+  {
+   "id": "petrov-copycat",
+   "title": "Petrov: the copycat",
+   "moves": "1.e4 e5 2.Nf3 Nf6 3.Nxe5 Nxe4",
+   "intro": "One in five Petrov players takes back at once. The queen goes to e2, and Black loses their queen, a piece or at least a pawn."
+  },
+  {
+   "id": "petrov-main",
+   "title": "Petrov: the correct way",
+   "moves": "1.e4 e5 2.Nf3 Nf6 3.Nxe5 d6 4.Nf3",
+   "intro": "Black chases your knight first and then takes on e4. That is good for Black. You swap knights with 5.Nc3 and castle queenside, the same setup as in the Philidor."
+  },
+  {
+   "id": "petrov-other",
+   "title": "Petrov: queen and bishop moves",
+   "moves": "1.e4 e5 2.Nf3 Nf6 3.Nxe5",
+   "intro": "Black attacks your knight with the queen or aims Black's bishop at f2. Step back against the queen, play d4 against the bishop."
+  },
+  {
+   "id": "bc5",
+   "title": "The bishop on c5",
+   "moves": "1.e4 e5 2.Nf3 Bc5 3.Nxe5",
+   "intro": "Black leaves the pawn on e5 free and hopes for tricks against f2. Take the pawn. The move d4 answers almost every trick, because it blocks the bishop and attacks it."
+  },
+  {
+   "id": "qf6",
+   "title": "The queen on f6",
+   "moves": "1.e4 e5 2.Nf3 Qf6 3.Nc3",
+   "intro": "The queen protects e5 but takes the best square of the knight. Play Nc3 and look at d5. After that you open the centre with d4."
+  },
+  {
+   "id": "elephant",
+   "title": "The Elephant Gambit",
+   "moves": "1.e4 e5 2.Nf3 d5 3.exd5",
+   "intro": "Black offers a pawn in the centre. Take it with the pawn. If Black pushes their e-pawn, pin it with your queen on e2 and win it."
+  },
+  {
+   "id": "damiano",
+   "title": "The Damiano Defence",
+   "moves": "1.e4 e5 2.Nf3 f6 3.Nxe5",
+   "intro": "Protecting e5 with the f-pawn is a known mistake. Take on e5 with the knight all the same: if Black takes back, the check on h5 wins."
+  },
+  {
+   "id": "latvian",
+   "title": "The Latvian Gambit",
+   "moves": "1.e4 e5 2.Nf3 f5 3.Nxe5",
+   "intro": "Black attacks e4 and opens their own king. Take on e5 and always look for the check on h5. If it does not work, aim at f7 or play in the centre."
+  },
+  {
+   "id": "quiet",
+   "title": "Rare second moves",
+   "moves": "1.e4 e5 2.Nf3",
+   "intro": "The bishop to d6, the queen to e7 and small pawn moves. The rules help you here: take e5 if it is free, play d4 or Nc3 if it is protected."
+  }
+ ]
+}

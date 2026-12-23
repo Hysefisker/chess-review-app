@@ -1,0 +1,251 @@
+{
+ "color": "black",
+ "order": 15,
+ "title": "English, Réti and the rest",
+ "group": "main",
+ "against": "any other first move",
+ "share": 12.4,
+ "picture": "c4",
+ "start": "1.Nf3 d5",
+ "starts": [
+  "1.Nf3",
+  "1.c4",
+  "1.e3",
+  "1.g3",
+  "1.b3",
+  "1.f4",
+  "1.d3",
+  "1.b4",
+  "1.Nc3",
+  "1.g4",
+  "1.c3",
+  "1.h4",
+  "1.a3",
+  "1.a4",
+  "1.h3",
+  "1.f3",
+  "1.Nh3",
+  "1.Na3"
+ ],
+ "about": "1...d5 against nearly everything, and ...c6 first against 1.c4. The same setup again.",
+ "intro": [
+  "About one opponent in eight starts with something other than 1.e4 or 1.d4. You don't need a new opening for that: take the centre with 1...d5, bring the bishop out, play ...e6 and castle.",
+  "Against 1.c4 you play 1...c6 first, so that you can take back on d5 with a pawn. Many games then turn into your Caro-Kann or your Slav."
+ ],
+ "plans": {
+  "main": {
+   "move": "1...d5",
+   "choice": null,
+   "names": {
+    "d4": "Queen's Pawn",
+    "g3": "King's Indian Attack",
+    "e4": "Tennison Gambit",
+    "c4": "Reti Opening",
+    "e3": "Quiet system",
+    "d3": "Reversed Philidor",
+    "Nc3": "Two Knights",
+    "b3": "Larsen setup",
+    "Ne5": "Knight tour"
+   },
+   "tips": {
+    "d4": "Play ...Nf6 and go on in the London course, or in the Slav course after c4 c6.",
+    "g3": "...Nf6, ...Bf5, ...e6, ...h6 and castle.",
+    "e4": "Take the pawn, then ...Nf6 whatever the knight does.",
+    "c4": "Support d5 with ...c6, then ...Nf6 and ...Bf5.",
+    "e3": "Your normal setup, then hit with ...c5.",
+    "d3": "...Nf6 and ...Bf5, and count the attackers when White plays e4.",
+    "Nc3": "...Nf6 stops e4, then ...Bf5.",
+    "b3": "...Nf6 and ...Bf5. If a knight comes to h4, play ...Bg4.",
+    "Ne5": "Do not chase it. Play ...Nf6 and swap it with ...Nbd7."
+   },
+   "title": "1.Nf3",
+   "map": "Nf3 d5"
+  },
+  "english": {
+   "move": "1...c6",
+   "choice": null,
+   "names": {
+    "Nc3": "Main line",
+    "g3": "Fianchetto",
+    "d4": "Slav Defence",
+    "e3": "Careful English",
+    "e4": "Caro-Kann",
+    "d3": "Small centre",
+    "Nf3": "The knight first"
+   },
+   "tips": {
+    "Nc3": "Play ...d5. After the swap bring out both knights before the bishop.",
+    "g3": "Play ...d5 and ...Nf6. If White then puts a knight on c3, kick it with ...d4.",
+    "d4": "Play ...d5 and go on in the Slav course.",
+    "e3": "Play ...d5, then the normal setup.",
+    "e4": "Play ...d5 and go on in the course Caro-Kann without 2.d4.",
+    "d3": "Play ...d5 and later take more with ...e5.",
+    "Nf3": "Play ...d5; after the swap both knights come out before the bishop."
+   },
+   "title": "English",
+   "map": "c4 c6"
+  },
+  "b3": {
+   "move": "1...d5",
+   "choice": null,
+   "names": {
+    "Bb2": "Larsen Attack",
+    "Ba3": "Bishop to the edge"
+   },
+   "tips": {
+    "Bb2": "...Nf6 closes the diagonal, then ...Bf5 and ...e6.",
+    "Ba3": "...Nf6 and ...e6, and swap the bishop."
+   },
+   "title": "1.b3",
+   "map": "b3 d5"
+  },
+  "bird": {
+   "move": "1...d5",
+   "choice": null,
+   "names": {
+    "Nf3": "Classical Bird",
+    "d4": "Stonewall",
+    "e3": "Quiet Bird",
+    "e4": "Bird gambit",
+    "h3": "Wasted move",
+    "g4": "Double push",
+    "d3": "The small centre"
+   },
+   "tips": {
+    "Nf3": "...Nf6 and ...Bf5, then ...e6 and ...c5.",
+    "d4": "...Nf6 and ...Bf5, swap the light bishops, then ...c5.",
+    "e3": "The same setup: ...Nf6, ...Bf5, ...e6.",
+    "e4": "Take the pawn, then ...Nf6.",
+    "h3": "Hit with ...e5. If White takes it, ...Qh4 leads to mate.",
+    "g4": "Play ...e5. If White takes it, ...Qh4 is mate.",
+    "d3": "...Nf6 and ...Bf5 watch the square e4."
+   },
+   "title": "Bird 1.f4",
+   "map": "f4 d5"
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 14,
+   "text": "The whole setup: pawn on d5, bishop outside on f5, pawns on e6 and h6, king castled."
+  },
+  "start-model": {
+   "show": 24,
+   "text": "White takes once too often on d4 and loses a bishop."
+  },
+  "start-english": {
+   "show": 14,
+   "text": "Your pawns take the centre and White's knight is pushed to the side."
+  },
+  "start-tennison": {
+   "show": 16,
+   "text": "The knight on d4 hits two things at once, and White loses a piece."
+  },
+  "start-fool": {
+   "show": 6,
+   "text": "White moved the f-pawn and the g-pawn: mate on h4."
+  },
+  "start-bird": {
+   "show": 8,
+   "text": "White opened the king with f4 and h3: mate on g3."
+  },
+  "start-grob": {
+   "show": 6,
+   "text": "White grabs on d5 and your queen just takes the bishop."
+  },
+  "start-queen": {
+   "show": 8,
+   "text": "White's queen came out too soon: your moves attack queen and bishop together."
+  },
+  "start-b4": {
+   "show": 10,
+   "text": "The move ...e6 opened your bishop, and the pawn on b4 falls with check."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.Nf3 d5 / 1.c4 c6",
+   "intro": "One rule for all these first moves: 1...d5, the bishop out to f5, then ...e6, ...h6 and castle. Against 1.c4 you start with ...c6. First the picture, then games where everything goes right."
+  },
+  {
+   "id": "nf3",
+   "title": "1.Nf3: the quiet lines",
+   "moves": "1.Nf3 d5",
+   "intro": "The most common of the other first moves. White often plays g3 and a bishop on g2, or just small moves. You build your setup and then hit with ...c5, or play ...c6 if White has a pawn on c4."
+  },
+  {
+   "id": "tennison",
+   "title": "The Tennison Gambit",
+   "moves": "1.Nf3 d5 2.e4",
+   "intro": "About one in eight games after 1.Nf3 d5. You know it as White, so here you see it from the other side: take the pawn, play ...Nf6 against every knight move, and never play ...h6 before ...Nc6 when White's bishop stands on d3."
+  },
+  {
+   "id": "reti",
+   "title": "The Reti",
+   "moves": "1.Nf3 d5 2.c4 c6",
+   "intro": "White attacks d5 from the side with the c-pawn. You support it with ...c6, just like against 1.c4, and bring the bishop out to f5."
+  },
+  {
+   "id": "english",
+   "title": "The English Opening",
+   "moves": "1.c4 c6",
+   "intro": "White does not open with a centre pawn. You prepare ...d5 with ...c6. White mostly swaps on d5: then bring out both knights first, and the bishop after that, because White's queen likes to go to b3."
+  },
+  {
+   "id": "e3",
+   "title": "1.e3: the modest start",
+   "moves": "1.e3 d5",
+   "intro": "A favourite of careful players and of those who want to bring the queen out early. White shuts in the bishop on c1. You take the centre and punish early queen moves by developing."
+  },
+  {
+   "id": "g3",
+   "title": "1.g3: the bishop on the long diagonal",
+   "moves": "1.g3 d5",
+   "intro": "White nearly always follows with Bg2 and looks at d5. Guard it with ...Nf6, bring the bishop out, and watch the push e4: if White plays it too early, it loses a pawn."
+  },
+  {
+   "id": "b3",
+   "title": "1.b3: the Larsen Attack",
+   "moves": "1.b3 d5",
+   "intro": "White puts a bishop on b2. With your pawn on d5 and a knight on f6 it has nothing to attack. If White swaps it for your knight, take back with the e-pawn."
+  },
+  {
+   "id": "bird",
+   "title": "1.f4: the Bird Opening",
+   "moves": "1.f4 d5",
+   "intro": "White wants to hold e5 and attack your king. But the f-pawn has opened White's own king. Your bishop on f5 and the pawn on d5 control e4, and ...c5 gives you the queen's side."
+  },
+  {
+   "id": "d3",
+   "title": "1.d3: small steps",
+   "moves": "1.d3 d5",
+   "intro": "White waits. You take the centre and build your setup. If White is very slow, you may take the whole centre with ...e5."
+  },
+  {
+   "id": "b4",
+   "title": "1.b4: the Polish",
+   "moves": "1.b4 d5",
+   "intro": "White gains space on the queen's side, but gives you the centre. When you play ...e6, your bishop hits the pawn on b4. That is easy to forget."
+  },
+  {
+   "id": "nc3",
+   "title": "1.Nc3: the Dunst",
+   "moves": "1.Nc3 d5",
+   "intro": "Most of these games turn into another course after 2.d4 or 2.e4. The rest is quiet, and the knight on c3 stands in the way of its own c-pawn."
+  },
+  {
+   "id": "g4",
+   "title": "1.g4: the Grob",
+   "moves": "1.g4 d5",
+   "intro": "A rare trick opening. Take the pawn on g4 when White offers it. When White protects or pushes it, take the centre with ...e5."
+  },
+  {
+   "id": "rare",
+   "title": "The rarest first moves",
+   "moves": "1.c3, 1.h4, 1.a4, 1.h3, 1.f3, 1.Nh3",
+   "intro": "All of these are played in far less than one game in a hundred. The answer is always 1...d5. Remember two things: rooks that come out early get taken, and when the f-pawn is gone, look at h4."
+  }
+ ]
+}

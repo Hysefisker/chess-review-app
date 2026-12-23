@@ -1,0 +1,202 @@
+{
+ "order": 1,
+ "title": "Ruy Lopez",
+ "color": "white",
+ "group": "main",
+ "against": "1...e5 and 2...Nc6",
+ "share": 30.1,
+ "picture": "e4 e5 Nf3 Nc6 Bb5",
+ "start": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+ "about": "Bishop to b5, castle, then build the centre with c3 and d4. The one opening to learn first.",
+ "intro": [
+  "The Ruy Lopez is 1.e4 e5 2.Nf3 Nc6 3.Bb5. The bishop looks at the knight that defends e5, so Black always has to think about that pawn.",
+  "Your plan is nearly always the same: castle early, put a rook on e1, play c3 and then d4 to take the centre. You rarely win a pawn by force; you get easier moves, and Black has many ways to go wrong.",
+  "Most players at 900 to 1900 don't know the main lines: 3...d6, 3...Nf6 and 3...a6 are played about equally often. Learn the basics first, then the reply you meet most."
+ ],
+ "plans": {
+  "main": {
+   "title": "The Ruy Lopez",
+   "move": "3.Bb5",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nc6 Bb5",
+   "names": {
+    "d6": "Steinitz Defence",
+    "Nf6": "Berlin Defence",
+    "a6": "Morphy Defence",
+    "Bc5": "Classical Defence",
+    "Nge7": "Cozio Defence",
+    "Nd4": "Bird's Defence",
+    "Qf6": "The early queen",
+    "Bd6": "The blocked d-pawn",
+    "f6": "The pawn on f6",
+    "f5": "Schliemann Gambit",
+    "h6": "The careful rook pawn",
+    "g6": "The bishop on the long diagonal",
+    "d5": "The early d-pawn"
+   },
+   "tips": {
+    "d6": "Strike with 4.d4 while the knight on c6 is pinned.",
+    "Nf6": "Castle, and answer ...Nxe4 with Re1.",
+    "a6": "Go back with 4.Ba4, then castle.",
+    "Bc5": "Play 4.c3 and then d4 against the bishop.",
+    "Nge7": "Castle, then open the centre with d4.",
+    "Nd4": "Take the knight, castle, bishop to c4.",
+    "Qf6": "Castle, then c3 and d4.",
+    "Bd6": "Castle, then d4: watch for the fork on e5.",
+    "f6": "Castle, then c3 and d4: the king on e8 is weak.",
+    "f5": "Stay calm: 4.d3 and castle.",
+    "h6": "Castle, Re1, and look at the pawn on e5.",
+    "g6": "Castle, then c3 and d4.",
+    "d5": "Take with 4.exd5 and hit the queen with Nc3."
+   }
+  },
+  "a6": {
+   "title": "After 3...a6",
+   "move": "4.Ba4",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4",
+   "names": {
+    "Nf6": "Morphy Defence, main line",
+    "b5": "The early ...b5",
+    "d6": "Modern Steinitz",
+    "Bc5": "The early bishop",
+    "Be7": "The modest bishop",
+    "Nge7": "Cozio setup",
+    "f5": "Delayed Schliemann"
+   },
+   "tips": {
+    "Nf6": "Castle, even though e4 is attacked.",
+    "b5": "Bishop to b3, then castle.",
+    "d6": "Castle first, and only then think about d4.",
+    "Bc5": "Castle, then c3 and d4 to hit the bishop.",
+    "Be7": "Castle, then c3 and d4.",
+    "Nge7": "Castle, then take the centre with d4.",
+    "f5": "Strike in the centre with d4."
+   }
+  },
+  "exchange": {
+   "title": "Exchange Variation",
+   "move": "4.Bxc6",
+   "choice": 6,
+   "map": "e4 e5 Nf3 Nc6 Bb5 a6 Bxc6",
+   "names": {
+    "dxc6": "The main recapture",
+    "bxc6": "The other recapture"
+   },
+   "tips": {
+    "dxc6": "Castle. Do not take on e5 yet.",
+    "bxc6": "Open the centre with d4."
+   }
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 23,
+   "text": "The set-up you are aiming for: king safe, centre supported, both knights near Black's king."
+  },
+  "start-pin": {
+   "show": 11,
+   "text": "The knight on c6 is pinned to the king, and a pawn wins it."
+  },
+  "start-discovered": {
+   "show": 13,
+   "text": "Black takes a pawn and a bishop, and loses the queen to a discovered check."
+  },
+  "start-tarrasch": {
+   "show": 35,
+   "text": "Every Black move looks natural, and still the Tarrasch trap wins material."
+  },
+  "start-nd4-fork": {
+   "show": 17,
+   "text": "A sacrifice on f7 brings the king out, and the queen picks up the loose bishop."
+  },
+  "start-late-a6": {
+   "show": 11,
+   "text": "...a6 one move too late: you take the guard and then the free pawn on e5."
+  },
+  "start-centre-rolls": {
+   "show": 21,
+   "text": "c3, d4 and e5: your centre pawns run over Black's knights."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+   "intro": "First the idea of the opening, then games where everything goes right. These are the tricks that will win you the most games: the pinned knight, the open e-file and the free pawn on e5. Learn these pictures first, the rest is easier afterwards."
+  },
+  {
+   "id": "a6-main",
+   "title": "Morphy Defence: the normal game",
+   "moves": "3...a6 4.Ba4 Nf6 5.O-O",
+   "intro": "Black attacks e4 with the knight and you castle. This is the position you will see most often after 3...a6. Your plan is the same almost every time: d3, c3, Re1, and the knight from b1 to g3."
+  },
+  {
+   "id": "a6-early-b5",
+   "title": "The early ...b5",
+   "moves": "3...a6 4.Ba4 b5 5.Bb3",
+   "intro": "Almost four in ten players push ...b5 at once. Your bishop goes to b3 and looks at f7. Castle, and be ready for tricks: many of Black's natural moves here are mistakes."
+  },
+  {
+   "id": "a6-bc5",
+   "title": "Black's bishop on c5",
+   "moves": "3...a6 4.Ba4 Nf6 5.O-O ...Bc5",
+   "intro": "Very popular at your level, with or without ...b5. The recipe is always c3 and then d4, with an attack on the bishop. You often get a big centre for free."
+  },
+  {
+   "id": "a6-open",
+   "title": "The Open Spanish: Black takes on e4",
+   "moves": "3...a6 4.Ba4 Nf6 5.O-O Nxe4",
+   "intro": "Black takes the pawn you left hanging. You open the centre against the king. The rule: with your bishop on a4 play d4, with your bishop on b3 play Re1."
+  },
+  {
+   "id": "a6-other",
+   "title": "Steinitz and other fourth moves",
+   "moves": "3...a6 4.Ba4 d6, Bc5, Nge7, f5",
+   "intro": "Here Black does not attack e4 on move four, so you have a free hand. Castle, then c3 and d4. Against 4...d6 do not hurry with d4."
+  },
+  {
+   "id": "a6-exchange",
+   "title": "Another way: the Exchange Variation",
+   "moves": "3...a6 4.Bxc6",
+   "intro": "You take on c6 at once and play for a better pawn structure. It is easier to learn, but promises a little less than 4.Ba4. Use it when you want a simpler game."
+  },
+  {
+   "id": "steinitz",
+   "title": "The Steinitz: 3...d6",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 d6 4.d4",
+   "intro": "The move you will meet most often: one game in four. Black protects e5 firmly but gets a narrow position, and the knight on c6 is pinned. You strike at once with d4, then develop with Nc3 and castle."
+  },
+  {
+   "id": "berlin",
+   "title": "The Berlin: 3...Nf6",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nf6 4.O-O",
+   "intro": "One game in five. Black attacks your pawn on e4 and you simply castle. If Black takes the pawn, your rook goes to e1 and the open file does the work. If Black develops, you play c3 and d4."
+  },
+  {
+   "id": "classical",
+   "title": "The Classical: 3...Bc5",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Bc5 4.c3",
+   "intro": "One game in eight. The bishop looks at f2, but it is also a target. Your recipe: c3, then d4 with an attack on the bishop, and d5 if the knight on c6 is stuck."
+  },
+  {
+   "id": "cozio",
+   "title": "The Cozio: 3...Nge7",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nge7 4.O-O",
+   "intro": "Black protects one knight with the other. That is solid, but the bishop on f8 cannot get out. Castle and open the centre with d4, with or without c3 first."
+  },
+  {
+   "id": "bird",
+   "title": "Bird's Defence: 3...Nd4",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 Nd4 4.Nxd4 exd4 5.O-O",
+   "intro": "Black jumps at your bishop. Take the knight, castle and put the bishop on c4. Black has doubled pawns and no piece in play, and f7 is often weak enough for a sacrifice."
+  },
+  {
+   "id": "rare",
+   "title": "Rare third moves",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5: Qf6, Bd6, f6, f5, h6, g6, d5",
+   "intro": "Each of these comes only now and then, but together they are about one game in ten. The plan hardly changes: castle, c3 and d4. Only against 3...f5 do you play d3 first, and against 3...d5 you take the pawn."
+  }
+ ]
+}

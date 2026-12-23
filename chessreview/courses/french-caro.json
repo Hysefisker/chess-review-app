@@ -1,0 +1,183 @@
+{
+ "order": 4,
+ "title": "French and Caro-Kann",
+ "color": "white",
+ "group": "main",
+ "against": "1...e6 or 1...c6",
+ "share": 17.1,
+ "picture": "e4 e6 d4 d5 e5",
+ "starts": [
+  "1.e4 e6",
+  "1.e4 c6"
+ ],
+ "start": "1.e4 e6",
+ "about": "One answer to both: push e5, keep the pawn chain, and play where you have more room.",
+ "intro": [
+  "The French (1...e6) and the Caro-Kann (1...c6) both prepare 2...d5. You take the centre with 2.d4 and then push 3.e5, the Advance Variation. That is why they share a part: it is one idea for two openings.",
+  "Your pawns on d4 and e5 take space from Black's pieces. Black will attack the d4 pawn, so knowing how to defend it is half the opening."
+ ],
+ "plans": {
+  "main": {
+   "title": "French",
+   "move": "3.e5",
+   "choice": null,
+   "map": "e4 e6 d4 d5 e5",
+   "names": {
+    "c5": "The main line",
+    "Nc6": "Knight in front of the c-pawn",
+    "f6": "Attack on e5",
+    "a6": "Waiting move",
+    "Ne7": "The knight's detour",
+    "Bd7": "Trading the bad bishop",
+    "Bb4": "The early check"
+   },
+   "tips": {
+    "c5": "Protect d4 with c3, then Nf3.",
+    "Nc6": "Nf3, then c3 and Bd3. Black can't play ...c5 easily.",
+    "f6": "Bd3! and the queen check on h5 is coming.",
+    "a6": "Nf3, c3 and Bd3. You are a move ahead.",
+    "Ne7": "Nf3. If the knight goes to g6, push the h-pawn.",
+    "Bd7": "Nf3 and c3, and let Black trade the bishop.",
+    "Bb4": "c3. If the bishop goes to a5, play Qg4."
+   }
+  },
+  "nc6": {
+   "title": "French main line",
+   "move": "5.Nf3",
+   "choice": null,
+   "map": "e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3",
+   "names": {
+    "Qb6": "The queen attacks d4",
+    "Bd7": "Bishop first",
+    "cxd4": "The early trade",
+    "Nge7": "Knight to e7",
+    "f6": "Attack on e5"
+   },
+   "tips": {
+    "Qb6": "a3, then b4, or Nc3-a4 if Black has traded on d4.",
+    "Bd7": "Be2 and castle, so your queen keeps protecting d4.",
+    "cxd4": "Take back with the c-pawn. The knight gets c3.",
+    "Nge7": "Bd3, ready to meet ...Nf5 and ...Ng6.",
+    "f6": "Bd3 and castle. Black's king gets weak."
+   }
+  },
+  "caro": {
+   "title": "Caro-Kann",
+   "move": "3.e5",
+   "choice": null,
+   "map": "e4 c6 d4 d5 e5",
+   "names": {
+    "Bf5": "The main line",
+    "c5": "The quick attack",
+    "e6": "The slow French",
+    "f6": "Attack on e5",
+    "g6": "Bishop to g7",
+    "a6": "Waiting move"
+   },
+   "tips": {
+    "Bf5": "Nf3, Be2 and castle.",
+    "c5": "Take the pawn, then Nf3.",
+    "e6": "Nf3 and Bd3. It is the French with an extra move for you.",
+    "f6": "Bd3! and the queen check on h5 is coming.",
+    "g6": "Nf3, Bd3 and castle.",
+    "a6": "Nf3 and develop."
+   }
+  }
+ },
+ "basics": {
+  "start-chain": {
+   "show": 17,
+   "text": "Your pawns on d4 and e5 hold the centre, and the knight jump to a4 chases away Black's queen."
+  },
+  "start-greek": {
+   "show": 17,
+   "text": "Black castles too early, and the bishop sacrifice on h7 breaks the king's cover."
+  },
+  "start-queen-trap": {
+   "show": 19,
+   "text": "Black takes the pawn on d4 twice, and a bishop check wins the queen."
+  },
+  "start-queen-h5": {
+   "show": 9,
+   "text": "Black weakens the king with ...f6, and the queen check on h5 wins a rook."
+  },
+  "start-queen-g4": {
+   "show": 9,
+   "text": "The black bishop has left the king, so the queen on g4 wins the pawns on g7 and h7."
+  },
+  "start-queen-sac": {
+   "show": 15,
+   "text": "You give up the queen for a moment and win her back with a big profit."
+  },
+  "start-greek-caro": {
+   "show": 17,
+   "text": "The same sacrifice on h7, now against the Caro-Kann, ends in mate."
+  },
+  "start-wedge": {
+   "show": 17,
+   "text": "A pawn sacrifice on e6 locks in Black's pieces, and your knight and queen take over g6."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 e6 2.d4 d5 3.e5 and 1.e4 c6 2.d4 d5 3.e5",
+   "intro": "One idea against two defences: push the pawn to e5, take space and keep the pawn on d4 protected. First the idea, then the tricks that win games when everything goes right."
+  },
+  {
+   "id": "fr-main",
+   "title": "French: the queen attacks d4",
+   "moves": "1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6",
+   "intro": "The position you will see most in the French. Black attacks d4 with the pawn, the knight and the queen. You play a3, and then either push b4 or bring the knight by c3 to a4, where it chases the queen away."
+  },
+  {
+   "id": "fr-nc6",
+   "title": "French: Black's other fifth moves",
+   "moves": "1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3",
+   "intro": "Black keeps the queen at home for a moment. A simple rule for your bishop: if Black's bishop stands on d7, go to e2. If it doesn't, go to d3 and aim at h7."
+  },
+  {
+   "id": "fr-fourth",
+   "title": "French: Black's other fourth moves",
+   "moves": "1.e4 e6 2.d4 d5 3.e5 c5 4.c3",
+   "intro": "Black plays something other than the knight to c6. Most of these moves lead back to the main chapters. The push ...c4 is the exception: answer it with b3."
+  },
+  {
+   "id": "fr-third",
+   "title": "French: Black doesn't play ...c5",
+   "moves": "1.e4 e6 2.d4 d5 3.e5",
+   "intro": "About one in four opponents doesn't attack your centre at once. Then you have an easy game: knight f3, c3, bishop d3, castle. Several natural black moves are already mistakes."
+  },
+  {
+   "id": "fr-second",
+   "title": "French: Black doesn't play ...d5",
+   "moves": "1.e4 e6 2.d4",
+   "intro": "After ...e6 many players choose something else on move two. Keep it simple: knight f3, bishop d3, castle. When Black plays ...d5 later, push e5 and you are back in the course."
+  },
+  {
+   "id": "ck-bf5",
+   "title": "Caro-Kann: the bishop comes out",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 Bf5",
+   "intro": "The main line of the Caro-Kann Advance, played by more than half of your opponents. You use the calm system of Nigel Short: knight f3, bishop e2, castle. Then you hunt the bishop or open the centre."
+  },
+  {
+   "id": "ck-c5",
+   "title": "Caro-Kann: the quick attack on d4",
+   "moves": "1.e4 c6 2.d4 d5 3.e5 c5",
+   "intro": "One in three opponents plays this. Black has used two moves for the c-pawn, so you can take it. Develop quickly while Black wins the pawn back."
+  },
+  {
+   "id": "ck-other",
+   "title": "Caro-Kann: Black's other third moves",
+   "moves": "1.e4 c6 2.d4 d5 3.e5",
+   "intro": "Mostly ...e6, which is a French with one move less for Black, and ...f6, which allows the queen check on h5. The bishop goes to d3 in both."
+  },
+  {
+   "id": "ck-second",
+   "title": "Caro-Kann: Black doesn't play ...d5",
+   "moves": "1.e4 c6 2.d4",
+   "intro": "Rare: only about one in sixteen games. You have two pawns in the centre. Develop with knight f3 and bishop d3, and castle."
+  }
+ ]
+}

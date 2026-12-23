@@ -1,0 +1,1580 @@
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-idea"]
+[Line "The setup in one picture"]
+[Drill "no"]
+
+{ Your plan against every quiet first move. Learn this picture: pawn to d5, bishop out to f5, then ...e6, ...h6 and castle. }
+1. Nf3 d5
+{ Your answer to every first move except 1.e4, 1.d4 and 1.c4. The pawn takes a piece of the centre and opens the road for your light bishop. (Against 1.e4 and 1.c4 you start with ...c6, and 1.d4 d5 has its own courses.) }
+2. g3 Nf6 { The knight goes to its best square, guards d5 and stops White from pushing e4 easily. } 3. Bg2
+Bf5
+{ The key moment. The bishop goes out BEFORE you play ...e6. After ...e6 it would sit behind its own pawn. }
+4. O-O e6
+{ Now the door may close: the bishop is already outside. The pawn supports d5 and opens the way for your other bishop. }
+5. d3 h6
+{ A small move with a big job. If a white knight comes to h4 to catch your bishop, it can step back to h7. }
+6. Nbd2 Be7 { The last piece before castling. } 7. Re1 O-O
+{ Your picture is complete: pawns on d5 and e6, bishop on f5, knight on f6, king safe. Next comes a pawn hit in the centre, usually ...c5. If White has a pawn on c4, support d5 with ...c6 instead. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-model"]
+[Line "Everything goes right"]
+
+{ A quiet game where you just follow the setup. White plays slow moves, you hit the centre, and a careless capture loses a bishop. }
+1. Nf3 d5 2. b3 Nf6 3. Bb2 Bf5 4. e3 e6 5. Be2 h6 6. O-O Be7 7. d3 O-O 8. Nbd2 c5
+{ The setup is finished, so you hit the centre. White has no pawn on c4, so your d5 pawn needs no help from ...c6. }
+9. Re1 Nc6 10. h3 d4 { A strong push. The pawn shuts the diagonal of the bishop on b2. } 11. exd4 cxd4 12.
+Nxd4 $2
+{ Greedy. White counts two attackers on d4, but you have two defenders: the knight on c6 and the queen. }
+12... Nxd4 13. Bxd4 Qxd4 { You are a bishop up for a pawn. White took once too often. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-english"]
+[Line "The English that forgot the centre"]
+[Plan "english"]
+
+{ White plays 1.c4 and then slow pawn moves. Your pawns run forward, push the knight to the edge, and you own the middle of the board. }
+1. c4 c6
+{ Against 1.c4 you prepare ...d5 with ...c6. If White takes on d5, a pawn takes back and you still have a pawn in the centre. }
+2. Nc3 d5 { Now White has to decide: swap on d5, protect c4, or let you have the centre. } 3. b3 $6 d4 $1
+{ The knight on c3 has lost its support squares, so kick it. } 4. Na4 e5
+{ Two pawns in the middle, and the white knight stands at the edge. } 5. d3 b5 $1
+{ The knight on a4 is attacked and has only b2 to go to. } 6. cxb5 $6 cxb5 7. Nb2 Nc6
+{ Your centre pawns cannot be moved, and you will simply develop behind them. White's knight on b2 has no good square. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-tennison"]
+[Line "A pawn, and then a knight"]
+
+{ The Tennison Gambit from the other side of the board. Give White one natural move too many and the jump to d4 wins a piece. }
+1. Nf3 d5 2. e4 $6
+{ The Tennison Gambit, which you know as White. White gives a pawn for fast play and tricks against f7. }
+2... dxe4 { Take it. The pawn also hits the knight, so White must spend time. } 3. Ng5 Nf6
+{ Guard the pawn and develop. This move is your answer to every knight move here. } 4. Nc3 Bf5
+{ A second guard for e4, and the bishop is out, just like in all your lines. } 5. Qe2 Nc6 $1
+{ Forget the pawn on e4. The knight wants to jump to d4, where it hits the queen and the pawn on c2. } 6.
+Ngxe4 Nxe4 7. Nxe4 Nd4
+{ The queen is attacked, and so is c2, with a fork of king and rook. The knight on e4 loses its guard as soon as the queen steps away. }
+8. Qd1 $2 Bxe4 { A whole knight. White's queen could not guard e4 and c2 at the same time from d1. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-fool"]
+[Line "The two-move weakness"]
+
+{ The shortest mate in chess, with one more move than usual. If White moves both the f-pawn and the g-pawn, look at h4. }
+1. f3 $6 d5 2. g4 $2 { Two pawn moves that open the diagonal from h4 to White's king. } 2... e5
+{ Takes the centre and opens the queen's road. The threat is ...Qh4, mate. } 3. Nc3 $4 Qh4#
+{ Mate. The king has no square and nothing can stand in between. Remember: f-pawn and g-pawn gone means look at h4. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-bird"]
+[Line "Mate on g3"]
+[Plan "bird"]
+
+{ White starts with the f-pawn and then wastes a move with the h-pawn. Your pawn sacrifice on e5 is really a mating trap. }
+1. f4 d5 2. h3 $2 e5 $1 { White's king is already a little open. You give a pawn to bring the queen out. } 3.
+fxe5 $4 Qh4+ 4. g3 Qxg3# { Mate. The move h3 took away the pawn that normally protects g3. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-grob"]
+[Line "The Grob gives a pawn"]
+
+{ After 1.g4 you take the pawn when it is offered. If White grabs back on d5 with the bishop, White just loses it. }
+1. g4 $6 d5 { You hit g4 with the bishop from c8 and take the centre at the same time. } 2. Bg2 Bxg4 $1
+{ Yes, take it. White hopes for play against d5 and b7, but you can defend everything. } 3. Bxd5 $4
+{ White thinks the pawns are now even. } 3... Qxd5 4. f3 Bh5
+{ You keep both bishops. White attacked queen and bishop with nothing, and you are a piece up. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-queen"]
+[Line "The queen comes out too soon"]
+
+{ Players who hope for the quick mate on f7 also try it after 1.e3. The pawn on d5 stops the bishop, and every white queen move gives you a free move. }
+1. e3 d5 2. Qh5 $6
+{ White dreams of a queen and bishop attack on f7. But your pawn on d5 covers c4, so the bishop cannot join. }
+2... Nf6 { Develop and hit the queen. Never defend first when you can develop with an attack. } 3. Bb5+ $4
+{ A check that forgets the attacked queen. } 3... c6
+{ Blocks the check and attacks the bishop. Now queen AND bishop hang. } 4. Qe2 cxb5 5. Qxb5+ Nc6
+{ You are a piece up for a pawn, and your pieces come out with ease. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-b4"]
+[Line "The pawn that hung with check"]
+
+{ Against 1.b4 your normal move ...e6 does something extra: it opens your bishop's attack on b4. It is easy for White to forget. }
+1. b4 d5 2. Bb2 Nf6 3. Nf3 Bf5 4. d3 e6
+{ The same setup as always. But look at your bishop on f8: it now hits the pawn on b4. } 5. e3 $2 Bxb4+
+{ A clean pawn, and with check. } 6. Nbd2 O-O 7. Be2 h6 8. O-O Be7
+{ Everything is developed, your king is safe, and you have an extra pawn. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-d4"]
+[Line "The door to the queen's pawn courses"]
+
+{ After 1.Nf3 the most common second move is 2.d4. Then you are in the queen's pawn courses, so only the first moves are shown here. }
+1. Nf3 d5 2. d4 Nf6 { You are now in the course "London and other quiet d4 systems". } 3. c4 c6
+{ And with c4 it becomes the Slav: go on with the course "The Slav against the Queen's Gambit". } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-g3-kia"]
+[Line "King's Indian Attack"]
+
+{ White hides behind g3 and d3, then pushes e4 and e5. This setup is played against almost anything. Your bishop on h7 stays safe, and you attack on the other side. }
+1. Nf3 d5 2. g3 Nf6 3. Bg2 Bf5 4. O-O e6 5. d3 h6 6. Nbd2 Be7 7. Re1 O-O 8. e4
+{ The move White has been preparing. The bishop on f5 is attacked. } 8... Bh7
+{ That is why you played ...h6. The bishop is safe here and still looks at e4. } 9. e5 Nfd7
+{ The knight steps back and already looks at the pawn on e5. White will play on the king's side, you on the queen's side. }
+10. Nf1 c5 { Hit from the side. Your plan is ...Nc6 and then ...b5. } 11. h4 Nc6 12. Bf4 b5
+{ You are faster. Your pawns come at c4 and b4 while White still has no real threat. The bishop on h7 helps to guard your king. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-g3-e4"]
+[Line "The patient King's Indian Attack"]
+
+{ White plays e4 but keeps the pawn there. Then you stay solid with ...c6 and take space with the a-pawn. }
+1. Nf3 d5 2. g3 Nf6 3. Bg2 Bf5 4. O-O e6 5. d3 h6 6. Nbd2 Be7 7. Re1 O-O 8. e4 Bh7 9. Qe2 c6
+{ Makes d5 rock solid, so the bishop on g2 looks at a wall. } 10. b3 a5
+{ Takes space on the side where you will play. } 11. a3 Nbd7 12. Bb2 Qc7
+{ All pieces play. White's bishops on b2 and g2 have little to do as long as you keep d5. If White plays e5, step back with ...Ne8. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-g3-c4"]
+[Line "The Reti with an early queen"]
+
+{ White attacks d5 with c4 and b7 with the queen. You have one answer for both: ...c6 and ...Qb6. } 1. Nf3 d5
+2. g3 Nf6 3. Bg2 Bf5 4. O-O e6 5. d3 h6 6. c4 c6 { White's pawn is on c4, so the c-pawn supports d5. } 7. Qb3
+{ Attacks b7, the pawn your bishop left behind. } 7... Qb6 $1
+{ Remember this: ...Qb6 is the answer to Qb3. If White swaps queens, your a-pawn takes back and your rook gets an open road. }
+8. Qxb6 axb6 9. Nc3 Be7 10. b3 O-O
+{ A comfortable ending. The doubled b-pawns are not weak, and your rook on a8 works without moving. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-g3-nh4"]
+[Line "The knight hunts your bishop"]
+
+{ White jumps to h4 before you have played ...h6. The bishop goes to g4, and if White chases it with pawns, there is a nice trick. }
+1. Nf3 d5 2. g3 Nf6 3. Bg2 Bf5 4. O-O e6 5. Nh4 Bg4
+{ The bishop cannot go to h7 yet, so it goes to g4 and looks at the pawn on e2. } 6. h3 Bh5 7. g4 $2
+{ White expects to win the bishop. } 7... Nfd7 $1
+{ The knight steps away and your queen suddenly attacks the knight on h4. If White takes the bishop, you take the knight. }
+8. Nf3 Bg6 { You keep your bishop, and the pawns on h3 and g4 have only weakened White's king. } 9. d3 Be7
+10. Nc3 c5 { Normal play again. You have a good centre, White has a drafty king. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-g3-d4"]
+[Line "Fianchetto and queen's pawn"]
+
+{ White mixes g3 with d4. Nothing changes for you: the same setup, and ...c6 as soon as White plays c4. } 1.
+Nf3 d5 2. g3 Nf6 3. Bg2 Bf5 4. O-O e6 5. d4 Be7
+{ Against d4 you can castle quickly, the move ...h6 can wait. } 6. c4 c6
+{ Keeps the centre closed. The bishop on g2 looks at your pawns on d5 and c6. } 7. Nc3 O-O 8. b3 h6 9. Bb2
+Nbd7 { Everything stands well. Later you can move a knight to e4 or play ...a5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-e3"]
+[Line "The shy start"]
+
+{ White plays small moves and waits. You build the setup without any trouble and then hit first with ...c5. }
+1. Nf3 d5 2. e3 Nf6 { White may still play d4 or c4. Your setup is the same. } 3. Be2 Bf5 4. O-O e6 5. b3 h6
+6. Bb2 Be7 7. d3 O-O 8. Nbd2 c5 9. Ne5 Nfd7
+{ The white knight stands proudly on e5, so offer a swap. Now the bishop on e7 can go to f6 too. } 10. Nxd7
+Nxd7 { You have more space and no problems. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-b3-nh4"]
+[Line "The knight jump that helps you"]
+
+{ White has opened the diagonal with e3 and then jumps to h4. Your bishop goes to g4 and hits the queen. } 1.
+Nf3 d5 2. b3 Nf6 3. Bb2 Bf5 4. e3 e6 5. Nh4 { White wants to swap a knight for your good bishop. } 5... Bg4
+$1 { With the pawn on e3 this square is even better: the queen on d1 is attacked. } 6. Be2 Bxe2 7. Qxe2 Be7
+{ The white knight on h4 stands badly at the edge. Your bishop on e7 looks at it, so every jump of your knight on f6 attacks it. }
+8. Nf3 O-O 9. O-O c5
+{ You traded your problem piece, castled, and got your central pawn move in. An easy game. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-d3"]
+[Line "The Philidor for White"]
+
+{ White plays d3, Nbd2 and then e4. If White forgets to count, the pawn on e4 is simply lost. } 1. Nf3 d5 2.
+d3 Nf6 3. Nbd2 Bf5 4. e4 $2 { It looks protected, but count: your knight, bishop and pawn all hit e4. } 4...
+dxe4 5. dxe4 Bxe4 { A pawn up. White has a little more development for it, so now go back to safety first. }
+6. Be2 Bc6 { The bishop is safe here and looks down the long diagonal. } 7. O-O e6 8. Ne5 Be7 9. Nxc6 Nxc6
+{ You gave the bishop for the knight, but you still have the extra pawn and your king castles next. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-nc3"]
+[Line "The knights come first"]
+
+{ White brings both knights out and blocks the own c-pawn. The harmless choice. (If White now plays d4, you are in the course "London and other quiet d4 systems".) }
+1. Nf3 d5 2. Nc3 Nf6 { Stops White from playing e4. } 3. e3 Bf5 4. d3 e6 5. Be2 h6 6. O-O Be7 7. b3 O-O 8.
+Bb2 c5
+{ White's knight on c3 stands in the way of its own c-pawn, so White has no hit against your centre. Go on with ...Nc6 and think about ...d4, which attacks that knight. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nf3"]
+[Id "nf3-ne5"]
+[Line "The knight on tour"]
+
+{ White moves the knight twice in two moves. Do not chase it with the f-pawn. Develop and swap it. } 1. Nf3
+d5 2. Ne5 $6 Nf6 { Calm. The knight on e5 attacks nothing important as long as f7 is guarded. } 3. d4 Bf5 4.
+Bf4 e6 5. e3 Nbd7 { Now you ask the knight a question. After a swap White has lost a lot of time with it. }
+6. Nxd7 Qxd7 7. Be2 Bd6
+{ The next question goes to the bishop. After ...O-O and ...c5 you have the freer game. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-d3"]
+[Line "The trap that stays shut"]
+
+{ The best known Tennison line, the "ICBM". White gives a second pawn and hopes for a bad ...h6. Develop first, then you are just a pawn up. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ng5 Nf6 4. d3 $6 exd3
+{ You may take this one too. You only have to know what comes next. } 5. Bxd3
+{ White has set the trap. The bishop looks at g6, and your queen is only guarded by the king. } 5... Nc6 $1
+{ This is the whole secret: the knight also guards your queen on d8. Only after this move is ...h6 safe. } 6.
+O-O h6 { Now it is safe to ask the knight. } 7. Nf3 e5 { A pawn up and the centre too. } 8. Re1 Bd6 9. Nc3
+O-O { White's attack is over before it began. You have an extra pawn and a healthy position. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-d3-sac"]
+[Line "The trap falls apart"]
+
+{ White plays the famous sacrifice anyway. Because your knight stands on c6, it does not work and White is left with nothing. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ng5 Nf6 4. d3 $6 exd3 5. Bxd3 Nc6 $1 6. O-O h6 7. Nxf7 $2 Kxf7 8. Bg6+ $4
+{ This is the point of the trap: the king is pulled away from the queen. } 8... Kxg6
+{ Take it without fear. } 9. Qxd8 Nxd8
+{ And here is the difference: the knight takes the queen back. You are two whole pieces up. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-icbm"]
+[Line "The trap you must know"]
+[Drill "no"]
+
+{ This is what happens if you play ...h6 one move too early. Do not play this way! Look at it once and remember it. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ng5 Nf6 4. d3 $6 exd3 5. Bxd3 h6 $4
+{ The natural move, and the losing one. You must play ...Nc6 first. } 6. Nxf7 $1 Kxf7 7. Bg6+ $1
+{ The bishop gives itself up to pull the king away from the queen on d8. } 7... Kxg6 8. Qxd8
+{ White has won the queen for two pieces. With the knight on c6 you would take back here. So: ...Nc6 first, ...h6 second. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-nc3"]
+[Line "Holding the pawn with the bishop"]
+
+{ White attacks e4 with the knight and aims at f7 with the bishop. ...Bf5 and ...e6 answer both, and you stay a pawn up. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ng5 Nf6 4. Nc3 Bf5 5. Bc4 { Now f7 is attacked twice. } 5... e6
+{ Shuts the bishop's line to f7. And your own bishop is already outside. } 6. O-O $6 h6 $1
+{ Now you may ask the knight: White's bishop stands on c4, not on d3, so there is no check on g6. If White takes on f7, you take back and are a piece up. }
+7. Nh3 Nc6 { You still have the extra pawn and your pieces are better. } 8. Re1 $6 Bc5
+{ Aims at f2. The knight on h3 is in danger too, because your bishop on f5 looks at it. } 9. d3 exd3 10. Bxd3
+Bxd3 11. Qxd3 $6 Qxd3 12. cxd3 O-O-O
+{ Queens are off and you are a pawn up. White's pawn on d3 is weak as well, and your rook looks at it. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-qe2"]
+[Line "The jump to d4"]
+
+{ White defends better than in the first chapter and saves the piece. You still win a pawn and get the better ending. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ng5 Nf6 4. Nc3 Bf5 5. Qe2 Nc6 $1 6. Ngxe4 Nxe4 7. Nxe4 Nd4 8. Qd3
+{ The only move that guards both e4 and c2. } 8... Qd5 $1
+{ You attack the knight on e4 once more. If it moves away, your bishop hits the queen on d3. } 9. c3 Bxe4 10.
+Qxd4 Bxg2 { A trick at the end: both queens are attacked, but your bishop takes a pawn on the way. } 11. Qxd5
+Bxd5 { You are a pawn up, and the bishop on d5 is a fine piece. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-bc4"]
+[Line "Everything at f7"]
+
+{ White's calmest way: bishop and knight look at f7, then White collects the pawn on e4. The game is equal, and you have nothing to fear. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ng5 Nf6 4. Bc4 { Threatens to take on f7. } 4... e6
+{ One pawn move and the attack on f7 is over. } 5. Nc3 Nc6
+{ Do not play ...h6 here: the white knight just takes on e4. Developing is worth more than holding the pawn. }
+6. Ngxe4 Nxe4 7. Nxe4 Be7 { White has the pawn back. You get a sound position without weak spots. } 8. O-O
+O-O 9. d3 b6 { Since the bishop from c8 is behind the pawn on e6, it comes out on the other side, to b7. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-bc4-00"]
+[Line "Asking the knight to leave"]
+
+{ White castles and leaves the pawn on e4 alone. Now ...h6 is good, because the king and queen are not in danger. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ng5 Nf6 4. Bc4 e6 5. O-O $6 h6 $1
+{ Here it works: the bishop on c4 cannot reach g6. If White takes on f7 you just take back and are a piece up. }
+6. Nh3 Nc6 { The white knight has gone to the edge and you still have the extra pawn. } 7. Nc3 Bd6 8. Re1 O-O
+{ You are a pawn up. If White takes on e4, answer with ...e5 and your centre and your bishop on c8 come alive. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-ne5-bc4"]
+[Line "The queen fork on d4"]
+
+{ White goes to e5 and aims at f7. After castling, White's knight and bishop are both hanging: ...Qd4 hits them together. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ne5
+{ The other knight move. White threatens nothing yet, but watch the queen's jump to h5. } 3... Nf6
+{ The same move again. It guards e4 and takes the square h5 away from the queen. } 4. Bc4 e6
+{ The bishop's road to f7 is closed. } 5. O-O $4 Qd4 $1
+{ The queen attacks the knight on e5 and the bishop on c4. White cannot save both. } 6. d3 Qxe5 7. dxe4 Bd6
+{ You threaten mate on h2. } 8. g3 O-O { A clear piece up. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-ne5-d4"]
+[Line "The gambit with the knight in the middle"]
+
+{ White opens lines quickly with d4. Take the pawn, swap the knight, and mind one trick on the d-file. } 1.
+Nf3 d5 2. e4 $6 dxe4 3. Ne5 Nf6 4. d4 exd3
+{ You take the pawn in passing, so you now have a real extra pawn. } 5. Bxd3 Nbd7 $1
+{ Good and simple. Do not go to d4 with the queen: the check on b5 would then win it, because the d-file opens. }
+6. Nxd7 Bxd7 7. O-O Bc6 8. Nc3 e6 9. Be3 Be7
+{ You are a pawn up with a sound position. White has only a little more activity. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-ne5-nc3"]
+[Line "Swap the proud knight"]
+
+{ White attacks e4 with the second knight. Offer the swap at once and give the pawn back only if it costs White time. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ne5 Nf6 4. Nc3 Nbd7 { The knight on e5 is White's only active piece, so swap it. }
+5. Nxd7 Bxd7
+{ If White takes on e4 now, you win a piece: White has one attacker there, and after ...Nxe4 nothing takes back. }
+6. d3 exd3 7. Bxd3 Bc6 8. O-O e6 9. Bg5 Be7
+{ The same good setup: bishop on c6, king ready to castle, one pawn more. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-ne5-qh5"]
+[Line "Why the f-pawn stays home"]
+[Drill "no"]
+
+{ One player in five kicks the knight with ...f6 here. This is what follows. Do not play it, just remember the picture. }
+1. Nf3 d5 2. e4 $6 dxe4 3. Ne5 f6 $4 { It looks logical, but it opens the road to your king. } 4. Qh5+ $1 g6
+5. Nxg6 $1 hxg6 6. Qxh8
+{ White has won a rook and a pawn for the knight. That is why you play ...Nf6: it covers h5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "tennison"]
+[Id "ten-ng1"]
+[Line "The knight goes home"]
+
+{ White is shocked by ...dxe4 and goes back. You are a pawn up and ahead in development. } 1. Nf3 d5 2. e4 $6
+dxe4 3. Ng1 $2 Nf6 { Your knight is out, White's went back. You have a pawn and time. } 4. d3 exd3 5. Bxd3
+Nc6 { The same good knight move: it guards the queen and prepares ...Bg4. } 6. Nf3 Bg4 7. O-O e6 8. Nc3 Be7
+{ Castle next. With an extra pawn, look for quiet swaps. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "reti"]
+[Id "nf3-c4-take"]
+[Line "White swaps pawns"]
+
+{ The most common choice in the Reti. White swaps on d5, you take back with the c-pawn, and the position is equal and simple. }
+1. Nf3 d5 2. c4 { The Reti Opening. White attacks d5 from the side. } 2... c6
+{ The same answer as against 1.c4. Your d5 pawn is protected by a pawn, so you never have to give up the centre. }
+3. cxd5 cxd5 4. Nc3 Nf6 5. g3 Nc6 6. Bg2 Bf5 7. O-O e6 8. d3 Be7
+{ White has d3 instead of d4, so your pawn on d5 gives you more room. } 9. Bf4 O-O
+{ You have finished developing. The open c-file is there for both sides: put a rook on c8. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "reti"]
+[Id "nf3-c4-e3"]
+[Line "The quiet Reti"]
+
+{ White supports c4 with e3 and keeps the pieces behind the pawns. You get your full dream setup. } 1. Nf3 d5
+2. c4 c6 3. e3 Nf6 { If White plays d4 now, you are in the Slav. Without d4 it stays quieter. } 4. Be2 Bf5
+{ Out before ...e6, as always. } 5. O-O h6 { A home for the bishop on h7. } 6. b3 e6 7. Bb2 Be7 8. d3 O-O 9.
+Nbd2 Nbd7
+{ With a white pawn on c4 this knight goes to d7, because c6 is taken. Later you can play ...a5 or bring the rook to e8 and push ...e5. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "reti"]
+[Id "nf3-c4-push"]
+[Line "The pawn runs past"]
+
+{ White pushes c5 to cramp you. That gives up the centre, and you can play ...e5 at once. } 1. Nf3 d5 2. c4
+c6 3. c5 $6 e5 $1
+{ White's c-pawn no longer attacks d5, so you may take the whole centre. Your bishop on f8 also hits c5. } 4.
+Nxe5 Bxc5 { A fair trade of pawns. But you got a developed bishop out of it. } 5. e3 Nf6 6. d4 Bd6
+{ Solid and easy. Castle next. Your bishop from c8 comes to f5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-g3"]
+[Line "The swap and the long bishop"]
+[Plan "english"]
+
+{ A popular way to play the English: swap on d5 and point the bishop at your centre pawn. If White is slow with d4, you get both centre pawns. }
+1. c4 c6 2. Nc3 d5 3. cxd5 cxd5
+{ White gave a c-pawn for your c-pawn. The centre pawn on d5 is yours. From here on bring the knights out first, then the bishop, because White's queen can come to b3. }
+4. g3 $6 Nf6 5. Bg2 Nc6
+{ Both knights guard the centre. Do not hurry with ...Bf5 here: Qb3 would hit d5 and b7 together. } 6. d3 e5
+$1
+{ White did not take the centre, so you do. Here the bishop on c8 is free anyway, because the e-pawn went two steps. }
+7. Nf3 Be7 8. O-O O-O 9. Bg5 Be6
+{ Guards d5. Your two centre pawns give you more room, and ...d4 is always in the air. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-e3"]
+[Line "The queen that got trapped"]
+[Plan "english"]
+
+{ White opens with a quiet setup and then goes for b7 with the queen. A little pawn move sets a real trap. }
+1. c4 c6 2. Nc3 d5 3. cxd5 cxd5 4. e3 Nf6 5. Nf3 Nc6 6. d4 Bf5
+{ With d4 this is the Exchange Slav, which the Slav course shows in detail. The bishop is out before ...e6. }
+7. Qb3 { Hits b7 and d5. } 7... a6 $1
+{ Leaves b7 hanging on purpose! The pawn takes b5 away from White's queen. } 8. Be2 e6 9. Qxb7 $4 Na5 $1
+{ The queen is caught. It has no safe square left, so White must give it up. } 10. Qxa6 Rxa6 11. Bxa6 Bd6
+{ Queen for rook and pawns. You are winning. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-bb5"]
+[Line "The pin in the English"]
+[Plan "english"]
+
+{ White pins your knight on c6 with the bishop. Close with ...e6, castle, and then hit with ...e5. } 1. c4 c6
+2. Nc3 d5 3. cxd5 cxd5 4. Nf3 Nf6 5. e3 Nc6 6. Bb5 { The knight is pinned to your king. } 6... e6
+{ Here you make an exception and play ...e6 first, because you want to castle quickly. } 7. O-O Bd6 8. b3 O-O
+9. Bb2 e5
+{ The e-pawn moves again, and now your bishop on c8 is free. The threat is ...e4, which kicks the knight on f3. }
+10. Bxc6 bxc6 { You have two bishops and a broad pawn centre. The pawn on e4 comes next. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-qb3"]
+[Line "The queen attacks and you ignore it"]
+[Plan "english"]
+
+{ White hits d5 and b7 with the queen. You just develop and answer with ...e5. } 1. c4 c6 2. Nc3 d5 3. cxd5
+cxd5 4. Qb3 Nf6 { Guards d5. The bishop is still on c8 and guards b7. That is why it waits here. } 5. Nf3 Nc6
+6. e3 e5
+{ You do not guard d5 again, because the pawn is poisoned: if White takes with the knight, you take back, and the queen that takes last is lost to your own queen. }
+7. d4 e4 { Gains space and hits the knight. } 8. Nd2 Be6
+{ Everything is guarded and White has no piece in your half of the board. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-qxd5"]
+[Line "The poisoned pawn on d5"]
+[Plan "english"]
+
+{ White counts two attackers on d5 and takes. But the white queen would have to take last, and yours is waiting. }
+1. c4 c6 2. Nc3 d5 3. cxd5 cxd5 4. Qb3 Nf6 5. Nxd5 $4 Qxd5
+{ The queen simply takes the knight. White's queen can only swap itself, and then your knight takes back. }
+6. Qxd5 Nxd5 7. Nf3 Nc6 { A whole knight up. Swap more pieces and win the ending. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-qa4"]
+[Line "The early queen check"]
+[Plan "english"]
+
+{ White gives a check on a4 and then goes for d5 and b7. Block with the bishop, kick the knight, and the greedy queen loses a piece. }
+1. c4 c6 2. Nc3 d5 3. cxd5 cxd5 4. Qa4+ Bd7
+{ Blocks the check and attacks the queen. White has to move it again. } 5. Qb3 d4 $1
+{ Do not guard, attack: the knight on c3 has to run. } 6. Qxb7 $2
+{ The queen takes the pawn and forgets the knight. } 6... Bc6 $1
+{ This is the point. The queen is attacked and must move, and the knight on c3 still hangs. } 7. Qb3 dxc3 8.
+Qxc3 e6 9. Nf3 Nf6 { A whole piece up for a pawn. Finish your development. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-e4"]
+[Line "The English gambit"]
+[Plan "english"]
+
+{ White offers a pawn with e4. Do not open the position: run past and kick the knight. } 1. c4 c6 2. Nc3 d5
+3. cxd5 cxd5 4. e4 d4 $1
+{ Better than taking. The knight is attacked and has no good square. If White gives a check on a4, block with ...Nc6. }
+5. Nce2 e5 { Your pawns hold the whole middle. } 6. d3 Nc6 7. Nf3 Nf6 8. Bg5 Be7
+{ White's bishop on f1 is locked in behind the pawns and the knight. You have more room everywhere. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nc3-keep"]
+[Line "White keeps the tension"]
+[Plan "english"]
+
+{ White supports c4 with e3. Bring the bishop out. If the queen then goes to b3, the bishop calmly goes home again. }
+1. c4 c6 2. Nc3 d5 3. e3 Nf6 { If White plays d4 now, you are in the Slav course. } 4. Nf3 Bf5 5. cxd5 cxd5
+6. Qb3 { Hits b7 and d5 at the same time. } 6... Bc8 $1
+{ Do not be ashamed of this move! The bishop guards b7 again. White's queen will have to move again too, so little is lost. }
+7. d4 e6 8. Bd3 Nc6 9. O-O Bd6 10. Bd2 O-O
+{ A tiny plus for White, but there is no weakness in your camp. Now ...Bd7, ...Rc8 and maybe ...e5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-g3"]
+[Line "The English fianchetto"]
+[Plan "english"]
+
+{ White starts with g3 and swaps on d5. No white knight on c3 means no hurry: develop everything in the usual order. }
+1. c4 c6 2. g3 d5 { You can always play ...d5 on move two here. Taking it only gives you a free centre. } 3.
+cxd5 cxd5 4. Bg2 Nf6 5. Nf3 Nc6 6. d4 Bf5 { White has played d4, so there is time for the bishop. } 7. O-O e6
+8. Nc3 Be7 9. Bf4 O-O
+{ A mirror position. It is equal, but your bishop on f5 is more active than White's on g2. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-g3-keep"]
+[Line "The Reti by another road"]
+[Plan "english"]
+
+{ White plays Nf3 and takes later, then brings the queen to b3. A pawn on b7 is worth less than your time. }
+1. c4 c6 2. g3 d5 3. Bg2 Nf6 { Never mind that c4 hangs. Taking it only helps White's bishop on g2. } 4. Nf3
+Bf5 5. cxd5 cxd5 6. Qb3 Nc6 $1
+{ You let White take on b7. Developing is more important, and the white queen will be chased. } 7. Qxb7 Bd7
+{ Guards the knight and prepares ...Rb8, which hits the queen. } 8. Qb3 e5
+{ You have a big centre and more pieces in play for the pawn. That is worth it: White's queen is alone. } 9.
+d3 Rb8 { The rook comes with tempo, which means it attacks the queen and White has to move it again. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-g3-nc3"]
+[Line "The bishop with no way home"]
+[Plan "english"]
+
+{ White puts the knight on c3 while your pawn is still on d5. Push it to d4, take the centre, and catch the bishop on e4. }
+1. c4 c6 2. g3 d5 3. Bg2 Nf6 4. Nc3 $6 d4 $1 { The knight must move, and your pawn stands well on d4. } 5.
+Ne4 Nxe4 6. Bxe4 e5 { You have more space, and White's bishop on e4 has few squares. } 7. d3 Bd6 8. Nf3 $4
+{ The natural move, but it takes the last road home from the bishop on e4. } 8... f5 $1
+{ The bishop is trapped. } 9. Bxf5 Bxf5 10. O-O O-O
+{ A piece up for one pawn, with the better position too. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-e3"]
+[Line "The careful English"]
+[Plan "english"]
+
+{ White plays e3, swaps, and builds a small fianchetto on the queen's side. You get the usual setup with one extra open file. }
+1. c4 c6 2. e3 d5 3. cxd5 cxd5 4. Nf3 Nf6 5. b3 Nc6 6. Bb2 Bf5
+{ No white knight on c3 and no queen on b3 means: the bishop may go out. } 7. Be2 e6 8. O-O h6 9. d3 Be7
+{ All your pieces stand on their best squares. After castling, put a rook on c8. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-d3"]
+[Line "The small centre"]
+[Plan "english"]
+
+{ White protects everything with d3 and leaves the middle to you. Take it with both pawns. } 1. c4 c6 2. d3
+d5 3. cxd5 cxd5 4. Nf3 Nf6 5. g3 Nc6 6. Bg2 e5 $1
+{ The rule: if White does not play d4, you may play ...e5. You then have two pawns in the centre against none. }
+7. O-O Be7 8. Nc3 O-O { You have more room. If White attacks d5 with the bishop to g5, push ...d4. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-d4"]
+[Line "The door to the Slav"]
+[Plan "english"]
+
+{ White plays the queen's pawn after all. Now the Slav course takes over. } 1. c4 c6 2. d4 d5
+{ This is the Slav. Go on with the course "The Slav against the Queen's Gambit". The same happens if White plays d4 one or two moves later. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-e4"]
+[Line "The door to the Caro-Kann"]
+[Plan "english"]
+
+{ White plays 2.e4, and you are in a Caro-Kann with the pawn on c4. } 1. c4 c6 2. e4 d5
+{ The same rule: ...c6 and then ...d5. This position belongs to the course "Caro-Kann without 2.d4", go on there. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "english"]
+[Id "eng-nf3"]
+[Line "The English with the knight first"]
+
+{ White brings out the knight and swaps on d5 later. It is the same position as in the Reti. } 1. c4 c6 2.
+Nf3 d5 3. cxd5 cxd5 4. Nc3 Nf6 5. g3 Nc6 { First both knights, then the bishop. } 6. Bg2 Bf5 7. O-O e6 *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-d4"]
+[Line "The door to the quiet queen's pawn"]
+
+{ The most common follow-up to 1.e3 is 2.d4. Then you are in another course. } 1. e3 d5 2. d4 Nf6
+{ From here the course "London and other quiet d4 systems" goes on. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-b3"]
+[Line "The slow bishop"]
+
+{ White combines e3 with a bishop on b2. Your setup takes no notice, and ...c5 gives you the centre. } 1. e3
+d5 { White's first move is modest and shuts in its own bishop on c1. You take the centre. } 2. b3 Nf6 3. Bb2
+Bf5 4. d3 e6 5. Nd2 h6 6. Ngf3 Be7 7. Be2 O-O 8. O-O c5 9. c4 Nc6
+{ Your knight stands behind the c-pawn, where it does most. } 10. cxd5 exd5
+{ You have the freer game: open e-file, good bishop on f5, and strong pawns on c5 and d5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-c4"]
+[Line "The English after all"]
+
+{ White hits d5 with c4 on move two. Answer as always with ...c6. } 1. e3 d5 2. c4 c6 3. Nc3 Nf6 4. b3 $6 Bf5
+{ The queen cannot come to b3 now, because a pawn stands there. So the bishop is completely safe. } 5. Bb2 e6
+6. Nf3 h6 7. Be2 Be7 8. O-O O-O { Your dream setup. Next come ...Nbd7 and later a knight on e4. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-d3"]
+[Line "The tiny steps"]
+
+{ White moves the centre pawns one step only. You complete the setup and stand a little better without doing anything special. }
+1. e3 d5 2. Nf3 Nf6 3. d3 Bf5 4. Be2 e6 5. O-O h6 6. Nbd2 Be7 7. Re1 O-O 8. e4
+{ White pushes too early. Count the guards of e4. } 8... dxe4 9. dxe4 Nxe4
+{ A pawn. If White takes the knight, your bishop takes back and stands strongly in the centre. } 10. Nxe4
+Bxe4 { Your bishop stands in the centre and nothing is in danger. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-qf3"]
+[Line "The early queen on f3"]
+
+{ White hopes for a quick mate on f7. Develop, take the centre, and use the queen as a target. } 1. e3 d5 2.
+Qf3 $6 Nf6 { The knight blocks the queen's view of f7. } 3. Nc3 e5
+{ The full centre, and your bishop on c8 is open too. } 4. e4 d4
+{ Pushes the knight around. It has to jump into your centre or go home. } 5. Nd5 Nxd5 6. exd5 Bd6
+{ White's pawn on d5 is stuck and the queen on f3 stands in the way of its own knight. } 7. Bc4 O-O 8. d3 f5
+{ Your pawns roll forward: ...e4 is the threat. White's king is still in the middle. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-bb5"]
+[Line "The check that isn't dangerous"]
+
+{ A check that does not hurt you. Every step of the bishop then costs White time. } 1. e3 d5 2. Bb5+ $6 c6
+{ Blocks and attacks at the same time. } 3. Ba4 e5
+{ White moved a bishop twice, so you may take the whole centre. } 4. Nf3 Bd6 { Guards e5 and looks at h2. }
+5. O-O $6 e4 $1 { The knight that protects the king is kicked away. } 6. Nd4 Qh4
+{ Threatens mate on h2. And if White stops it with the f-pawn, the bishop on a4 can fall as well. } 7. g3 Qh3
+{ White's king is alone among dark holes. Bring the knight to f6 and push the h-pawn. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-be2"]
+[Line "The bishop on e2"]
+
+{ White develops without a threat. Your setup, one move after the other. } 1. e3 d5 2. Be2 Nf6 3. Nf3 Bf5 4.
+O-O e6 5. d3 h6 { A house for the bishop on h7. } 6. Nbd2 Be7 *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-c3"]
+[Line "Two small pawns"]
+
+{ White plays e3 and c3 and waits. Bring out the knight and the bishop. } 1. e3 d5 2. c3 Nf6 3. d4 Bf5
+{ The square f5 is free, so the bishop comes out. } 4. Nf3 e6
+{ The course "London and quiet systems" has more of these positions. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "e3"]
+[Id "e3-g3"]
+[Line "Holes on the light squares"]
+
+{ White moves the e-pawn and the g-pawn. The bishop on g2 looks at d5, where it meets a wall. } 1. e3 d5 2.
+g3 Nf6 3. Bg2 Bf5 4. Ne2 e6 5. O-O h6 6. d3 Be7 { Everything stands well. Castle next and then play ...c5. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g3"]
+[Id "g3-nf3"]
+[Line "The usual fianchetto"]
+
+{ With g3 and Bg2 White plays the same setup as after 1.Nf3. Keep your own setup and expand on the a-file or with ...c5. }
+1. g3 d5 2. Bg2 Nf6 { The bishop on g2 stares at d5. The knight guards it. } 3. Nf3 Bf5 4. d3 e6 5. Nbd2 h6
+6. b3 Be7 7. Bb2 O-O 8. O-O a5 { White's pawn on b3 is a target. You want to play ...a4. } 9. a3 c6
+{ Solid as a rock. The bishop on g2 looks at d5 and c6 and sees nothing to eat. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g3"]
+[Id "g3-e3"]
+[Line "Pawns first, pieces later"]
+
+{ White plays g3, e3 and Ne2. It looks slow, and it is. Your bishop on f5 has a lovely diagonal. } 1. g3 d5
+2. Bg2 Nf6 3. e3 Bf5 4. Ne2 e6 5. O-O h6 6. d3 Be7 7. Nd2 O-O 8. e4 Bh7
+{ White needed two moves to play e4. The bishop is safe, and d5 is guarded three times. } 9. e5 Nfd7 10. d4
+c5 { When White closes the middle with e5, you hit the base of the chain: the pawn on d4. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g3"]
+[Id "g3-b3"]
+[Line "Two long bishops"]
+
+{ White plays b3 as well and puts both bishops on long diagonals. Keep the centre pawns safe and stay with the plan. }
+1. g3 d5 2. Bg2 Nf6 3. b3 Bf5 4. Bb2 e6 5. d3 h6 6. Nd2 Be7 7. Ngf3 O-O 8. O-O a5 9. a4 c6
+{ The same solid picture as in the usual fianchetto. White stopped your a-pawn, but the square b4 is now yours for a knight, by way of a6. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g3"]
+[Id "g3-e4"]
+[Line "The hasty centre pawn"]
+
+{ White pushes e4 too early, a natural mistake. Swap queens and count: a pawn is won, and a rook is in danger. }
+1. g3 d5 2. Bg2 Nf6 3. d3 Bf5 4. e4 $2 { The pawn is attacked three times. } 4... dxe4 5. dxe4 $6 Qxd1+
+{ First the queens. White's king must take and loses the right to castle. } 6. Kxd1 Nxe4
+{ A clean pawn. If White takes the knight, your bishop takes back and hits the rook on h1. } 7. Be3 Nc6
+{ Develop and castle long: your rook then gives check on the d-file. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g3"]
+[Id "g3-nd2"]
+[Line "The prepared centre pawn"]
+
+{ Here White prepares e4 properly. The bishop on f5 is attacked and goes to g6, and you make room for it with ...h6. }
+1. g3 d5 2. Bg2 Nf6 3. d3 Bf5 4. Nd2 e6 5. e4 Bg6 { You had no time for ...h6 yet, so g6 is the square. } 6.
+Ngf3 h6 { Now h7 is free. If the knight comes to e5, your bishop goes there. } 7. O-O Be7 8. exd5 exd5 9. Re1
+O-O { Equal. Both kings are safe, and your bishop on g6 stands well. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g3"]
+[Id "g3-nc3"]
+[Line "The long diagonal and the knight"]
+
+{ White attacks d5 with knight and bishop. Support it with ...c6, then swap in the centre and take space with ...e5. }
+1. g3 d5 2. Bg2 Nf6 3. Nc3 c6
+{ Here the c-pawn goes first. After ...Bf5 White could take on d5 and win the piece back with e4. } 4. e4
+dxe4 5. Nxe4 Nxe4 6. Bxe4 e5 { You get your pawn into the centre. The diagonal of the bishop on c8 is open. }
+7. d3 Bd6 8. Bg2 { A wise step back. If White plays the knight to f3 first, ...f5 catches the bishop. } 8...
+O-O 9. Nf3 Re8 10. O-O Nd7
+{ An equal, healthy game. The knight goes to f8 or f6, and your pawn on e5 gives you space. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b3"]
+[Id "b3-main"]
+[Line "The Larsen Attack"]
+[Plan "b3"]
+
+{ White's bishop on b2 is the whole idea of 1.b3. You put your pawns and pieces on the other colour and hit with ...c5 at the end. }
+1. b3 d5 { Simple and good. With the pawn on d5 rather than e5 the bishop on b2 has nothing to attack. } 2.
+Bb2 Nf6
+{ The knight closes the long diagonal in front of g7. If White swaps on f6, you take back with the e-pawn and get the two bishops. }
+3. e3 Bf5 4. Nf3 e6 { Now ...Bf5 and ...e6 have been played in the right order. } 5. Be2 h6 6. O-O Be7 7. d3
+O-O 8. Nbd2 c5 9. d4 Nc6
+{ White took two steps for d4. You have all pieces out and are ready to swap on d4 when it suits you. } 10.
+c4 cxd4 11. Nxd4 Nxd4 12. Bxd4 Rc8 { The c-file is half yours. Everything is equal and easy to play. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b3"]
+[Id "b3-c4"]
+[Line "The Larsen with the c-pawn"]
+[Plan "b3"]
+
+{ White adds c4 to attack d5. That is your sign to play ...c6 instead of ...c5. } 1. b3 d5 2. Bb2 Nf6 3. e3
+Bf5 4. Nf3 e6 5. c4 h6 6. Nc3 c6 { White's pawn is on c4, so your c-pawn supports d5. } 7. Be2 Be7 8. O-O O-O
+9. d4 Nbd7
+{ Solid. Next you can jump to e4 with the knight, a square White cannot attack with a pawn easily. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b3"]
+[Id "b3-check"]
+[Line "The harmless check"]
+[Plan "b3"]
+
+{ White gives a check on b5 just because it is possible. Answer with ...c6 and White has lost a move. } 1. b3
+d5 2. Bb2 Nf6 3. e3 Bf5 4. Nf3 e6 5. Bb5+ c6
+{ The check is blocked and the bishop must move again. The pawn on c6 also helps d5. } 6. Be2 h6 7. O-O Be7
+8. d3 O-O 9. Nbd2 Nbd7 { Your usual setup, and you got a move for free. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b3"]
+[Id "b3-bxf6"]
+[Line "The bishop takes your knight"]
+[Plan "b3"]
+
+{ White gives the proud bishop for your knight on move three to double your pawns. That is a good deal for you. }
+1. b3 d5 2. Bb2 Nf6 3. Bxf6 $6 exf6
+{ Take with the e-pawn: your bishop on f8 and your rook on e8 get open lines, and the king keeps a pawn cover. }
+4. e3 c5 { You have the two bishops, so open the game. } 5. Nf3 Nc6 6. Bb5 Bd6
+{ No panic about the pin. Your king castles next. } 7. O-O O-O 8. Nc3 Be6
+{ Two strong bishops and more room. The doubled f-pawns do no harm. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b3"]
+[Id "b3-g3"]
+[Line "Larsen with both bishops"]
+[Plan "b3"]
+
+{ White puts the other bishop on g2 too. Your setup stays the same, and ...a5 is a useful extra. } 1. b3 d5
+2. Bb2 Nf6 3. g3 Bf5 4. Bg2 e6 5. Nf3 h6 6. O-O Be7 7. c4 O-O { Your king is safe before the centre opens. }
+8. cxd5 exd5 { Now the e-file is open for your rook, and your bishop on f5 looks at White's queen's side. }
+9. d3 Re8 { A good square for the rook. Next comes ...c6 or ...c5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b3"]
+[Id "b3-ba3"]
+[Line "The bishop on the wrong edge"]
+[Plan "b3"]
+
+{ White puts the bishop on a3 to stop you from castling. Swap it off by hand. } 1. b3 d5 2. Ba3 Nf6 3. e3 e6
+{ Here ...e6 comes first: you offer to swap the only active white piece. } 4. Bxf8 Kxf8
+{ You cannot castle any more, but nothing attacks your king. } 5. Nf3 c5 { Take space in the centre. } 6. d4
+Nc6 7. Be2 g6 { The king walks to g7 by itself. That is castling in two steps, and your rook comes to e8. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b3"]
+[Id "b3-d3"]
+[Line "The bishop and the small centre"]
+
+{ White keeps the centre pawns at home. Build your setup and castle. } 1. b3 d5 2. Bb2 Nf6 3. d3
+{ It takes the square e4 away from your knight. } 3... Bf5 4. Nf3 e6 5. Nbd2 h6 6. e3 Be7 *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-main"]
+[Line "The Bird, classical"]
+[Plan "bird"]
+
+{ White wants to control e5 and attack on the king's side. Your bishop on f5 guards e4, and ...c5 gives you the queen's side. }
+1. f4 d5
+{ Stops White from ever playing e4 easily. The move 1.f4 has weakened White's king a little and develops nothing. }
+2. Nf3 Nf6 { Both sides fight for the squares e4 and e5. } 3. e3 Bf5
+{ The usual trip. White's e-pawn cannot chase the bishop, because you hold e4. } 4. b3 e6 5. Bb2 Be7 6. Be2
+O-O 7. O-O c5 { You hit the queen's side, White hopes for the king's side. You are at least as fast. } 8. d3
+Nc6 9. Nbd2 $2 { It looks harmless, but nobody guards the pawn on e3. } 9... Ng4 $1
+{ Jumps at the hole on e3. That is the weak square when White plays f4 and e3. } 10. e4 Ne3
+{ Fork of queen and rook. } 11. Qe1 Nxf1 { You win a rook for a knight. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-stone"]
+[Line "The Stonewall"]
+[Plan "bird"]
+
+{ White builds a wall with f4, d4 and e3. It has a hole on e4 and a locked-in bishop on c1. Swap the other bishop and play ...c5. }
+1. f4 d5 2. d4 { The wall. It looks strong, but no white pawn can ever control e4 again. } 2... Nf6 3. Nf3
+Bf5 4. e3 e6 5. Bd3 { White's good bishop offers a swap. } 5... Bxd3
+{ Take it. White is left with the bishop on c1, which is stuck behind its own pawns. } 6. Qxd3 c5
+{ Hit the wall at its base. } 7. c3 Nc6 8. O-O Be7 9. Nbd2 O-O
+{ You have the easier game: rook to c8, and a knight to e4 one day. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-g3"]
+[Line "The Leningrad Bird"]
+[Plan "bird"]
+
+{ White puts the bishop on g2 and plans e4. Your setup is ready for that. } 1. f4 d5 2. Nf3 Nf6 3. g3 Bf5 4.
+Bg2 e6 5. O-O h6 6. d3 Be7 7. Nbd2 O-O 8. Re1 c5 { Take space before White gets e4 in. } 9. e4
+{ It looks well prepared, but look at the queens after the swap on e4. } 9... dxe4 10. dxe4 Nxe4 11. Nxe4
+Qxd1 { First swap queens. The rook has to leave the e-file to take back. } 12. Rxd1 Bxe4
+{ Now nothing hits your bishop, and you are a pawn up. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-e3"]
+[Line "The Bird without the knight"]
+[Plan "bird"]
+
+{ White plays e3 first. The moves come in another order, your setup does not change. } 1. f4 d5 2. e3 Nf6 3.
+d3 Bf5 4. Be2 e6 5. Nf3 h6
+{ With White's pawn on d3, e4 is possible one day. So give the bishop its home on h7 now. } 6. O-O Be7 7. Nc3
+O-O { You are fully developed. Play ...c5 next. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-e4"]
+[Line "The Bird turns gambit"]
+[Plan "bird"]
+
+{ White gives a pawn for quick development. Take it, develop, and look for one check that White's missing f-pawn allows. }
+1. f4 d5 2. e4 $2 { A gambit that does not work well: after f4 White's king is open. } 2... dxe4 3. Nc3 Nf6
+4. Bc4 Bf5 { Guards e4 and develops. } 5. Nge2 e6 6. Ng3 Bg6
+{ Moves away from the knight and avoids the swap. The bishop still guards e4. } 7. O-O $4
+{ Looks natural, but now the king stands on the open diagonal. } 7... Qd4+ $1
+{ Check, and the bishop on c4 hangs. The f-pawn that would protect White is gone. } 8. Kh1 Qxc4
+{ A whole bishop. Remember the check on this diagonal whenever White has played f4. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-e4-d3"]
+[Line "Opening lines for the wrong side"]
+[Plan "bird"]
+
+{ White wants to open everything with d3. With the f-pawn gone, open lines are good for you. } 1. f4 d5 2. e4
+$2 dxe4 3. d3 exd3 4. Bxd3 Nf6 { Develop and cover h5, so the white queen gets no check there. } 5. Nf3 Nc6
+6. O-O Bg4 { The pin on the knight. You are a pawn up and faster. } 7. Nc3 e6 8. h3 Bxf3 9. Qxf3 Bc5+
+{ The check on the open diagonal comes for free. Castle next, with an extra pawn. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-g4"]
+[Line "The wildest second move"]
+[Plan "bird"]
+
+{ White pushes the g-pawn too. Remember the rule: f-pawn and g-pawn gone means look at h4. } 1. f4 d5 2. g4
+$4 e5 $1
+{ The queen's road to h4 is open. If White now takes the pawn, it is mate. If not, you take on f4 or g4 and are simply better. }
+3. fxe5 $4 Qh4# { Mate again on the weak diagonal. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "bird"]
+[Id "bird-d3"]
+[Line "The Bird with a small centre"]
+
+{ White wants to push e4 later. Your knight and your bishop both watch that square. } 1. f4 d5 2. d3
+{ White takes e4 under control and wants to push there later. } 2... Nf6 3. Nf3 Bf5 4. g3 e6 5. Bg2 h6 6. O-O
+Be7 *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "d3"]
+[Id "d3-e3"]
+[Line "The hedgehog of small moves"]
+
+{ White makes one-step pawn moves and waits for you. Do not get nervous: build your setup, then use your extra space. }
+1. d3 d5 { White leaves the centre to you. } 2. e3 Nf6 3. Nf3 Bf5 4. Be2 e6 5. O-O h6 6. Nbd2 Be7 7. c4 O-O
+8. b3 c6
+{ White's pawn is on c4, so the c-pawn supports d5. Your knight goes to d7 and your setup is complete. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "d3"]
+[Id "d3-e4"]
+[Line "The door to a quiet Caro-Kann"]
+
+{ White plays 2.e4 next, and with ...c6 you are in a line you know. } 1. d3 d5 2. e4 c6
+{ Now it is a Caro-Kann with d3. Go on in the course "Caro-Kann without 2.d4". } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "d3"]
+[Id "d3-g3"]
+[Line "The late King's Indian Attack"]
+
+{ With g3, Bg2 and Nf3 White comes to the same setup as after 1.Nf3. The knight on c3 stands in front of the c-pawn, so you are free on the queen's side. }
+1. d3 d5 2. Nf3 Nf6 3. g3 Bf5 4. Bg2 e6 5. O-O h6 6. Nc3 Be7
+{ Stay with the setup. The only thing to watch is White's e4. } 7. e4 Bh7 8. e5 Nfd7
+{ Your knight steps back and attacks e5. } 9. d4 c5 { The chain is hit at its base, d4. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "d3"]
+[Id "d3-c3"]
+[Line "The waiting game"]
+
+{ White makes small waiting moves, so you take more: both pawns go into the centre. } 1. d3 d5 2. c3 Nf6 3.
+Nd2 e5 { The rule for very slow play: if nothing attacks your centre, take all of it. } 4. e4 c6
+{ Holds d5. You do not need to rush. } 5. Ngf3 Bd6 6. Be2 O-O 7. O-O Re8
+{ Everything is protected and your pieces are free. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "d3"]
+[Id "d3-nd2"]
+[Line "The knight behind the pawn"]
+
+{ White builds slowly behind the pawns. You need all your setup moves and nothing else. } 1. d3 d5 2. Nd2 Nf6
+3. Ngf3 Bf5 4. g3 e6 5. Bg2 h6 6. O-O Be7 { The picture from the first lesson. Castle next. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "d3"]
+[Id "d3-g3-first"]
+[Line "The small pawns"]
+
+{ White prepares the bishop on g2. Your setup does not change. } 1. d3 d5 2. g3 Nf6 3. Bg2 Bf5 4. Nd2 e6 5.
+e4 { The push White was preparing. } 5... Bg6
+{ The bishop steps back and still looks at e4. If White pushes on to e5, your knight goes to d7. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b4"]
+[Id "b4-main"]
+[Line "The Polish, also called the Orangutan"]
+
+{ White gains space on the queen's side and puts the bishop on b2. You take the centre and hit the pawn chain with ...a5. }
+1. b4 d5 { There is no need to take risks for the pawn on b4. The centre is worth more. } 2. Bb2 Nf6 3. e3
+Bf5 4. a3 e6 5. Nf3 a5 { A direct question to the b4 pawn. White must push it or swap. } 6. b5 Nbd7
+{ The c6 square is taken away, so the knight goes to d7. From there it can jump to b6 or c5. } 7. Be2 h6 8.
+O-O Bd6 9. c4 O-O { Your pieces look at White's king. A good plan is ...Qe7 and ...e5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b4"]
+[Id "b4-nf3"]
+[Line "The Polish push"]
+
+{ White answers your attack on b4 with b5. The pawn is far from home, and ...c5 opens the game around it. }
+1. b4 d5 2. Bb2 Nf6 3. Nf3 Bf5 4. e3 e6 5. b5 Be7 6. Be2 h6 7. O-O O-O 8. d3 c5
+{ White would like to keep the queen's side closed. You open it. } 9. bxc6 Nxc6
+{ White's proud b-pawn is gone. Your knight has its best square and your rook gets the c-file. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b4"]
+[Id "b4-b5"]
+[Line "The pawn that ran too far"]
+
+{ White pushes b5 at once. The pawn gains space but becomes a target. Develop, castle, and hit it with ...a6. }
+1. b4 d5 2. b5 Nf6 3. Bb2 Bf5 4. e3 e6 5. a4 Be7 6. Nf3 h6 7. Be2 O-O 8. O-O a6
+{ Now you ask the question. After the swaps the a-file is open and White's pawn on b5 stands alone. } 9. d3
+axb5 10. axb5 Rxa1 11. Bxa1 c6 { Hit it again. White's lead in space on the queen's side is gone. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "b4"]
+[Id "b4-a3"]
+[Line "The careful Polish"]
+
+{ White protects b4 first. It is also reached from 1.a3. You have time for the full setup. } 1. a3 d5
+{ A waiting move. You take the centre as always. } 2. b4 Nf6 3. Bb2 Bf5 4. Nf3 e6 5. d3 Be7
+{ The pawn on b4 is protected this time, so just develop. } 6. Nbd2 h6 7. e3 O-O 8. Be2 a5 9. b5 a4
+{ Fixes the pawn on a3 as a weak point. White's queen's side is stuck, and your rook on a8 guards a4. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-d4"]
+[Line "The door to the knight lines"]
+
+{ The most common follow-up to 1.Nc3 is 2.d4. Then it is a queen's pawn game. } 1. Nc3 d5 2. d4 Nf6
+{ Go on in the course "London and other quiet d4 systems". } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-e4"]
+[Line "The Dunst turns Caro-Kann"]
+
+{ White's main idea after 1.Nc3 is 2.e4. With ...c6 you reach a line you already know. } 1. Nc3 d5
+{ Takes the centre. The knight on c3 blocks White's c-pawn, so d5 will not be attacked by it. } 2. e4 c6
+{ Now you are in the Caro-Kann. Go on in the course "Caro-Kann without 2.d4". } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-nf3"]
+[Line "The Dunst with both knights"]
+
+{ White develops both knights and then the bishop to g2. Your setup answers everything. } 1. Nc3 d5 2. Nf3
+Nf6 3. g3 Bf5 4. Bg2 e6 5. d3 h6 6. O-O Be7 7. Bf4 O-O 8. Re1 c6
+{ A solid wall against the bishop on g2. White's e4 will only swap pawns. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "nc3"]
+[Id "nc3-e3"]
+[Line "The small Dunst"]
+
+{ White locks in the own bishop on c1. You have the better bishop and an easy game. } 1. Nc3 d5 2. e3 Nf6 3.
+Nf3 Bf5 4. Bb5+ c6 5. Bd3 Bxd3 { White lost a move with the check and then swaps. Fine for you. } 6. cxd3 e6
+7. O-O Be7 8. d4 O-O
+{ White has doubled pawns on the d-file, you have none. Play ...Nbd7 and ...c5 or ...a5. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g4"]
+[Id "g4-c4"]
+[Line "The Grob attack"]
+
+{ The main line of the Grob. White gives the g-pawn and attacks d5 and b7. Let the b-pawn go and develop: your pieces get wonderful play. }
+1. g4 $6 d5 2. Bg2 Bxg4 $1 3. c4
+{ White's idea: your bishop has left c8, so b7 is weak, and d5 is under fire. } 3... c6
+{ Supports d5. You are still a pawn up. } 4. cxd5 cxd5 5. Qb3 { Double attack on d5 and b7. } 5... Nf6 $1
+{ Guard d5, forget b7. } 6. Qxb7 Nbd7
+{ The queen is far from home and your knights are out. The number of pawns is level again. } 7. Nc3 e6 8. d4
+Rb8 { With an attack on the queen. } 9. Qa6 Rb6
+{ And again. Every queen move is a free move for you. Next come ...Bb4 and castling. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g4"]
+[Id "g4-c4-qb3"]
+[Line "The Grob with a hungry queen"]
+
+{ White goes for b7 before swapping on d5. The answer is the same: knights out. } 1. g4 $6 d5 2. Bg2 Bxg4 $1
+3. c4 c6 4. Qb3 Nf6 5. Qxb7 Nbd7 6. Qxc6 $2 { One pawn too many. } 6... e5 $1
+{ Opens the way for your bishop and rook. White's queen is alone among your pieces. } 7. d3 Rc8 8. Qa4 dxc4
+9. dxc4 Bc5
+{ White has developed only the queen and one bishop. You are ahead by several moves and will castle at once. }
+*
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g4"]
+[Id "g4-h3"]
+[Line "The Grob on hold"]
+
+{ White protects g4 with the h-pawn. Then you take the whole centre and attack the pawns with ...h5. } 1. g4
+$6 d5 2. h3 e5 $1
+{ White makes pawn moves at the edge, you make them in the centre. And watch h4: after f3 it would be mate. }
+3. Bg2 Nc6 4. d3 h5 $1 { Tears the king's side open. White cannot keep the pawns together. } 5. g5 Nge7
+{ White's pawn on g5 is far from its friends. Your pieces come out behind a big centre. } 6. Nc3 Be6
+{ Next come ...Qd7 and castling long. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "g4"]
+[Id "g4-g5"]
+[Line "The runaway pawn"]
+
+{ White saves the pawn by pushing it. It only gets weaker, and ...h6 opens the file for your rook. } 1. g4 $6
+d5 2. g5 e5 { The centre is yours, and your queen already looks at g5. } 3. Bg2 Nc6 4. d3 Be6
+{ Guards d5, which White's bishop attacks. } 5. h4 h6
+{ Attack the runaway. If White swaps on h6, your pieces take back with open lines. } 6. gxh6 Nxh6 7. Nf3 Qd7
+{ Castle long next. White's pawn on h4 is weak and White's king has no safe place. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-c3-d4"]
+[Line "The door from the Saragossa"]
+
+{ After 1.c3 White most often plays d4, and you are in a quiet queen's pawn game. } 1. c3 d5 2. d4 Nf6
+{ Go on in the course "London and other quiet d4 systems". } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-c3"]
+[Line "The Saragossa with the queen"]
+
+{ White plays c3 and brings the queen to b3. The bishop on c8 waits for a moment because it guards b7. } 1.
+c3 d5 { A modest move by White. Take the centre. } 2. Qb3 Nf6
+{ Guards d5. Do not move the bishop from c8 yet, it guards b7. } 3. d4 c5 $1
+{ A white pawn on c3 means White cannot attack d5 with the c-pawn. So you hit first. } 4. Nf3 Nc6 5. Bf4 e6
+{ Since b7 needs the bishop at home, you close the door this time. That is the exception. } 6. e3 Be7
+{ Castle next. Later ...c4 will push the queen away with gain of time. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-h4"]
+[Line "The edge pawn runs"]
+
+{ White runs down the edge with the h-pawn. Stop it with ...h6 only when it stands on h5, and develop in the centre. }
+1. h4 d5 { A pawn move at the edge does nothing for the centre. Take it. } 2. h5 Nf6
+{ Attacks the pawn on h5. } 3. e3 h6
+{ The pawn may go no further. It will need protection for the rest of the game. } 4. d4 Bf5 5. c3 e6 6. Nf3
+Be7 { The usual setup, and White's h-pawn is only a weakness. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-h4-rh3"]
+[Line "The rook on a plate"]
+
+{ White wants to bring the rook out over h3. Your bishop from c8 already looks there. } 1. h4 d5 2. Rh3 $4
+Bxh3 { A rook for a bishop. With 1...d5 you opened this diagonal on move one. } 3. Nxh3 Nf6 4. d4 e6
+{ You have won the exchange, that means a rook for a bishop. Develop and swap pieces. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-a4-ra3"]
+[Line "The other rook on a plate"]
+
+{ The same idea on the other side. This time the bishop on f8 does the work. } 1. a4 d5 2. Ra3 $2
+{ The rook comes out, but one pawn move opens your bishop's diagonal to a3. } 2... e5 $1
+{ Attacks the rook on a3 and takes the whole centre. } 3. e3 $6 Bxa3 4. Nxa3 Nf6
+{ You have a rook for a bishop, and the centre too. } 5. Nf3 e4
+{ Kicks the knight. Castle and enjoy the game. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-h3"]
+[Line "The double waiting move"]
+
+{ White makes two edge moves. Then you do not need the careful setup: take the centre with both pawns. } 1.
+h3 d5 { White waits. You do not. } 2. a3 e5 { Two free moves for you, so take everything. } 3. e3 Bd6 4. d4
+e4 { Gains more space. White's knight does not get to f3 now. } 5. c4 c6 6. Nc3 Nf6
+{ You have a strong wedge on e4 and will castle next. White's moves h3 and a3 do not help at all. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f3-bc4"]
+[Line "The Barnes Opening and the open king"]
+
+{ White plays f3 and then e4. After the swap White's f-pawn is gone and the check on h4 wins material. } 1.
+f3 $6 d5 { White took the best square from the own knight. Take the centre. } 2. e4 dxe4
+{ Here you may take: White's f-pawn has to take back, and then the king is open. } 3. fxe4 e5 $1
+{ The same move as in the Caro-Kann with f3. It stops White's centre and opens the road to h4. } 4. Bc4 $4
+Qh4+ { Look at h4 whenever the f-pawn is gone. } 5. g3 $2 Qxe4+ { A fork: check, and the rook on h1. } 6. Qe2
+Qxh1 { A whole rook. After a check on e5 just block with ...Be7. } 7. Qxe5+ Be7
+{ White has run out of checks that matter. You are a rook up. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f3-nxe5"]
+[Line "The Barnes Opening and the poisoned pawn"]
+
+{ White plays more carefully with Nf3, but the pawn on e5 is still poison. } 1. f3 $6 d5 2. e4 dxe4 3. fxe4
+e5 $1 4. Nf3 Bc5 $1
+{ Leaves e5 hanging on purpose. If White is wise, White develops, and the game is equal. } 5. Nxe5 $2 Qh4+ 6.
+g3 Qxe4+ { Check, and the knight on e5 and the rook on h1 are both attacked. } 7. Qe2 Qxh1
+{ Take the rook. White gets a rook back in the corner, but the knight there never comes out. } 8. Ng6+ Be7
+{ Blocks the check. You keep your queen and your knight comes to f6. } 9. Nxh8 Nf6
+{ White's knight in the corner is lost sooner or later. You are winning. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f3-kf2"]
+[Line "The walking king"]
+
+{ A joke opening: White moves the king on move two. Open the middle at once and give checks. } 1. f3 $6 d5 2.
+Kf2 $2 e5 { Open lines for queen and bishop. White's king is standing in the draft. } 3. e4 $6 Bc5+
+{ With check. If White's king goes up to g3, the queen gives mate on g5. } 4. Ke1 dxe4 5. fxe4 $2 Qh4+
+{ The known diagonal once more. } 6. g3 Qxe4+ 7. Qe2 Qxh1
+{ A rook up. White's king has moved twice and still is not safe. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-f3-kg3"]
+[Line "Mate on move four"]
+
+{ The same joke, and the king goes the wrong way. } 1. f3 $6 d5 2. Kf2 $2 e5 3. e4 $6 Bc5+ 4. Kg3 $4 Qg5#
+{ Mate. The king is surrounded by its own pieces, and your bishop on c8 covers h3 and g4. } *
+
+[Event "English, Réti and the rest course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "rare"]
+[Id "rare-nh3"]
+[Line "The knight at the edge"]
+
+{ White puts a knight on h3. It controls little there, so you take the centre with both pawns. } 1. Nh3 $6 d5
+{ Now your bishop on c8 already looks at the knight. } 2. g3 e5
+{ White has no knight on f3 to attack e5, so the pawn is safe here. } 3. Bg2 Nf6 4. O-O Be7 5. d3 O-O 6. f4
+exf4 { White wanted to open the f-file. After the swap your centre pawn stays on d5. } 7. Nxf4 c6
+{ d5 is safe, and White's king has lost some cover. Bring the bishop out to f5 or g4. } *

@@ -1,0 +1,24 @@
+{% extends "base.html" %}{% set page = "practice" %}
+{% block title %}Practice · Chess Review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='practice.css') }}">{% endblock %}
+{% block main %}
+<main class="op-main practice-page" id="landing">
+  <header class="op-head"><div class="op-titles"><h1>Practice</h1>
+    <div class="op-sub">Positions from your own games, and your opening lines.</div></div></header>
+  <div id="plan" class="landing-top"><p class="muted">Building your exercises from your games… (the first time takes a few seconds)</p></div>
+  <div id="choose"></div>
+</main>
+<main class="op-main practice-page" id="lesson" hidden></main>
+<main class="session" id="session" hidden>
+  <header class="s-top">
+    <button class="s-close" id="close" aria-label="Stop practising" title="Stop (Esc)">✕</button>
+    <div class="s-segs" id="segs" role="img"></div><b id="count"></b>
+  </header>
+  <div class="s-body" id="work">
+    <div class="op-board" id="board"></div>
+    <section class="s-panel" id="panel" aria-live="polite"></section>
+  </div>
+  <section class="s-end" id="end" hidden></section>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='practice.js') }}"></script>{% endblock %}

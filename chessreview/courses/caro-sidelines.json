@@ -1,0 +1,232 @@
+{
+ "color": "black",
+ "order": 12,
+ "title": "Caro-Kann without 2.d4",
+ "group": "main",
+ "against": "1.e4, but not 2.d4",
+ "share": 37.2,
+ "picture": "e4 c6 Nf3 d5",
+ "start": "1.e4 c6",
+ "starts": [
+  "1.e4 c6 2.Nf3",
+  "1.e4 c6 2.Bc4",
+  "1.e4 c6 2.Nc3",
+  "1.e4 c6 2.f4",
+  "1.e4 c6 2.d3",
+  "1.e4 c6 2.c4",
+  "1.e4 c6 2.e5",
+  "1.e4 c6 2.Qf3",
+  "1.e4 c6 2.c3",
+  "1.e4 c6 2.Qh5",
+  "1.e4 c6 2.g3",
+  "1.e4 c6 2.b3",
+  "1.e4 c6 2.Be2",
+  "1.e4 c6 2.Bd3",
+  "1.e4 c6 2.Bb5",
+  "1.e4 c6 2.a3",
+  "1.e4 c6 2.h3",
+  "1.e4 c6 2.Qe2",
+  "1.e4 c6 2.Qg4",
+  "1.e4 c6 2.a4",
+  "1.e4 c6 2.h4",
+  "1.e4 c6 2.f3",
+  "1.e4 c6 2.b4",
+  "1.e4 c6 2.Ne2",
+  "1.e4 c6 2.Na3",
+  "1.e4 c6 2.Nh3",
+  "1.e4 c6 2.g4",
+  "1.e4 c6 2.Ba6",
+  "1.e4 c6 2.Ke2",
+  "1.c4 c6 2.e4",
+  "1.Nf3 c6 2.e4"
+ ],
+ "about": "Most opponents don't play the main move. You still push ...d5 and get easy play.",
+ "intro": [
+  "After 1.e4 c6 only four in ten opponents play 2.d4. This part has the answer to everything else, and it is nearly always the same: 2...d5.",
+  "Many of these moves give you an equal game at once, and some lose time: a bishop on c4 or a queen on f3 gets chased by your pawns. Know the few real tries, such as the Two Knights, and take the rest as a present."
+ ],
+ "plans": {
+  "main": {
+   "move": "1...c6",
+   "choice": null,
+   "names": {
+    "Nf3": "The knight move",
+    "Bc4": "The early bishop",
+    "Nc3": "The other knight",
+    "f4": "The f-pawn",
+    "d3": "King's Indian Attack",
+    "c4": "The c-pawn",
+    "e5": "The early push",
+    "Qf3": "Queen on f3",
+    "c3": "The small c-pawn",
+    "Qh5": "Queen on h5",
+    "g3": "Bishop to g2",
+    "b3": "Bishop to b2",
+    "f3": "The small f-pawn",
+    "h3": "The waiting move"
+   },
+   "tips": {
+    "Nf3": "Play ...d5. After the swap: knight c6, bishop g4, then ...e6.",
+    "Bc4": "Play ...d5 and hit the bishop.",
+    "Nc3": "Play ...d5; if the knight comes to f3, pin it with ...Bg4.",
+    "f4": "Play ...d5; against the push play ...Bf5, ...e6 and ...c5.",
+    "d3": "Play ...d5 and take the centre with ...e5 when White is slow.",
+    "c4": "Play ...d5 and win the pawn back with ...Nf6.",
+    "e5": "Play ...d5; if White takes in passing, take back with the e-pawn.",
+    "Qf3": "Play ...d5, then ...Nc6, ...Nf6 and ...Bg4 against the queen.",
+    "c3": "Play ...d5; you get an Exchange or an Advance Variation.",
+    "Qh5": "Attack the queen with ...Nf6, then take the centre with ...e5.",
+    "g3": "Play ...d5, take on e4 and play ...e5.",
+    "b3": "Play ...d5 and take the pawn on e4 if White leaves it.",
+    "f3": "Play ...d5; if White plays d4, take on e4 and play ...e5.",
+    "h3": "Play ...d5 as if nothing had happened."
+   },
+   "title": "Second move",
+   "map": "e4 c6"
+  },
+  "nf3": {
+   "move": "2...d5",
+   "choice": null,
+   "names": {
+    "exd5": "The pawn swap",
+    "e5": "The push",
+    "Nc3": "Two Knights Attack",
+    "d3": "The hidden trap",
+    "d4": "The gambit",
+    "Bd3": "The blocking bishop"
+   },
+   "tips": {
+    "exd5": "Take back with the pawn, then ...Nc6, ...Bg4 and ...e6.",
+    "e5": "Bishop to f5, then ...e6 and ...c5.",
+    "Nc3": "Pin the knight with ...Bg4 and take it after h3.",
+    "d3": "Take on e4; against the jump to g5 play ...Nf6.",
+    "d4": "Take on e4; answer a knight on g5 with ...Nf6 and one on e5 with ...Nd7.",
+    "Bd3": "Take on e4 and attack the bishop with ...Nf6."
+   },
+   "title": "After 2.Nf3",
+   "map": "e4 c6 Nf3 d5"
+  },
+  "bishop": {
+   "move": "3...cxd5",
+   "choice": null,
+   "names": {
+    "Bb3": "Back to b3",
+    "Bb5": "The check",
+    "Bd3": "The blocking bishop",
+    "Be2": "The bishop goes home",
+    "Bb5+": "The check"
+   },
+   "tips": {
+    "Bb3": "Knight to c6; then ...Bg4 against a knight on f3, otherwise ...Bf5.",
+    "Bb5": "Block with ...Nc6 and watch for ...Qa5 with a double attack.",
+    "Bd3": "Knight to c6, then ...e5.",
+    "Be2": "Knight to c6, then take the centre with ...e5.",
+    "Bb5+": "Block with ...Nc6, and look for the check on a5."
+   },
+   "title": "After 2.Bc4",
+   "map": "e4 c6 Bc4 d5 exd5 cxd5"
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 18,
+   "text": "Your setup is complete: bishop swapped for a knight, all pawns protected, and you are ready to castle."
+  },
+  "start-fishing": {
+   "show": 22,
+   "text": "The rook on h8 supports the queen, and she mates on h1."
+  },
+  "start-lost-bishop": {
+   "show": 12,
+   "text": "The knight is pinned to the king and the pawn attacks it. You win a piece."
+  },
+  "start-side-check": {
+   "show": 12,
+   "text": "The check on b6 also attacks the bishop on b5."
+  },
+  "start-queen-hunt": {
+   "show": 16,
+   "text": "White's queen gets chased while you build a big centre."
+  },
+  "start-queen-centre": {
+   "show": 10,
+   "text": "Your queen has taken the pawn on e5, and the knight on e4 is pinned."
+  },
+  "start-f7-fails": {
+   "show": 14,
+   "text": "White has given two pieces for two pawns, and the attack is over."
+  },
+  "start-fork": {
+   "show": 18,
+   "text": "The knight on c2 gives check and attacks the rook on a1."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 c6",
+   "intro": "Six out of ten players do not play 2.d4 against the Caro-Kann. First see the idea in one calm game, then the tricks that win pieces and queens when White attacks too early."
+  },
+  {
+   "id": "nf3-swap",
+   "title": "The knight and the pawn swap",
+   "moves": "1.e4 c6 2.Nf3 d5 3.exd5 cxd5",
+   "intro": "The most common way to avoid 2.d4. White swaps pawns and then tries something: a check on b5, a jump to e5, a quiet move. You always play ...Nc6 first, then the bishop to g4 and ...e6."
+  },
+  {
+   "id": "two-knights",
+   "title": "The Two Knights Attack",
+   "moves": "1.e4 c6 2.Nf3 d5 3.Nc3 Bg4",
+   "intro": "White brings out both knights and keeps the pawn on d2. You pin the knight on f3, swap it when White asks, and build a wall with pawns on c6, d5 and e6."
+  },
+  {
+   "id": "nf3-push",
+   "title": "The knight and the push",
+   "moves": "1.e4 c6 2.Nf3 d5 3.e5 Bf5",
+   "intro": "One game in five after 2.Nf3 goes this way. You answer as in the Advance Variation: bishop to f5, then ...e6 and ...c5. Most games go straight back to the main course; here are the exceptions."
+  },
+  {
+   "id": "nf3-rare",
+   "title": "The knight and a gambit",
+   "moves": "1.e4 c6 2.Nf3 d5 3.d3 / 3.d4 / 3.Bd3",
+   "intro": "White leaves the pawn on e4 to you or protects it slowly. You take it. Learn the one real trap here: when the knight jumps to g5, bring out your own knight to f6 before anything else."
+  },
+  {
+   "id": "bc4",
+   "title": "The early bishop",
+   "moves": "1.e4 c6 2.Bc4 d5",
+   "intro": "White dreams of f7, but your d-pawn hits the bishop at once. You gain a whole move and often stand better already on move four. White's early queen moves only help you."
+  },
+  {
+   "id": "nc3",
+   "title": "The other knight",
+   "moves": "1.e4 c6 2.Nc3 d5",
+   "intro": "The knight on c3 often leads back to other chapters: the Two Knights, the Exchange or the Classical. Here are the turns that stay on their own, such as the Goldman Variation with the queen on f3."
+  },
+  {
+   "id": "fpawn",
+   "title": "The f-pawn",
+   "moves": "1.e4 c6 2.f4 d5",
+   "intro": "White plays as in the King's Gambit. Against the push you play ...Bf5, ...e6 and ...c5. If the centre opens, White's own king is the weak one."
+  },
+  {
+   "id": "dpawn",
+   "title": "The King's Indian Attack",
+   "moves": "1.e4 c6 2.d3 d5",
+   "intro": "White plays a slow setup and leaves you the centre. When White does not attack e5, you put a pawn there and have the easier game."
+  },
+  {
+   "id": "cpawn",
+   "title": "The c-pawn",
+   "moves": "1.e4 c6 2.c4 d5",
+   "intro": "White plays for space and often wins a pawn on d5 for a moment. You get it back with ...Nf6 and ...Nxd5, and your knight stands well in the centre."
+  },
+  {
+   "id": "rare",
+   "title": "Early queens and odd second moves",
+   "moves": "1.e4 c6 2.others",
+   "intro": "A push to e5, a queen on f3 or h5, small pawn moves. Each one is rare, but together you will meet them often. You nearly always answer ...d5 and take the centre."
+  }
+ ]
+}

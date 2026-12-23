@@ -1,0 +1,188 @@
+{
+ "color": "black",
+ "order": 16,
+ "title": "Owen Defence",
+ "group": "extra",
+ "against": "1.e4 or 1.d4: you answer 1...b6",
+ "share": 1.9,
+ "picture": "e4 b6 d4 Bb7",
+ "start": "1.e4 b6",
+ "starts": [
+  "1.e4 b6",
+  "1.d4 b6"
+ ],
+ "about": "The bishop goes to b7 and looks at e4 all game. Rare, so few opponents know it.",
+ "intro": [
+  "The Owen Defence is 1.e4 b6, and you can play 1...b6 against 1.d4 too. Your bishop goes to b7 and attacks e4, while White gets the whole centre.",
+  "The honest part: Stockfish prefers White here, by about 0.6 to 0.9 of a pawn. It is playable, and few opponents know it, so the traps work often. If you want something more solid, learn the Caro-Kann.",
+  "The plan is ...Bb7, ...e6 and ...Bb4 or ...c5, always against White's centre. Keep an eye on your king: White's bishop on d3 and the queen on h5 are the main danger."
+ ],
+ "plans": {
+  "main": {
+   "move": "1...b6",
+   "choice": null,
+   "names": {
+    "d4": "The big centre",
+    "Nf3": "The knight first",
+    "Bc4": "The aim at f7",
+    "Nc3": "The quiet knight",
+    "f4": "The f-pawn attack",
+    "d3": "The hidden bishop",
+    "Qf3": "The impatient queen",
+    "g3": "The two long diagonals",
+    "e5": "The runaway pawn",
+    "c4": "The clamp",
+    "Be2": "The modest bishop"
+   },
+   "tips": {
+    "d4": "Bb7, then e6 and Bb4. Always ask who protects e4.",
+    "Nf3": "Bb7 attacks e4. If White forgets it, take it.",
+    "Bc4": "Bb7 and then e6. After that, d5 or Bb4.",
+    "Nc3": "Bb7, e6 and Bb4 with the pin.",
+    "f4": "Bb7, e6, then Bb4 or d5. Hit the centre early.",
+    "d3": "Bb7, e6 and c5, then a small solid wall.",
+    "Qf3": "Nc6! The knight attacks the queen from d4 or e5.",
+    "g3": "Bb7 and Nf6. If the pawn goes to e5, take on g2.",
+    "e5": "Bb7, e6 and c5 against d4.",
+    "c4": "Bb7, e6 and Bb4, then hit the centre with d5 or f5.",
+    "Be2": "Bb7. If the bishop goes to f3, play e5."
+   },
+   "title": "After 1.e4 b6",
+   "map": "e4 b6"
+  },
+  "d4": {
+   "move": "2...Bb7",
+   "choice": null,
+   "names": {
+    "Nc3": "The main line",
+    "d5": "The closed diagonal",
+    "Bd3": "The bishop protects",
+    "f3": "The pawn guard",
+    "Nf3": "The forgotten pawn",
+    "e5": "The dark wall",
+    "c4": "Too many pawns",
+    "Nd2": "The knight you can't pin"
+   },
+   "tips": {
+    "Nc3": "e6 and Bb4. The pin takes away the defender of e4.",
+    "d5": "e6, then Bb4 and Nf6.",
+    "Bd3": "e6 and Nf6. Never f5 on this move!",
+    "f3": "e6, then d5 and c5. Trade bishops with Ba6.",
+    "Nf3": "Take on e4. Nobody protects it.",
+    "e5": "e6 and c5 against d4.",
+    "c4": "Take on e4. Nobody protects it.",
+    "Nd2": "e6 and c5, because there is nothing to pin."
+   },
+   "title": "Main line 2.d4",
+   "map": "e4 b6 d4 Bb7"
+  },
+  "queen": {
+   "move": "1...b6",
+   "choice": null,
+   "names": {
+    "c4": "The big centre",
+    "Bf4": "The London System",
+    "e4": "Back to the main course",
+    "Nf3": "The quiet knight",
+    "e3": "The stone wall",
+    "Nc3": "The knight in front of the pawn"
+   },
+   "tips": {
+    "c4": "Bb7, e6 and Bb4. After e4 and Bd3 play f5!",
+    "Bf4": "Bb7, e6 and Nf6, then hunt the bishop with Nh5.",
+    "e4": "Bb7. You know this from 1.e4 b6 2.d4.",
+    "Nf3": "Bb7, e6 and Nf6, then castle.",
+    "e3": "Bb7, e6 and Nf6. Fight for the square e4.",
+    "Nc3": "Bb7 and Nf6 to stop e4, then e6 and Bb4."
+   },
+   "title": "Against 1.d4",
+   "map": "d4 b6"
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 16,
+   "text": "Your bishops and knight attack the big centre, and then the pawn on c5 hits d4."
+  },
+  "start-free": {
+   "show": 6,
+   "text": "White forgets the pawn on e4, and your bishop takes it on move three."
+  },
+  "start-pin": {
+   "show": 12,
+   "text": "The pinned knight can't protect e4, so you trade on c3 and win the pawn."
+  },
+  "start-castle": {
+   "show": 14,
+   "text": "White castles too early, and your knight and bishop win the pawn on e4."
+  },
+  "start-rook": {
+   "show": 10,
+   "text": "White opens the long diagonal, and your bishop takes on g2 and then the rook."
+  },
+  "start-fork": {
+   "show": 10,
+   "text": "One knight jump attacks White's queen and bishop at the same time."
+  },
+  "start-storm": {
+   "show": 14,
+   "text": "The f-pawn opens the long diagonal, and your king is safe on f8 while the rook falls."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 b6",
+   "intro": "The Owen Defence is playable, but Stockfish likes White a bit more here (about +0.6 to +0.9) than against the Caro-Kann. Its strength is that few people know it, and White's most natural moves often lose a pawn. Learn three ideas: the bishop on b7 attacks e4, the bishop on b4 pins the knight, and g2 is weak when White's bishop has left f1."
+  },
+  {
+   "id": "pin",
+   "title": "The main line: knight to c3",
+   "moves": "1.e4 b6 2.d4 Bb7 3.Nc3 e6",
+   "intro": "This is the position you will see most often, and it also comes from 2.Nf3 and 2.Nc3. White protects e4 with the knight, so you pin that knight with ...Bb4 and attack e4 with ...Nf6. White often loses the pawn within six moves."
+  },
+  {
+   "id": "nf3",
+   "title": "White develops first: 2.Nf3",
+   "moves": "1.e4 b6 2.Nf3 Bb7",
+   "intro": "More than one in four players brings out the knight first. It does not protect e4, so your bishop attacks something at once. Look at e4 on every move, pin a knight on c3, and answer a bishop on c4 with ...d5."
+  },
+  {
+   "id": "space",
+   "title": "White closes the diagonal: 3.d5",
+   "moves": "1.e4 b6 2.d4 Bb7 3.d5 e6",
+   "intro": "About one in four players answers 2...Bb7 with this push. White wants to shut out your bishop, but the pawn needs protection. Attack it with ...e6, pin with ...Bb4 and look for ...Nxe4."
+  },
+  {
+   "id": "bd3",
+   "title": "The bishop protects: 3.Bd3",
+   "moves": "1.e4 b6 2.d4 Bb7 3.Bd3 e6",
+   "intro": "This is White's best third move, played by one in five. White has a small, lasting edge, so you need patience. Attack e4 with ...Nf6 and d4 with ...c5, and remember that nobody protects g2."
+  },
+  {
+   "id": "bc4",
+   "title": "The bishop and queen aim at f7: 2.Bc4",
+   "moves": "1.e4 b6 2.Bc4 Bb7",
+   "intro": "One in ten players hopes for a quick mate on f7. One pawn move, ...e6, stops every threat. After that White's bishop and queen are targets for your pawn on d5 and your knight on e5."
+  },
+  {
+   "id": "side",
+   "title": "Other second moves",
+   "moves": "1.e4 b6 2.Nc3, 2.f4, 2.d3 and others",
+   "intro": "Everything else after 1...b6. The setup stays the same: ...Bb7, ...e6 and ...Bb4 against a knight on c3. Two moves get a special answer: the early queen (2.Qf3) and the bishop on f3."
+  },
+  {
+   "id": "more",
+   "title": "Other third moves",
+   "moves": "1.e4 b6 2.d4 Bb7 3.f3, 3.Nf3, 3.e5 and others",
+   "intro": "The rare third moves. Two of them simply leave e4 without a defender. Against the solid ones you attack d4 with ...c5 or take the centre with ...d5."
+  },
+  {
+   "id": "queen",
+   "title": "Against 1.d4",
+   "moves": "1.d4 b6",
+   "intro": "The same first move works against the queen's pawn. If White takes the whole centre, you attack it with ...Bb4 and ...f5. If White plays quietly, you get an easy game with the bishop on b7."
+  }
+ ]
+}
