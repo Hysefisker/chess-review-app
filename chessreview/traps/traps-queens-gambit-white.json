@@ -1,0 +1,14 @@
+{
+ "opening": "Queen's Gambit and Slav",
+ "color": "white",
+ "courses": ["slav"],
+ "order": 10,
+ "start": "1.d4 d5 2.c4",
+ "starts": ["1.d4 d5 2.c4", "1.d4 c6 2.c4 d5", "1.c4 c6 2.d4", "1.Nf3 d5 2.d4 Nf6 3.c4", "1.d4 d5 2.Nf3 Nf6 3.c4", "1.Nf3 d5 2.c4 c6 3.d4", "1.d4 Nf6 2.c4"],
+ "intro": [
+  "You offer the c-pawn and get a big centre for it. Most traps here punish two habits of Black: holding on to the pawn on c4 with ...b5, and bringing out the bishop from c8 too early.",
+  "Look for three things: a queen check on a4 that also attacks something on b4 or a5, the queen on b3 when b7 and d5 need protection at the same time, and the knight jump to d5 or b5 with a fork on c7.",
+  "The pack also has traps against the Indian defences, where Black starts with 1...Nf6."
+ ],
+ "also": []
+}

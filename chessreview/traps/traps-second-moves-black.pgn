@@ -1,0 +1,1025 @@
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-bg5"]
+[Line "The Stafford mate"]
+
+{ White pins your knight. You let the queen go and mate with two bishops and a knight. } 1. e4 e5 2. Nf3 Nf6
+3. Nxe5 Nc6 { The Stafford Gambit. You give a pawn for fast pieces. It is not fully sound: with good moves
+White is clearly better. } 4. Nxc6 dxc6 5. d3 Bc5 { You look at f2. A good opponent plays 6.Be2 and is about
+two pawns better. } 6. Bg5 $2 { It pins the knight and looks strong. } 6... Nxe4 $1 { The pinned knight moves
+anyway. White is lost already. } 7. Bxd8 $4 { White takes the queen. } 7... Bxf2+ { The king has one square. }
+8. Ke2 Bg4# { Mate. The knight covers d2, and the bishops cover the rest. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-e5-d3"]
+[Line "The queen on d1 has one guard"]
+
+{ White attacks your knight on e4 with the d-pawn. You leave it there and win the queen. } 1. e4 e5 2. Nf3 Nf6
+3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 { The knight jumps forward. The best answer is 6.d4, and White is clearly
+better. } 6. d3 $2 { It attacks the knight, but f2 is weak. } 6... Bc5 $1 { You threaten f2. The knight does
+not have to move. } 7. dxe4 { White takes it and opens the d-file. } 7... Bxf2+ $1 { If the king takes at
+once, your queen takes on d1. } 8. Ke2 { The king tries to stay near the queen. } 8... Bg4+ 9. Kxf2 Qxd1 { The
+queen is yours for two small pieces. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-bc4-castle"]
+[Line "Double check by the knight"]
+
+{ White castles into your attack. Queen, bishop and knight finish it on the h-file. } 1. e4 e5 2. Nf3 Nf6 3.
+Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Bc4 { It looks active, but the simple 6.h3 was better. } 6... Ng4 { You
+hit f2. } 7. O-O { Two players out of three castle here. } 7... Qh4 { You threaten mate on h2. } 8. h3 Nxf2 {
+You take on f2 and threaten a check on h3. White is already worse, and the best try is 9.Bxf7+. } 9. Qf3 $4 {
+It looks at f2 and f7 and misses what the knight can do. } 9... Nxh3+ { Double check, from the knight and the
+bishop on c5. } 10. Kh1 Nf2+ { Double check again, now from the queen and the knight. } 11. Kg1 Qh1# { The
+knight protects the queen. Mate. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-nc3-d3"]
+[Line "The bishop lands on e3"]
+
+{ White plays two normal moves, and you win the pawn back with the better game. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 { You look at f2. White should stop your knight with 6.h3, and then White is
+clearly better. } 6. d3 $2 { A normal move. But now nothing stops the jump to g4. } 6... Ng4 { You attack f2,
+and there is no good way to protect it. } 7. Be3 { White blocks the bishop. } 7... Nxe3 8. fxe3 Bxe3 { You
+have the pawn back and two bishops. White can't castle on the king's side while your bishop stands on e3. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-h2"]
+[Line "The knight on g4 is poison"]
+
+{ White takes your knight, the h-file opens, and the queen mates on h2. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4.
+Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 { You protect g4 for the knight. It is a gamble: after 7.c3 White is clearly
+better. } 7. O-O { White castles to where your pieces look. } 7... Ng4 8. h3 { White asks the knight to leave.
+} 8... Qd6 $1 { You leave it there and threaten mate on h2. The only good move is 9.e5, and the game is level.
+} 9. hxg4 $4 { A free knight. } 9... hxg4 { Now the rook helps on the h-file. } 10. Bxg4 Qh2# { The rook
+protects the queen. Mate. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-g3"]
+[Line "The f-pawn is pinned"]
+
+{ The same attack with a knight on c3. White stops the mate on h2 and is mated on g3. } 1. e4 e5 2. Nf3 Nf6 3.
+Nxe5 Nc6 4. Nxc6 dxc6 5. Nc3 Bc5 6. Be2 h5 7. O-O Ng4 8. h3 Qd6 { You threaten mate on h2. White must play
+9.e5. } 9. hxg4 $4 { Taking opens the h-file. } 9... hxg4 { Mate on h2 is threatened again, now with the rook
+behind the queen. } 10. g3 { It stops the mate on h2. } 10... Qxg3# { The pawn on f2 can't take, because your
+bishop on c5 pins it. Mate. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-bxh3"]
+[Line "A bishop for the h-file"]
+
+{ White plays h3 early to keep you out, and your bishop takes it. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6
+dxc6 5. d3 Bc5 6. Be2 h5 7. h3 Qd6 { The queen looks at g3 and h2. This is a big risk: after the calm 8.Nd2
+White is much better. } 8. O-O $2 { White castles too early. } 8... Bxh3 $1 { You take the pawn. White should
+leave the bishop alone. } 9. gxh3 $4 { White takes it. } 9... Qg3+ { The pawn on f2 is pinned and can't take.
+} 10. Kh1 Qxh3+ 11. Kg1 Ng4 { You threaten mate on h2. If White takes the knight, the h-file opens for your
+rook. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-qh4"]
+[Line "The pawn move that comes too late"]
+
+{ White attacks the knight on g4, and it takes on f2. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5
+6. Be2 Ng4 7. O-O Qh4 { You threaten mate on h2. White should take the knight with 8.Bxg4 and is clearly
+better. } 8. h3 $2 { It stops the mate, but not the blow on f2. } 8... Nxf2 { You attack the queen and h3. }
+9. Rxf2 Bxf2+ { You have a rook and a pawn for the knight. } 10. Kh1 Bxh3 $1 { One more pawn. If White takes
+the bishop, your queen mates on h3. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-f3"]
+[Line "A knight jumps to f2"]
+
+{ White drives your knight away with the f-pawn. The knight goes forward. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4.
+Nxc6 dxc6 5. d3 Bc5 6. Be2 Ng4 { You attack f2. White should take with 7.Bxg4 and is clearly better. } 7. f3
+$4 { It attacks the knight, but leaves f2 empty. } 7... Nf2 $1 { Queen and rook are attacked, and the bishop
+protects the knight. } 8. Qd2 Nxh1 { You have won a rook. If the queen goes to g5, your queen comes to d4. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-nd2"]
+[Line "The knight on d2 is in the way"]
+
+{ White develops the knight to d2 and blocks the bishop that could have helped. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Nc6 4. Nxc6 dxc6 5. d3 Bc5 { You look at f2. Best is 6.Be2, and White is clearly better. } 6. Nd2 $2 { It
+looks solid, but now g4 is free for your knight. } 6... Ng4 { You attack f2. If the queen takes the knight,
+your bishop takes the queen. } 7. Qf3 { White protects f2 and looks at f7. } 7... Nxf2 { The knight takes all
+the same, because the bishop protects it. } 8. Rg1 { The rook runs into the bishop's line. } 8... Nxd3+ { The
+knight leaves with check and opens the line to g1. } 9. cxd3 Bxg1 { You have a rook for a knight, and White's
+king can't find a home. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-h3"]
+[Line "The check that opens the d-file"]
+
+{ White spends a move on h3. You give a bishop on f2, and the king may not choose freely. } 1. e4 e5 2. Nf3
+Nf6 3. Nxe5 Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. h3 { White keeps your knight out of g4. } 6... Bxf2+ $5 { You give
+the bishop for a pawn. } 7. Kxf2 Nxe4+ { The second offer. After the calm 8.Kf3 White is clearly better. } 8.
+dxe4 $4 { White takes again and opens the line to the queen. } 8... Qxd1 { A queen for two small pieces. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-bc4-f7"]
+[Line "The sacrifice on f7 falls flat"]
+
+{ White gives the bishop on f7 and wins the knight on e4 back, or so it seems. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Nc6 4. Nxc6 dxc6 5. Bc4 Nxe4 { You have your pawn back. After 6.O-O the game is level. } 6. Bxf7+ $2 { White
+hopes for a check on h5. } 6... Kxf7 { You take, and the king is safe enough. } 7. Qh5+ g6 { The pawn blocks
+and attacks the queen. } 8. Qe5 { Knight and rook are attacked at the same time. } 8... Nf6 { One move saves
+both. You have a whole piece for a pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-d4-castle"]
+[Line "Castling gives the d-pawn away"]
+
+{ White gives back the pawn and hopes for the e-file. Your knight leaves just in time. } 1. e4 e5 2. Nf3 Nf6
+3. Nxe5 Nc6 4. Nxc6 dxc6 5. d4 Nxe4 6. Bd3 Qxd4 { You take a second pawn. It is risky, because 7.Qe2 attacks
+the knight and White is better. } 7. O-O $2 { White wants to play the rook to e1 next. } 7... Nc5 $1 { The
+knight leaves before the rook comes, and it attacks the bishop. You are a pawn ahead. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-d4-f3"]
+[Line "The open door on h4"]
+
+{ White attacks the knight on e4 with the f-pawn and forgets the check on h4. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Nc6 4. Nxc6 dxc6 5. d4 Nxe4 { You have the pawn back. After 6.Bd3 the game is level. } 6. f3 $2 { It attacks
+the knight and opens the line to the king. } 6... Qh4+ { The check comes first. White does best to walk with
+7.Ke2. } 7. g3 Nxg3 $1 { The pawn on h2 is pinned to the rook. } 8. hxg3 Qxh1 { You have a rook and two pawns
+for the knight and your pawn on e5. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-bd3"]
+[Line "The h-file opens by itself"]
+
+{ White puts the bishop on d3 and castles. Your h-pawn and knight do the rest. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Nc6 4. Nxc6 dxc6 5. Bd3 Bc5 6. O-O h5 { You prepare the knight jump to g4. } 7. h3 { White wants to stop it. }
+7... Ng4 $1 { It comes all the same. White should leave it alone and play 8.e5. } 8. hxg4 $2 { White takes the
+knight. } 8... hxg4 { The rook on h8 now looks at the king. } 9. g3 { White makes room on g2. } 9... Qg5 { The
+queen is on her way to the h-file, and White has no good defence. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-e5-bd3"]
+[Line "The wrong way out of check"]
+
+{ White swaps the strong knight. Your queen takes back with check and then takes on g2. } 1. e4 e5 2. Nf3 Nf6
+3. Nxe5 Nc6 4. Nxc6 dxc6 5. e5 Ne4 6. Bd3 Qd4 { You protect the knight and look at f2. White should simply
+castle. } 7. Bxe4 Qxe4+ { You take back with check. White should play 8.Kf1 and keep g2 protected. } 8. Qe2 $2
+{ It offers a queen swap and forgets g2. } 8... Qxg2 { You win a pawn and attack the rook. } 9. Rf1 Bh3 { You
+attack the rook again, and you can castle on the queen's side. White is in great trouble. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-rxh2"]
+[Line "The rook gives itself up on h2"]
+
+{ White takes the knight on g4. Your rook goes in on h2 and pulls the king out. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Nc6 4. Nxc6 dxc6 5. d3 Bc5 6. Be2 h5 7. O-O Ng4 8. Bxg4 hxg4 9. Nc3 { It develops, but 9.Bf4 was needed to
+guard h2. } 9... Rxh2 $1 { You offer a whole rook. White should not take it and play 10.Bf4. } 10. Kxh2 $4 {
+The king takes. } 10... Qh4+ { The queen comes with check. } 11. Kg1 g3 $1 { You threaten mate on h2. The pawn
+on f2 can't take, because the bishop on c5 pins it. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-be3"]
+[Line "The bishop swap opens the king"]
+
+{ White wants to swap your strong bishop and loses the cover of h2. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nc6 4. Nxc6
+dxc6 5. d3 Bc5 6. Be2 h5 7. O-O Ng4 8. Bxg4 hxg4 { You gave up the knight for the bishop, and the h-file is
+open. White should play 9.Bf4. } 9. Be3 $2 { It closes the line to f2, but h2 stays weak. } 9... Bxe3 { You
+swap. } 10. fxe3 Qh4 { You attack h2 with queen and rook. } 11. Qe2 Qxh2+ { You are in. After the king goes to
+f2, your g-pawn comes to g3 with check. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "stafford-nf7"]
+[Line "The fork without a fork"]
+
+{ White takes on f7 and not on c6. You lose the right to castle and win a piece. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Nc6 { You offer a swap. White should take with 4.Nxc6 and is clearly better. } 4. Nxf7 $2 { White dreams of a
+king hunt. } 4... Kxf7 { You take. There is no hunt yet. } 5. Bc4+ d5 $1 { You give a pawn to close the line.
+} 6. exd5 b5 $1 { The bishop is asked to leave the diagonal. } 7. Bxb5 Qxd5 { Queen against bishop and g2 at
+once. White has pawns for the piece, and you have all the play. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "copy-qh5-e7"]
+[Line "The queen pulls the knight back"]
+
+{ White attacks f7 with queen and knight. You answer with a quiet queen move and win a piece. } 1. e4 e5 2.
+Nf3 Nf6 3. Nxe5 Nxe4 { You copy White. It is a little risky: after 4.Qe2 White is better. } 4. Qh5 { White
+threatens mate on f7. } 4... Qe7 $1 { You guard f7 and attack the knight. After 5.d3 the game is about level.
+} 5. Nxf7 $2 { White takes a pawn and thinks your queen must take back. } 5... Nf6+ $1 { The knight opens the
+e-file with check and attacks the queen. } 6. Qe2 Qxe2+ { You swap queens first. } 7. Bxe2 Kxf7 { Now the
+knight falls. A piece for a pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "copy-mate"]
+[Line "The rook is the bait"]
+
+{ White takes a pawn and a rook with checks. Your knight opens the e-file, and it is mate. } 1. e4 e5 2. Nf3
+Nf6 3. Nxe5 Nxe4 4. Qh5 g6 { You attack the queen. Here 4...Qe7 is safer, because now White gets a small plus
+with 5.Qe2. } 5. Nxg6 $2 { White counts on the pin along the h-file. } 5... fxg6 $1 { You take with the
+f-pawn, and the h-pawn still shields the rook. } 6. Qe5+ { King and rook are attacked. } 6... Qe7 { You block
+and get your own threat on the e-file. } 7. Qxh8 { The rook is gone. } 7... Nc3+ $1 { The knight steps away
+with check from your queen. } 8. Be2 Qxe2# { The knight protects the queen. Mate. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "copy-nf7"]
+[Line "The knight takes too much"]
+
+{ White takes on f7 and h8. In the meantime your knight takes the queen. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nxe4 {
+You copy White. After 4.Qe2 you have to play well and are a little worse. } 4. Nxf7 $2 { White forks queen and
+rook. } 4... Qe7 $1 { The queen steps onto the e-file, behind your knight. } 5. Nxh8 { White takes the rook. }
+5... Nc3+ { Check from the queen, and the knight attacks the queen on d1. } 6. Be2 Nxd1 { A queen for a rook.
+The white knight on h8 will have trouble getting out. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "copy-f3"]
+[Line "The f-pawn asks the wrong question"]
+
+{ White attacks your knight with the f-pawn. The answer is a check. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5 Nxe4 { You
+copy White. The strong move now is 4.Qe2. } 4. f3 $2 { It attacks the knight and opens the king's diagonal. }
+4... Qh4+ { First the check. } 5. g3 Nxg3 { The pawn on h2 is pinned to the rook. } 6. hxg3 { White takes
+because there is nothing better. } 6... Qxg3+ { You take with check. The rook on h1 is not for you this time.
+} 7. Ke2 Qxe5+ { The knight falls with check. You are two pawns ahead, and White's king stands in the open. }
+*
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "copy-d3-f4"]
+[Line "White protects the wrong piece"]
+
+{ Both knights are attacked. White protects one of them with the f-pawn and loses a rook. } 1. e4 e5 2. Nf3
+Nf6 3. Nxe5 Nxe4 4. d3 Qe7 { You attack the knight on e5. White should take your knight, you take the other
+one, and White is a little better. } 5. f4 $2 { It protects the knight and opens the way to the king. } 5...
+Qh4+ $1 { The queen moves again, now with check. } 6. g3 Nxg3 { Once more the h-pawn is pinned. } 7. hxg3 Qxh1
+{ You have a rook for a knight. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "copy-bd3"]
+[Line "The knight takes on f2 and wins"]
+
+{ White attacks your knight with the bishop. The knight takes on f2 and attacks queen and rook. } 1. e4 e5 2.
+Nf3 Nf6 3. Nxe5 Nxe4 4. d4 d6 { You ask the knight to leave. After 5.Nf3 you have a normal Petrov. } 5. Bd3 $2
+{ White attacks your knight and leaves the own one where it is. } 5... Nxf2 $1 { Queen, rook and bishop are
+attacked. } 6. Bb5+ { The bishop saves itself with check. } 6... c6 { You block and attack the bishop. } 7.
+Kxf2 dxe5 { The knights are gone. You are a pawn ahead, the bishop is attacked, and White can't castle. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "qe7-bd3"]
+[Line "The bishop on d3 leaves the e-file open"]
+
+{ Your queen stands behind the knight on the e-file. One step of the knight wins the queen. } 1. e4 e5 2. Nf3
+Nf6 3. Nxe5 Qe7 { A rare move that wins the pawn back. } 4. d4 d6 5. Nf3 Nxe4 { The pawn is back, and your
+knight stands in front of the queen. White should play 6.Be2 and is a little better. } 6. Bd3 $4 { White
+attacks the knight and leaves the e-file open. } 6... Nc3+ { Check from the queen. The knight also attacks the
+queen on d1. } 7. Kd2 Nxd1 { White's queen is lost. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "petrov-g4"]
+[Line "The g-pawn leaves the king"]
+
+{ In the main line of the Petrov White attacks your bishop with two pawns. Your f-pawn opens the king's house.
+} 1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 Bg4 { You let the pawn on d5
+go and play for the attack. } 9. cxd5 f5 10. h3 Bh5 { The pin stays. White should play 11.Nc3. } 11. g4 $2 {
+White wants to end the pin. } 11... fxg4 { You open the f-file. White had to take back with 12.hxg4. } 12.
+Bxe4 $2 { White takes the strong knight. } 12... gxf3 { Your pawn takes a knight and comes close to the king.
+} 13. Kh1 Qh4 { You threaten to take on h3 and mate on g2. White can't hold this. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "petrov-f5"]
+[Line "The strong knight is not for sale"]
+
+{ White takes your knight on e4. The pawn that takes back attacks the pinned knight. } 1. e4 e5 2. Nf3 Nf6 3.
+Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4 Bg4 9. cxd5 f5 { You protect the knight and keep the
+pin. After 10.Nc3 White is a little better. } 10. Bxe4 $2 { White removes the knight. } 10... fxe4 { Your pawn
+attacks the pinned knight, and your rook gets the f-file. } 11. Qb3 { White moves the queen out of the pin. }
+11... exf3 { You are a piece ahead for a pawn, and your pawn on f3 stands right in front of the king. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "petrov-h5"]
+[Line "The bishop on g4 stays"]
+
+{ White attacks your bishop. You protect it with the h-pawn and wait for the h-file. } 1. e4 e5 2. Nf3 Nf6 3.
+Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bg4 7. O-O Nc6 8. h3 h5 $5 { You leave the bishop there. Quiet moves like
+9.Re1 are good for White. } 9. hxg4 { White takes it. } 9... hxg4 { The knight on f3 is attacked, and the
+h-file is open. White should play 10.Re1. } 10. Ne5 $4 { The knight moves into the centre and leaves the king
+alone. } 10... Nxe5 { You take it. White can take back, but the h-file is yours. } 11. dxe5 Qh4 { You threaten
+mate on the h-file. White can only delay it. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "petrov-ng5"]
+[Line "The pinned knight runs away"]
+
+{ White wants to win your pawn on e4 and moves the knight that covers the queen. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Nc6 7. O-O Bg4 { You develop fast and pin the knight. White should play 8.c4. }
+8. Bxe4 $2 { White swaps to win a pawn. } 8... dxe4 { Your pawn attacks the knight. } 9. Re1 { White pins the
+pawn to your king. } 9... f5 { You protect it. After 10.c3 you are a little better. } 10. Ng5 $4 { The knight
+escapes, and the queen behind it is forgotten. } 10... Bxd1 { The queen is gone. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "cochrane-qf3"]
+[Line "The wrong check in the Cochrane Gambit"]
+
+{ White gives a knight and a bishop for your king. One wrong check, and the attack is over. } 1. e4 e5 2. Nf3
+Nf6 3. Nxe5 d6 4. Nxf7 { The Cochrane Gambit: a knight for two pawns and your king in the open. } 4... Kxf7 5.
+Bc4+ d5 $1 { You give back a pawn to close the line. } 6. Bxd5+ Nxd5 { Two pieces ahead. White should play
+7.Qh5+ and win one of them back. } 7. Qf3+ $2 { King and knight are attacked, but the knight can move. } 7...
+Nf6 { It blocks the check and is safe. } 8. e5 { White attacks it again. } 8... Qe7 { The e-pawn is pinned to
+the king now and can't take. You are two pieces ahead for three pawns. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "cochrane-e5"]
+[Line "The Cochrane pawn goes too fast"]
+
+{ White pushes the e-pawn to chase your knight. The queens come off, and the attack is gone. } 1. e4 e5 2. Nf3
+Nf6 3. Nxe5 d6 4. Nxf7 Kxf7 5. d4 c5 { You hit the strong centre. White should play 6.Nc3 and keep the
+tension. } 6. e5 $2 { It attacks the knight, but the centre falls apart. } 6... dxe5 { You take. } 7. dxe5
+Qxd1+ { Without queens your king is safe. } 8. Kxd1 Ng4 { The knight attacks e5 and the fork square f2. You
+are a piece ahead for a pawn or two. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc4-castle-nxe5"]
+[Line "Légal's mate does not work here"]
+
+{ White has read about Légal's mate and gives the queen. Your d-pawn closes the bishop's line. } 1. e4 e5 2.
+Nf3 Nf6 3. Bc4 Nxe4 4. O-O d5 { You take the centre and attack the bishop. } 5. Bb3 Bg4 { You pin the knight.
+White should play 6.h3, and the game is about level. } 6. Nxe5 $4 { White offers the queen and hopes for mate
+on f7. } 6... Bxd1 { Take her. The pawn on d5 stops the bishop on b3, so there is no bishop check on f7. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc4-bxf7"]
+[Line "The king on g8 is at home"]
+
+{ White gives the bishop on f7 and wins it back too late. } 1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 { You take the
+pawn. After 4.d3 or 4.Qe2 the game is about level. } 4. Bxf7+ $2 { White wants to take on e5 with check. }
+4... Kxf7 { You take the bishop. } 5. Nxe5+ Kg8 { The king steps back. It is quite safe there. } 6. Qf3 { Mate
+on f7 is threatened, and the knight is attacked. } 6... Nf6 { One move answers both. You have a piece for a
+pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc4-bd3"]
+[Line "The queen comes to g5"]
+
+{ White attacks your knight with the bishop. Your queen attacks two things at once. } 1. e4 e5 2. Nf3 Nf6 3.
+Bc4 Nxe4 4. Nxe5 d5 { You attack the bishop. After 5.Be2 the game is about level. } 5. Bd3 $2 { It attacks the
+knight, but the knight on e5 has no protection. } 5... Qg5 $1 { You attack the knight on e5 and the pawn on
+g2. } 6. Bxe4 { White swaps one attacker. } 6... Qxe5 { You take the knight. The bishop on e4 is pinned to the
+king, so you win a piece. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc4-nf7"]
+[Line "The fork that costs a queen"]
+
+{ White forks queen and rook. Your queen goes to the e-file, and the knight takes revenge. } 1. e4 e5 2. Nf3
+Nf6 3. Bc4 Nxe4 4. Nxe5 d5 { You attack the bishop. White should step back with 5.Be2. } 5. Nxf7 $2 { White
+attacks queen and rook. } 5... Qe7 $1 { The queen leaves and stands behind your knight. } 6. Nxh8 { White
+takes the rook. } 6... Nc3+ { Check along the e-file, with an attack on the queen. } 7. Be2 Nxd1 { You have a
+queen for a rook. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc4-bb3"]
+[Line "Mate on f2 in eight moves"]
+
+{ White attacks your queen with the knight and gives up g2 and f2. } 1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 4. Nxe5
+d5 5. Bb3 { A natural square, but 5.Be2 was needed. } 5... Qg5 $1 { You attack the knight and g2. White does
+best with 6.Qe2, and you are still better. } 6. Nf3 $2 { The knight escapes and attacks the queen. } 6... Qxg2
+{ She takes on g2 and attacks the rook. } 7. Rg1 $4 { The rook attacks the queen. That was the last mistake. }
+7... Qxf2# { The knight on e4 protects the queen. Mate. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc4-d3-ng5"]
+[Line "The attack on f7 comes a move late"]
+
+{ White attacks f7 with bishop and knight, but your d-pawn has time to close the line. } 1. e4 e5 2. Nf3 Nf6
+3. Bc4 Nxe4 4. d3 Nf6 { The knight goes back. White should win the pawn back with 5.Nxe5, and the game is
+level. } 5. Ng5 $2 { It attacks f7 twice. } 5... d5 { You close the line with an attack on the bishop. } 6.
+Bb3 Bd6 { You are a clean pawn ahead, and the knight on g5 has to go when your h-pawn moves. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc4-qe2"]
+[Line "Two pieces in the middle"]
+
+{ White takes on d5 and hopes to win your knight back. Your queen and knight are too quick. } 1. e4 e5 2. Nf3
+Nf6 3. Bc4 Nxe4 4. Qe2 d5 { You protect the knight and attack the bishop. White should play 5.Nxe5. } 5. Bxd5
+$2 { White takes, because the queen attacks e4. } 5... Qxd5 { You take back, and the queen protects the
+knight. } 6. Nc3 { White attacks the queen. } 6... Nxc3 { You take the knight and attack White's queen. You
+are a whole piece ahead. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc5-re1"]
+[Line "The rook looks at the wrong square"]
+
+{ White puts the rook on e1 and takes away the guard of f2. } 1. e4 e5 2. Nf3 Bc5 { A rare answer. White can
+take on e5 and is clearly better. } 3. Bc4 Nf6 4. O-O Nxe4 { You take the pawn. After 5.Nc3 White has the
+better pieces. } 5. Re1 $2 { It attacks the knight, but the rook was the second guard of f2. } 5... Bxf2+ {
+You take with check and attack the rook. } 6. Kf1 Bxe1 { When the queen takes back, you have a rook and two
+pawns for the bishop, and your d-pawn can hit the other bishop. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "petrov-d4-nd4"]
+[Line "The knight on f2 opens the door"]
+
+{ White attacks your bishop with the knight. You give your own knight and get it back with a pawn on top. } 1.
+e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. dxe5 Bc5 { You attack f2 twice. White should play 5.Bc4 and is a little better.
+} 5. Nd4 $2 { It closes the bishop's line, but not the knight's. } 5... Nxf2 $1 { You attack queen and rook. }
+6. Kxf2 { The king has to take. } 6... Qh4+ { Queen and bishop now both look at d4. } 7. g3 Qxd4+ 8. Qxd4
+Bxd4+ { You have the piece back and are a pawn ahead. The pawn on e5 falls next. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "petrov-d4-be2"]
+[Line "The check on f2 is free"]
+
+{ White develops the bishop to e2 and does not see that f2 is attacked twice. } 1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4
+4. dxe5 Bc5 { You attack f2 with bishop and knight. White should play 5.Bc4. } 5. Be2 $2 { A normal move that
+forgets f2. } 5... Bxf2+ { You take the pawn with check. The knight protects the bishop. } 6. Kf1 d5 { You
+protect the knight and open the other bishop. You are a pawn ahead, and White can't castle. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "knights-nh4"]
+[Line "No square for the knight on h4"]
+
+{ Your e-pawn chases the knight to the edge, and the g-pawn catches it. } 1. e4 e5 2. Nf3 Nf6 3. Nc3 d5 { A
+sharp answer. White can take twice and is a little better with the right moves. } 4. exd5 Nxd5 5. Nxd5 Qxd5 {
+Your queen stands strong in the centre. White should play 6.d4. } 6. Be2 $2 { A quiet move. It allows the pawn
+push. } 6... e4 { You attack the knight. It should go home with 7.Ng1, as ugly as that is. } 7. Nh4 $2 { The
+knight goes to the edge. } 7... g5 { Every square is covered: your e-pawn guards f3, and your queen and bishop
+guard f5. You win the knight. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-false-legal"]
+[Line "The knight on c6 sees it all"]
+
+{ White plays Légal's trick, but your knight on c6 protects everything. } 1. e4 e5 2. Nf3 d6 3. Bc4 Bg4 4. Nc3
+Nc6 $1 { This move takes the trick away. White should play 5.h3. } 5. Nxe5 $2 { White hopes that you take the
+queen. } 5... Nxe5 $1 { You take the knight. It protects your bishop on g4 and attacks the one on c4. } 6.
+Qxg4 { White did not look again. } 6... Nxg4 { You have a queen and a knight for a bishop and a pawn. And if
+the queen stays at home, you are still a piece ahead. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-early-legal"]
+[Line "The trick without the second knight"]
+
+{ White gives the queen one move too soon. There is no knight that could mate on d5. } 1. e4 e5 2. Nf3 d6 3.
+Bc4 Bg4 { You pin the knight. White should play 4.h3 or 4.c3. } 4. Nxe5 $2 { Légal's idea, but the knight on
+b1 has not moved yet. } 4... Bxd1 { You can take. Look first, and then trust what you see. } 5. Bxf7+ Ke7 {
+The mating move would be a knight on d5, and there is none. } 6. Kxd1 dxe5 { You have a queen and a knight for
+a bishop and two pawns. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-two-queens"]
+[Line "The queen on d8 takes the knight"]
+
+{ White gives the bishop on f7 and wants to win g4 with a knight check. Your queen sees g5. } 1. e4 e5 2. Nf3
+d6 3. Bc4 Bg4 4. d4 exd4 { You take the pawn and keep the pin. White should play 5.c3 or take back. } 5. Bxf7+
+$2 { White plans a check on g5 and then the bishop on g4. } 5... Kxf7 { You take. } 6. Ng5+ { The queen on d1
+now attacks g4. } 6... Qxg5 $1 { You take the knight. The bishop on c1 takes your queen, and your bishop takes
+White's. } 7. Bxg5 Bxd1 { The queens are off. When White's king takes the bishop, you are still a piece ahead.
+} *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-ng5-nf7"]
+[Line "The knight throws itself on f7"]
+
+{ White jumps to g5 before the bishop is out. You attack the knight, and it has to choose. } 1. e4 e5 2. Nf3
+d6 3. d4 exd4 { You swap in the centre. White should take back. } 4. Ng5 $6 { White wants to attack f7. } 4...
+h6 { You ask the knight. It should go home with 5.Nf3. } 5. Nxf7 $2 { Three players out of four do this. }
+5... Kxf7 { You take. } 6. Bc4+ Kg6 { It looks dangerous, but White has too few pieces out. } 7. Qxd4 Nf6 {
+You develop, and the king can later go to h7. You have a piece for a pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-bg5-mirror"]
+[Line "The pin against the pin"]
+
+{ White answers your pin with the same pin. You are one move faster. } 1. e4 e5 2. Nf3 d6 3. d3 Bg4 { You pin
+the knight. White should play 4.Be2 or 4.h3. } 4. Bg5 $2 { White copies you and attacks your queen. } 4...
+Bxf3 $1 { You take a knight and attack the queen. } 5. Bxd8 { White takes your queen. } 5... Bxd1 { You take
+White's. The knight is the extra piece, and both bishops can still run. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-qa5"]
+[Line "A queen check finds the loose piece"]
+
+{ White wins a pawn in the centre, and your queen takes the knight with a fork. } 1. e4 e5 2. Nf3 d6 3. d4 c6
+{ A quiet move that sets a trap. It is risky, because White can win a pawn. } 4. dxe5 dxe5 { You take back.
+White should first swap queens with 5.Qxd8+ and then take on e5. } 5. Nxe5 $2 { White takes in the wrong
+order. } 5... Qa5+ { King and knight are attacked along two lines. } 6. Nc3 Qxe5 { The knight is yours for a
+pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-noah"]
+[Line "The pawns catch the bishop"]
+
+{ White keeps the bishop on the long way round. Your a-pawn and b-pawn close the door. } 1. e4 e5 2. Nf3 d6 3.
+Bb5+ c6 4. Ba4 b5 5. Bb3 a5 { You threaten to trap the bishop with the a-pawn. White needs 6.a4. } 6. O-O $2 {
+White castles and does not see it. } 6... a4 { The bishop has no square left. } 7. Bxf7+ { It sells itself for
+a pawn. } 7... Kxf7 { You have a bishop for a pawn. The king can go back to e8 when it has to. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-bg5-nxe4"]
+[Line "The bishop on g5 is loose"]
+
+{ White pins your knight, but the pin does not hold. Your knight takes in the centre. } 1. e4 e5 2. Nf3 d6 3.
+d4 exd4 4. Nxd4 Nf6 5. Nc3 Be7 6. Bc4 O-O 7. Bg5 $2 { White pins the knight. Castling was better. } 7... Nxe4
+$1 { The knight takes a pawn and uncovers the bishop on e7. } 8. Bxe7 Qxe7 { You are a pawn ahead. White
+should play 9.Nd5 to get some play for it. } 9. Nxe4 $2 { White takes the knight and thinks it is free. } 9...
+Qxe4+ { You take back with check. The queen also attacks g2 and the knight on d4. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "philidor-no-fried-liver"]
+[Line "A Fried Liver without the liver"]
+
+{ White gives a knight on f7 as in the famous attack, but here your queen's knight is not in danger. } 1. e4
+e5 2. Nf3 d6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 h6 { You ask the knight. White should play 6.Nf3, and after the push
+to e4 you have good play for the pawn. } 6. Nxf7 $2 { White knows the Fried Liver Attack. } 6... Kxf7 { You
+take. White has no quick queen check that also wins a piece. } 7. O-O Bd6 { You develop and keep the piece.
+You have a knight for two pawns. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "elephant-nb4"]
+[Line "The knight jumps into the pawns"]
+
+{ White's knight goes to d5 and has no good way back. } 1. e4 e5 2. Nf3 d5 { The Elephant Gambit. After 3.exd5
+White is better, so it is a small risk. } 3. Nc3 d4 { You push and attack the knight. It should go back with
+4.Nb1 or 4.Ne2. } 4. Nd5 $2 { One player in five goes forward. } 4... c6 { The knight is attacked and has only
+bad squares. } 5. Nb4 { It attacks nothing here. } 5... Bxb4 { You take it. } 6. c3 Bd6 { The bishop goes
+back. You are a knight ahead. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "elephant-nf7-qf3"]
+[Line "The queen checks on the wrong file"]
+
+{ White gives a knight for the pawn on f7. The follow-up has to be exact, and it is not. } 1. e4 e5 2. Nf3 d5
+3. Nxe5 Bd6 { You develop and attack the knight. } 4. Nxf7 $2 { White gives the knight for pawns and a check.
+The calm 4.d4 was better. } 4... Kxf7 { You take. White should now play 5.Qh5+ and then win the pawn on d5. }
+5. Qf3+ $2 { This check attacks d5 too, but your knight comes out. } 5... Nf6 { It blocks the check and
+protects d5. } 6. e5 { A fork of knight and bishop. } 6... Bxe5 { The bishop just takes the pawn. You are a
+piece ahead for a pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "elephant-ba4"]
+[Line "The queen hits g2 and e5"]
+
+{ White keeps the bishop on a4 and lets you take in the centre. } 1. e4 e5 2. Nf3 d5 3. Bb5+ c6 { You attack
+the bishop. White should play 4.Be2, and the game is about level. } 4. Ba4 $2 { Almost every second player
+goes here. } 4... dxe4 { You take the pawn and attack the knight. } 5. Nxe5 Qg5 $1 { You attack the knight and
+g2. White can't protect both well. } 6. d4 Qxg2 { You are a pawn ahead and attack the rook. } 7. Rf1 Bh3 { Now
+rook and king are in trouble. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "elephant-qh5"]
+[Line "The queen on h5 does not protect e5"]
+
+{ White goes for f7. You attack the knight a second time and win it. } 1. e4 e5 2. Nf3 d5 3. exd5 e4 4. Ne5
+Qxd5 { You attack the knight. White should protect it with 5.d4. } 5. Qh5 $2 { White protects the knight and
+threatens mate on f7. } 5... Bd6 $1 { You attack the knight again. If the queen takes on f7 with check, your
+king goes to d8 and the knight is lost. } 6. Bb5+ c6 { The block also attacks the bishop. } 7. Bc4 Qxe5 { You
+have the knight. A check on f7 from the bishop is met by the king's move to e7. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "elephant-bb5"]
+[Line "The check that gives a knight away"]
+
+{ White checks to win time and forgets the knight on f3. } 1. e4 e5 2. Nf3 d5 3. exd5 e4 { Your pawn attacks
+the knight. White should play 4.Qe2 and is a little better. } 4. Bb5+ $2 { First a check, thinks White. } 4...
+c6 { You block and attack the bishop. Now two pieces hang. } 5. dxc6 bxc6 { The bishop is attacked once more.
+} 6. Ba4 exf3 { You have won a knight for a pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "latvian-fork-d5"]
+[Line "The d-pawn forks in the Latvian"]
+
+{ White plays two natural moves, and one pawn attacks bishop and knight. } 1. e4 e5 2. Nf3 f5 { The Latvian
+Gambit. It is risky: after 3.Nxe5 White is clearly better. } 3. Nc3 Nc6 { You protect e5. White should open
+the centre with 4.d4. } 4. Bc4 $2 { It looks natural, but the bishop and the knight will meet the same pawn. }
+4... fxe4 { You take. } 5. Nxe4 d5 { The fork. } 6. Ng3 { White saves the knight. } 6... dxc4 { You take the
+bishop. A piece ahead, with a strong centre. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "latvian-bf7"]
+[Line "The checks run out"]
+
+{ White has a strong position in the Latvian and throws it away with checks. } 1. e4 e5 2. Nf3 f5 3. Bc4 fxe4
+4. Nxe5 Qg5 { You attack the knight and g2. } 5. d4 Qxg2 { You take and attack the rook. White should play
+6.Qh5+, and that is good for White. } 6. Bf7+ $2 { A check with the wrong piece. } 6... Ke7 { The king is fine
+here, and your queen still attacks the rook. } 7. Bg5+ $2 { One more check. } 7... Qxg5 { The queen takes the
+bishop, and she is safe there. The bishop on f7 is in danger as well. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "latvian-nxe4"]
+[Line "Two white knights on one file"]
+
+{ White takes a pawn with the second knight, and both knights stand on the e-file. } 1. e4 e5 2. Nf3 f5 3. Nc3
+fxe4 4. Nxe5 Qf6 { You attack the knight. White should protect it with 5.d4 and is clearly better. } 5. Nxe4
+$2 { White attacks your queen with this knight. } 5... Qxe5 { You take the other one, and now the knight on e4
+is pinned to the king. } 6. Qe2 { White protects it and hopes to win the queen. } 6... d5 { You attack the
+knight again. You stay a piece ahead. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "latvian-qh5"]
+[Line "The rook on h8 has a guard"]
+
+{ White plays the famous check on h5 and takes the corner. Your queen on f6 protects it. } 1. e4 e5 2. Nf3 f5
+3. Nxe5 Qf6 { You attack the knight. After 4.Nc4 or 4.d4 White is clearly better. } 4. Qh5+ $2 { A well-known
+idea, but not here. } 4... g6 { You attack the queen. } 5. Nxg6 hxg6 $1 { You take, and the rook is attacked.
+} 6. Qxh8 { White takes the rook. } 6... Qxh8 { Your queen stood on the same diagonal. You have won a queen
+and a knight for a rook and two pawns. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "damiano-qh5"]
+[Line "Damiano with the queen on e7"]
+
+{ The pawn on f6 has a bad name, but you do not take the knight. Then the check on h5 fails. } 1. e4 e5 2. Nf3
+f6 $6 { A weak move. Use it only for fun: White is clearly better after the right answers. } 3. Nxe5 Qe7 $1 {
+Never take the knight here. White should go back with 4.Nf3. } 4. Qh5+ $2 { White plays what works after the
+capture on e5. } 4... g6 { Now the queen is attacked. } 5. Nxg6 Qxe4+ { First you take the pawn with check. }
+6. Be2 Qxg6 { Then the knight. You are a piece ahead for a pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc5-nxe5-g3"]
+[Line "The g-pawn opens the corner"]
+
+{ White attacks your queen with the g-pawn and loses a rook with check. } 1. e4 e5 2. Nf3 Bc5 3. Nxe5 Qh4 $5 {
+You threaten mate on f2. It is a big risk: after 4.d4 White is much better. } 4. g3 $2 { It attacks the queen
+and opens the way to the rook. } 4... Qxe4+ { You take with check and attack the knight and the rook. } 5. Be2
+$4 { The worst block. With 5.Qe2 White loses only the rook. } 5... Qxh1+ { You take the rook, and it is check
+again. } 6. Bf1 d6 { You attack the knight too. You are a whole rook ahead. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc5-d4-g3"]
+[Line "The same corner once more"]
+
+{ The centre is open, and White again attacks your queen with the g-pawn. } 1. e4 e5 2. Nf3 Bc5 3. d4 exd4 4.
+Nxd4 Qh4 { You attack e4. After 5.Nc3 White is clearly better. } 5. g3 $2 { A reflex that opens the long
+diagonal. } 5... Qxe4+ { Check, and the rook on h1 is attacked. } 6. Be3 { White protects the knight on d4 and
+gives up the rook. } 6... Qxh1 { You take it. White gets some play with a queen move to g4, but a rook is a
+rook. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc5-d4-bb5"]
+[Line "Three pieces on one square"]
+
+{ White pins your knight, but your bishop and queen take on d4 first. } 1. e4 e5 2. Nf3 Bc5 3. d4 exd4 4. Nxd4
+Qf6 { You attack d4 and look at f2. } 5. Be3 Nc6 { Now three pieces attack d4. White must protect it with
+6.c3. } 6. Bb5 $2 { White pins the knight and thinks the attack is over. } 6... Bxd4 { You take with the
+bishop first. } 7. Bxd4 Qxd4 { Two swaps, and you are a piece ahead. } 8. Qxd4 Nxd4 { The queens go too. Your
+knight attacks the bishop and the pawn on c2. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc5-d4-mate"]
+[Line "The move in between on e3"]
+
+{ White swaps a knight and then saves the other piece. Bishop and queen were aiming at f2 all the time. } 1.
+e4 e5 2. Nf3 Bc5 3. d4 exd4 4. Nxd4 Qf6 5. Be3 Nc6 6. Nxc6 { White swaps. } 6... Bxe3 $1 { You do not take
+back. The queen on f6 looks at f2 together with the bishop. White should play 7.fxe3. } 7. Nb4 $4 { White
+saves the knight and overlooks f2. } 7... Qxf2# { The bishop protects the queen. Mate. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "bc5-c3"]
+[Line "The pawn on f2 falls after all"]
+
+{ White plays slowly with the c-pawn and steps back at the wrong moment. } 1. e4 e5 2. Nf3 Bc5 3. c3 Nf6 { You
+attack e4 and give up e5. } 4. Nxe5 Qe7 { You attack the knight. White should protect it with 5.d4. } 5. Nf3
+$2 { It goes home and leaves e4 alone. } 5... Nxe4 { You take the pawn back and threaten f2. } 6. Qe2 { White
+pins the knight. } 6... Bxf2+ { You take with check. } 7. Kd1 Bb6 { You are a pawn ahead, and White's king has
+to walk. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "qf6-ng5"]
+[Line "The knight opens the f-file"]
+
+{ White attacks f7. The knight that leaves f3 was the one that guarded f2. } 1. e4 e5 2. Nf3 Qf6 $6 { Not a
+good square for the queen, but she looks down the f-file. } 3. Bc4 Bc5 { Queen and bishop both aim at f2. Only
+the knight on f3 stands between. White should play 4.c3. } 4. Ng5 $4 { White attacks f7 and opens the file. }
+4... Qxf2# { The bishop protects the queen. Mate on move four. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "qf6-nb3"]
+[Line "A knight that attacks the bishop"]
+
+{ White attacks your bishop and forgets the queen on f6. } 1. e4 e5 2. Nf3 Qf6 3. d4 exd4 4. Nxd4 Bc5 { You
+attack the knight twice. White should play 5.Nf3 or protect it with 5.c3 or 5.Be3. } 5. Nb3 $4 { It looks
+clever, because it attacks the bishop. } 5... Qxf2# { The bishop is still there and protects the queen. Mate.
+} *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "qf6-bg5"]
+[Line "The bishop on g5 is forgotten"]
+
+{ White attacks your queen and then takes back a pawn. The bishop stays without protection. } 1. e4 e5 2. Nf3
+Qf6 3. d4 exd4 4. Bg5 Qg6 { You step away and attack the bishop. Only the knight on f3 protects it, so White
+should take with 5.Qxd4. } 5. Nxd4 $2 { White takes with the wrong piece. } 5... Qxg5 { The guard has left,
+and the bishop falls. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "qe7-nd4"]
+[Line "The queen on c5 attacks two pieces"]
+
+{ White's knight is driven around the board until queen and pawn attack at the same time. } 1. e4 e5 2. Nf3
+Qe7 3. Bc4 Nf6 4. Ng5 d5 { You close the line to f7 and give a pawn. } 5. exd5 h6 6. Nf3 e4 { You push and
+attack the knight. White should castle, because the knight can be given for an attack. } 7. Nd4 $2 { It looks
+like a good square in the centre. } 7... Qc5 $1 { Knight and bishop are attacked. } 8. d3 { White protects the
+bishop. } 8... Qxd4 { You take the knight. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "qe7-bxd5"]
+[Line "The knight on g5 loses its guard"]
+
+{ White takes on d5 with the bishop. After the swap your queen takes on g5. } 1. e4 e5 2. Nf3 Qe7 3. Bc4 Nf6
+4. Ng5 d5 { You close the line to f7. White should take with the pawn, and the game is about level. } 5. Bxd5
+$2 { White takes with the bishop and keeps looking at f7. } 5... Nxd5 { You take, and your queen now sees g5.
+} 6. exd5 Qxg5 { The knight was alone. You are a piece ahead for a pawn. } *
+
+[Event "Traps"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "traps"]
+[Id "qe7-bb5"]
+[Line "White takes on c6 twice"]
+
+{ White checks on b5 and then takes everything on c6. You take back each time. } 1. e4 e5 2. Nf3 Nf6 3. Nxe5
+Qe7 4. d4 d6 { You attack the knight. White should go back with 5.Nf3. } 5. Bb5+ $2 { A check to win time. }
+5... c6 { You block, and now bishop and knight are both attacked. } 6. Nxc6 { White gives the knight for a
+pawn. } 6... bxc6 { You take it and attack the bishop. White should step back with 7.Bd3. } 7. Bxc6+ $2 {
+White counts on the rook in the corner. } 7... Nxc6 { The knight takes and covers everything. You have two
+pieces for three pawns. } *

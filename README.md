@@ -40,9 +40,12 @@ Type your Chess.com or Lichess name. There is no password: your games there are 
 - **Review:** up to five turning points per game. What went wrong, what was better, and a board to try it yourself.
 - **Practice:** exercises from your own games: tactics you missed, pieces you left hanging, openings that go wrong. What you get wrong comes back sooner.
 - **Progress:** what costs you the most games, compared with your opponents in the same games.
-- **Openings:** twelve courses for White and Black, with 1,173 lines. Start with the few you need most.
+- **Openings:** fourteen courses for White and Black, with 1,310 lines. Start with the few you need most.
+- **Traps:** 1,482 opening traps for both colours, in one list from the safest to the riskiest. Each shows what it wins, how many players fall for it, and where you stand if they see it.
 
 ![Openings: a level for how much you want to learn, and a course for each answer](docs/img/openings.png)
+
+![Traps: every trap with what it wins, how many fall for it and the risk](docs/img/traps.png)
 
 | Today | Progress |
 |---|---|

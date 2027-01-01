@@ -1,5 +1,12 @@
 # What is new
 
+## 1.1.0
+
+- New: **Traps**, next to Openings. 1,482 opening traps for both colours, sorted from the safest to the riskiest if the opponent plays perfectly. Each has notes and a drill, and comes back in Practice.
+- Every opening's page has a Traps tab: yours, and the ones to watch out for.
+- New: two courses for the Ponziani (1.e4 e5 2.Nf3 Nc6 3.c3), 81 lines for White and 56 for Black, built around traps.
+- A line that ends in mate now says "Checkmate".
+
 ## 1.0.0
 
 The first version for everyone.

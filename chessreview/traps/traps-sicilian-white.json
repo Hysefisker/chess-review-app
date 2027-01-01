@@ -1,0 +1,13 @@
+{
+ "opening": "Sicilian",
+ "color": "white",
+ "courses": ["sicilian"],
+ "order": 4,
+ "start": "1.e4 c5",
+ "intro": ["In the Sicilian Black often moves pawns on the side first, and the king stays in the middle for a long time. Most traps here use that.",
+  "Look out for three things: the check on f7 that pulls the king away from the queen on d8, the knight jump to d6, and a check on b5 or a4 that wins a knight without protection.",
+  "Black's knights like to go to e4, g4 and d4. Before you go on with your plan, always look whether such a knight still has a way back."],
+ "also": ["sicilian/start-open-file", "sicilian/start-greedy-queen", "sicilian/start-h-file-trap", "sicilian/start-lost-knight", "sicilian/mos-blunder", "sicilian/e6-pin",
+  "sicilian/e6-pin-castle", "sicilian/e6-fianchetto", "sicilian/e6-kick", "sicilian/e6-kan-d5", "sicilian/e6-alapin-d6", "sicilian/e6-small", "sicilian/side-okelly-e6",
+  "sicilian/side-d5-check", "sicilian/side-b6", "sicilian/side-e5-qe7", "sicilian/ros-e5-a6"]
+}

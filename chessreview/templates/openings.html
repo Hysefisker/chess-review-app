@@ -1,8 +1,9 @@
 {% extends "base.html" %}{% set page = "openings" %}
 {% block title %}Openings · Chess Review{% endblock %}
 {% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='openings.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='traps.css') }}">
 {% endblock %}
-{% block data %}data-course="{{ course }}"{% endblock %}
+{% block data %}data-course="{{ course }}" data-pack="{{ pack }}"{% endblock %}
 {% block main %}
 <main class="op-main openings">
   <div class="focusbar" id="focusbar" hidden><button class="op-x" id="leave" aria-label="Stop the drill">✕</button><div class="segs" id="segs"></div><b id="segs-text"></b></div>
@@ -37,6 +38,7 @@
     </div>
     <div class="op-panel">
       <div class="op-card op-note" id="note"></div>
+      <div class="op-card trap-facts" id="trap" hidden></div>
       <div class="op-card op-tabs-card">
         <div class="chips" id="tabs">
           <button class="chip on" data-tab="moves">Moves</button><button class="chip" data-tab="tree">Other moves</button><button class="chip" data-tab="engine">Engine</button>
@@ -48,4 +50,4 @@
   </section>
 </main>
 {% endblock %}
-{% block scripts %}<script src="{{ url_for('static', filename='openings.js') }}"></script>{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='traps.js') }}"></script><script src="{{ url_for('static', filename='openings.js') }}"></script>{% endblock %}

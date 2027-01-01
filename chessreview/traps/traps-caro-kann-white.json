@@ -1,0 +1,12 @@
+{
+ "opening": "Caro-Kann",
+ "color": "white",
+ "courses": ["french-caro"],
+ "order": 6,
+ "start": "1.e4 c6",
+ "intro": [
+  "Black opens with a quiet pawn move and wants to bring out the bishop from c8. That gives you two targets: the bishop on f5 or g4, which often has no protection, and the pawn on f7, which only the king protects.",
+  "Look for three things: a knight that can reach d6 while the pawn on e7 is pinned, a bishop that your pawns can chase, and a sacrifice on f7 followed by a knight check on e5 or g5."
+ ],
+ "also": ["french-caro/start-queen-sac", "french-caro/start-greek-caro", "french-caro/ck-bf5-c5", "french-caro/ck-c5-e6", "french-caro/ck-f6-punish", "french-caro/ck-e6-check", "french-caro/ck-c5-greek-g6"]
+}

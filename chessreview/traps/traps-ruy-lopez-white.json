@@ -1,0 +1,9 @@
+{
+ "opening": "Ruy Lopez",
+ "color": "white",
+ "courses": ["ruy-lopez"],
+ "order": 2,
+ "start": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+ "intro": ["The bishop on b5 pins or swaps the knight that protects e5. So first look whether the pawn on e5 can be taken.", "Many traps use the open e-file: your rook on e1 looks at the king, and a knight that steps aside gives check.", "Others hit f7 or the line from h5 to the king as soon as Black has moved the f-pawn."],
+ "also": ["ruy-lopez/start-pin", "ruy-lopez/start-discovered", "ruy-lopez/start-tarrasch", "ruy-lopez/start-nd4-fork", "ruy-lopez/start-late-a6", "ruy-lopez/start-centre-rolls", "ruy-lopez/a6-b5-legal", "ruy-lopez/a6-b5-nd4", "ruy-lopez/a6-bc5-castle", "ruy-lopez/a6-open-b5-nf6", "ruy-lopez/a6-x-nf6", "ruy-lopez/steinitz-late-a6", "ruy-lopez/berlin-bc5-roll", "ruy-lopez/berlin-bc5-d6", "ruy-lopez/berlin-nf6", "ruy-lopez/berlin-d5", "ruy-lopez/berlin-f5", "ruy-lopez/berlin-ng5", "ruy-lopez/berlin-d6-a6", "ruy-lopez/berlin-a6", "ruy-lopez/berlin-a6-queen", "ruy-lopez/berlin-bd6", "ruy-lopez/berlin-d5-early", "ruy-lopez/berlin-ng4", "ruy-lopez/classical-nge7-d6", "ruy-lopez/cozio-legal", "ruy-lopez/cozio-legal-declined", "ruy-lopez/bird-a6", "ruy-lopez/bird-bc5-block", "ruy-lopez/rare-bd6"]
+}

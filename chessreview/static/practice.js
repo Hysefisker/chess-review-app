@@ -1,6 +1,6 @@
 // Practice: today's plan, free choice, lessons, and the session (exercises and opening lines on one board).
 // Hash routes: #today (what is left of the plan) · #fix #repeat #learn #drill (one step of it) · #theme=TAG ·
-//   #kind=safety · #group=OPENING (all three also take &item=ID to begin with) · #item=ID · #lesson=THEME
+//   #traps=white|black|PACK,PACK (ten traps mixed) · #kind=safety · #group=OPENING (all three also take &item=ID to begin with) · #item=ID · #lesson=THEME
 "use strict";
 const FREE = 10;     // a free session comes in rounds of this many
 const CLASS_LABEL = { great: "a great move", best: "the best move", excellent: "an excellent move", good: "a good move",
@@ -207,8 +207,8 @@ function endSession(empty = false) {
   $("#end").innerHTML = `<h1>${title}</h1><p>${text}</p>
     ${n ? `<div class="list">${r.map((x) => `<div><b class="${mark[x.how][1]}">${mark[x.how][0]}</b><span>${esc(x.title)}<br><span class="muted small">${mark[x.how][2]}</span></span>${
       x.link ? `<a class="linkbtn" href="${esc(x.link[0])}">${esc(x.link[1])}</a>` : ""}</div>`).join("")}</div>` : ""}
-    <div class="btns">${more ? `<button class="btn" data-more>${FREE} more</button>` : s.more ? `<a class="btn" href="${s.more}">More of the same</a>` : ""}
-      <a class="btn${more || s.more ? " ghost" : ""}" href="/">Back to Today</a><a class="btn ghost" href="#">Choose something else</a></div>`;
+    <div class="btns">${more ? `<button class="btn" data-more>${FREE} more</button>` : s.more && n ? `<a class="btn" href="${esc(s.more)}">${s.again || "More of the same"}</a>` : ""}
+      <a class="btn${more || (s.more && n) ? " ghost" : ""}" href="/">Back to Today</a><a class="btn ghost" href="#">Choose something else</a></div>`;
   $("#end").hidden = false;
   window.scrollTo(0, 0);
 }
@@ -368,16 +368,17 @@ function startLine(line, guided) {
   t.render = () => {
     const m = moves[t.at];
     const n = moves.slice(start, t.at).filter((x) => x.mine).length;
-    const where = `${guided ? "New line" : "From memory"}, move ${Math.min(n + 1, toFind)} of ${toFind}`;
+    const where = `${guided ? `New ${what}` : "From memory"}, move ${Math.min(n + 1, toFind)} of ${toFind}`;
+    const what = line.trap ? "trap" : "line";
     const plan = line.plan.id !== "main" ? `You are playing ${line.plan.title}. ` : "";
     let html = `<span class="muted small">${where}</span>`;
     if (guided) {
       html += `<h1>${m && m.mine && !t.busy ? `Play ${esc(moveLabel(m))}` : `${them} replies`}</h1>`;
-      if (t.at === start && !t.busy) html += `<p class="muted">This line is called ${esc(line.title)}.</p>`;
+      if (t.at === start && !t.busy) html += `<p class="muted">This ${what} is called ${esc(line.title)}.</p>`;
       html += t.note + (m && m.mine && !t.busy ? `<p class="big">${esc(note(m))}</p><p class="muted small">Play the move with the arrow. You'll try it from memory afterwards.</p>` : "");
     } else {
-      html += `<h1>${t.wrong ? "Not the course move" : m && m.mine && !t.busy ? "Your move" : `${them} replies`}</h1>${
-        t.note || `<p class="big">${esc(plan)}Play the line from memory. Its name shows when you finish.</p>`}`;
+      html += `<h1>${t.wrong ? line.trap ? "Not the trap's move" : "Not the course move" : m && m.mine && !t.busy ? "Your move" : `${them} replies`}</h1>${
+        t.note || `<p class="big">${esc(plan)}${line.trap ? "Set the trap" : "Play the line"} from memory. Its name shows when you finish.</p>`}`;
       if (t.wrong) html += '<div class="btns"><button class="btn" data-retry>Try again</button></div>';
       else if (m && m.mine && !t.busy) {
         html += `<div class="hints"><button data-hint="2" ${t.marks[m.uci.slice(0, 2)] ? "disabled" : ""}>${t.marks[m.uci.slice(0, 2)] ? "Move the marked piece" : "Which piece should move?"}<span>Comes back sooner</span></button>
@@ -429,10 +430,11 @@ function startLine(line, guided) {
     if (r && r.fine && w.counted) { t.mistakes -= 1; if (t.missedAt === w.at) t.missedAt = -1; }
     if (task !== t || t.lastWrong !== w || t.at !== w.at) return; // you have moved on
     const label = r ? `${moves[w.at].number}${mine === "white" ? "." : "..."}${r.san}` : "";
-    if (!r) t.note = '<div class="fb bad">The course plays something else here.</div>';
-    else if (r.fine) t.note = `<div class="fb"><b>${esc(label)} is fine too</b>, so it doesn't count as a mistake. The course plays something else here, so that you only have one move to remember.</div>`;
+    if (!r) t.note = `<div class="fb bad">The ${line.trap ? "trap" : "course"} plays something else here.</div>`;
+    else if (r.other) t.note = `<div class="fb"><b>${esc(label)} sets another trap</b> (${esc(r.other)}), so it doesn't count as a mistake. This one needs a different move.</div>`;
+    else if (r.fine) t.note = `<div class="fb"><b>${esc(label)} is fine too</b>, so it doesn't count as a mistake. ${line.trap ? "But this trap needs another move." : "The course plays something else here, so that you only have one move to remember."}</div>`;
     else {
-      t.note = `<div class="fb bad"><b>${esc(label)}</b> ${r.loss >= 20 ? "throws the game away." : `is about ${r.loss.toFixed(1)} pawns worse than the course move.`}${
+      t.note = `<div class="fb bad"><b>${esc(label)}</b> ${r.loss >= 20 ? "throws the game away." : `is about ${r.loss.toFixed(1)} pawns worse than the ${line.trap ? "trap's" : "course"} move.`}${
         r.reply ? `<p><b>${r.reply.number}${r.reply.color === "white" ? "." : "..."}${esc(r.reply.san)}</b> is the best answer. ${esc(r.reply.text)}</p>` : ""}${
         r.your_games ? `<p>You played it in ${r.your_games.times} of ${r.your_games.of} games here and scored ${r.your_games.score}%.</p>` : ""}</div>`;
     }
@@ -471,7 +473,7 @@ function startLine(line, guided) {
     if (guided) {
       const go = () => startLine(line, false);
       after = go;
-      $("#panel").innerHTML = `<span class="muted small">That's the whole line</span><h1>${esc(line.title)}</h1>${about}
+      $("#panel").innerHTML = `<span class="muted small">That's the whole ${line.trap ? "trap" : "line"}</span><h1>${esc(line.title)}</h1>${about}
         <div class="btns"><button class="btn" data-after>Now from memory</button></div>`;
       $("[data-after]").focus({ preventScroll: true });
       return;
@@ -483,7 +485,7 @@ function startLine(line, guided) {
     if (task !== t) return;
     const url = `/openings/${line.course}#line=${encodeURIComponent(line.id)}`;
     finished(t.mistakes ? "miss" : ok ? "ok" : "helped", line.title, [url, "See the line"]);
-    $("#panel").innerHTML = `<span class="muted small">Line finished</span><h1>${esc(line.title)}</h1>
+    $("#panel").innerHTML = `<span class="muted small">${line.trap ? "Trap" : "Line"} finished</span><h1>${esc(line.title)}</h1>
       <div class="fb ${ok ? "good" : "bad"}"><b>${ok ? "✓ No mistakes." : t.mistakes ? `${plural(t.mistakes, "mistake")}.` : "Right, with a hint."}</b> ${
         !saved ? "The result couldn't be saved." : ok ? "It comes back in a few days." : "It comes back in a few minutes."}</div>
       ${nextButton()}${about}<p><a class="linkbtn" href="${esc(url)}">Look at the line again</a></p>`;
@@ -508,6 +510,15 @@ async function startPlan(only) {
   return { queue, total: queue.length, today: !only || queue.length === q.queue.length, drill };
 }
 
+// Traps mixed: the due ones first, then new ones, the safest first; shuffled, so that the order gives nothing away
+async function trapQueue(which) {
+  const ids = which.split(",");
+  const rows = (await api("/api/traps")).traps.filter((t) => t.drill && (ids.includes(t.pack) || ids.includes(t.color)));
+  const queue = ["due", "new"].flatMap((s) => rows.filter((t) => t.status === s)).slice(0, FREE);
+  for (let i = queue.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [queue[i], queue[j]] = [queue[j], queue[i]]; }
+  return queue.map((t) => ({ type: "drill", course: t.book, line: t.id }));
+}
+
 async function route() {
   const h = new URLSearchParams(location.hash.slice(1));
   const name = location.hash.slice(1);
@@ -523,6 +534,11 @@ async function route() {
       if (location.hash !== here) return undefined;
       if (s.drill) s.more = s.drill.id.startsWith("s:") ? "#kind=safety" : "#theme=mine";
       return await begin(s);
+    }
+    if (h.get("traps")) {
+      const queue = await trapQueue(h.get("traps"));
+      if (location.hash !== here) return undefined;
+      return await begin({ queue, total: queue.length, more: here, again: "More traps" });
     }
     const group = h.get("group"), theme = h.get("theme"), kind = h.get("kind"), first = h.get("item");
     if (group || theme || kind) {

@@ -1,0 +1,14 @@
+{
+ "opening": "London and quiet d4 systems",
+ "color": "black",
+ "courses": ["london"],
+ "order": 9,
+ "start": "1.d4",
+ "starts": ["1.d4 d5 2.Bf4", "1.d4 d5 2.Nc3", "1.d4 d5 2.e3", "1.d4 d5 2.e4", "1.d4 d5 2.Bg5", "1.d4 d5 2.Qd3", "1.d4 Nf6 2.Bf4", "1.d4 Nf6 2.Nf3", "1.d4 Nf6 2.Nc3", "1.d4 Nf6 2.Bg5", "1.d4 e5", "1.d4 f5", "1.d4 c5", "1.d4 e6", "1.d4 g6 2.Bf4", "1.d4 d6 2.Bf4"],
+ "intro": [
+  "White plays the d-pawn and then sets up the same way whatever you do. That habit is your chance: many of these traps work because White plays the next usual move without looking.",
+  "Remember two things. A bishop on f4 or g5 has nothing behind it, so a queen check on a5 or b4 often wins it. And when a bishop stands on d3 and a knight on f3, a pawn on e4 attacks both.",
+  "The Englund Gambit, 1...e5, costs a pawn if White knows it. In fast games it wins again and again."
+ ],
+ "also": ["london/start-b2", "london/start-check", "london/start-fork", "london/start-centre", "london/lon-bishopqc2", "london/lon-lostbishop", "london/lon-poison", "london/lon-b4e5", "london/nf3-lonnc3", "london/e3-queenb3", "london/nc3-dxc5"]
+}

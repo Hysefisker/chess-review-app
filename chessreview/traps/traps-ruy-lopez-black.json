@@ -1,0 +1,9 @@
+{
+ "opening": "Ruy Lopez",
+ "color": "black",
+ "courses": ["ruy-lopez"],
+ "order": 2,
+ "start": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+ "intro": ["White's bishop is your first target: on b5 it often has no protection, and on b3 your pawns can lock it in (Noah's Ark).", "White often takes on c6 and then on e5. Look for the queen on d4 or g5, which attacks the knight and something else at once.", "When White has castled early, a piece on g4 and the pawn on h5 are a strong lure: whoever takes it opens the h-file."],
+ "also": []
+}

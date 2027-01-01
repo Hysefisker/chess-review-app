@@ -1,0 +1,14 @@
+{
+ "opening": "English, Réti and the rest",
+ "color": "black",
+ "courses": ["other-first-moves"],
+ "order": 11,
+ "start": "1.c4",
+ "starts": ["1.Nf3", "1.c4", "1.e3", "1.g3", "1.b3", "1.f4", "1.d3", "1.b4", "1.Nc3", "1.g4", "1.c3", "1.h4", "1.a3", "1.a4", "1.h3", "1.f3", "1.Nh3", "1.Na3"],
+ "intro": [
+  "White players who start with a rare move often know their own plan and don't look at yours. You punish that with a quick hold on the centre and a queen that is ready to go to h4.",
+  "Look for three things: the line from h4 to e1 as soon as White's f-pawn has moved, the rook on h1 when White has played g3 or g4, and a knight that your centre pawns can chase until it has no square left.",
+  "The From Gambit, 1.f4 e5, has a whole family of traps here. It costs a pawn if White knows the answers."
+ ],
+ "also": ["other-first-moves/start-fool", "other-first-moves/start-bird", "other-first-moves/start-grob", "other-first-moves/start-queen", "other-first-moves/start-model", "other-first-moves/eng-nc3-e3", "other-first-moves/eng-nc3-qxd5", "other-first-moves/eng-nc3-qa4", "other-first-moves/eng-g3-nc3", "other-first-moves/e3-bb5", "other-first-moves/g3-e4", "other-first-moves/bird-e4", "other-first-moves/bird-g4", "other-first-moves/bird-main", "other-first-moves/rare-h4-rh3", "other-first-moves/rare-f3-bc4", "other-first-moves/rare-f3-nxe5", "other-first-moves/rare-f3-kg3"]
+}

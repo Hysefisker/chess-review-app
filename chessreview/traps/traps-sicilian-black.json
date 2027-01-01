@@ -1,0 +1,11 @@
+{
+ "opening": "Sicilian",
+ "color": "black",
+ "courses": ["sicilian"],
+ "order": 4,
+ "start": "1.e4 c5",
+ "intro": ["With the c-pawn on c5 your queen has a second way out: to a5, b6 or c7. Many traps are a queen check on a5 that picks up a pawn on e5 or a piece on b5.",
+  "The white knight on d4 is the other target. When White moves a piece to d2 or d3 or forgets to protect it, you just take it.",
+  "And a white bishop on a4, b3 or c4 can be caught by your pawns on a6, b5 and c4: Noah's Ark."],
+ "also": []
+}

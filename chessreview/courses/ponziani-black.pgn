@@ -1,0 +1,840 @@
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-idea"]
+[Line "The whole opening in nine moves"]
+[Drill "no"]
+[Plan "d4"]
+
+{ White plays the pawn to c3 to build a big centre next. But that pawn takes the best square from the white knight, so
+you hit e4 at once. If White pushes past you, you give a knight for two pawns and a walk of the white king. } 1. e4 e5
+2. Nf3 Nc6 3. c3 Nf6 { Attacks e4. White's knight can't protect it from c3, because the pawn is there. That is the
+weak spot of this opening. } 4. d4 { The main move. White opens the centre and hits e5. } 4... Nxe4 { You take the
+pawn on e4. Now your knight looks at f2 as well. } 5. d5 { White attacks your other knight and wants to win time. }
+5... Bc5 $5 { The surprise. You leave the knight and aim a second piece at f2. Stockfish calls this about equal, and
+almost nobody knows it. } 6. dxc6 Bxf2+ { A pawn, and a check. The king can't take the bishop, because your knight
+protects it. } 7. Ke2 Bb6 { The bishop goes home and opens the square f2 for the knight. } 8. Qd5 { The only good move
+for White. } 8... Nf2 { The knight leaves the attack and hits the rook. } 9. Rg1 O-O { Your king is safe, the white
+one stands on e2. You have two pawns for the knight and an attack. Most other White moves on the way are worse, and
+nearly nobody finds them all. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-mate"]
+[Line "Mate on f2"]
+[Plan "d4"]
+
+{ White wins the pawn back and thinks everything is even. Your queen comes to h4 and threatens mate. Many people
+attack the knight or develop, and it is over. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. Bd3 { White attacks the
+knight and prepares to castle. It is a good move. } 5... d5 { Protects the knight and takes your share of the centre.
+} 6. Nxe5 { White wins the pawn back. } 6... Nxe5 7. dxe5 Qh4 $1 { Queen and knight look at f2 together. The threat is
+mate in one. } 8. Nd2 $4 { White attacks the knight and develops. It would be a fine move without the threat. } 8...
+Qxf2# { Mate. The knight protects the queen, and the king has no square. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-pin"]
+[Line "The bishop pins, the pawn takes"]
+[Plan "main"]
+
+{ White pins your knight with the bishop. Your d-pawn takes anyway, the queens come off, and the pawn on e4 falls. }
+1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d3 { A quiet move that protects e4. } 4... d5 { You take the centre that White has
+not taken. } 5. Bg5 $2 { More than one in eight players does this. White thinks the pin takes away the pressure on e4.
+} 5... dxe4 { You take first. } 6. dxe4 $2 { White takes back. That opens the d-file. Taking your knight first is
+better, but you are fine then too. } 6... Qxd1+ { Trade queens with check. The pin on your knight is over, because
+your queen is no longer behind it. } 7. Kxd1 Nxe4 { A free pawn, and the bishop on g5 is attacked too. } 8. Be3 Bc5 {
+Trade when you are ahead. You have an extra pawn, and White can't castle. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-check"]
+[Line "The check on f7"]
+[Plan "main"]
+
+{ White gives the bishop for a pawn and hopes for an attack. You take it, and the d-pawn closes everything. } 1. e4 e5
+2. Nf3 Nc6 3. c3 Nf6 4. Bc4 { White aims at f7 and leaves e4 without protection. } 4... Nxe4 { A free pawn. Always
+look at e4 first. } 5. Bxf7+ $4 { One of twelve players does this here. White gets the pawn back, and that is all. }
+5... Kxf7 { Just take it. White has no second piece ready for an attack. } 6. d4 { White opens the centre. } 6... d5
+$1 { The pawn protects the knight and keeps the bishop's old diagonal closed. } 7. Nxe5+ { White takes a second pawn
+with check. } 7... Nxe5 { You are ahead, so trade a pair of knights. } 8. dxe5 Bc5 { Develop and look at f2. You are a
+bishop ahead for one pawn, and the rook comes to e8 or f8 next. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-walk"]
+[Line "One pawn too many"]
+[Plan "d4"]
+
+{ White has won a knight and takes another pawn. That gives your second bishop the long diagonal, and the king on e2
+has no peace. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 6. dxc6 Bxf2+ 7. Ke2 Bb6 { The threat is the fork
+on f2. } 8. cxb7 $2 { White takes one more pawn and attacks the rook. It looks like a win for White. } 8... Bxb7 { You
+take back with a developing move. Now both bishops have long open diagonals. } 9. Be3 { White tries to trade one of
+them. } 9... Bxe3 10. Kxe3 { The king has to take and walks into the middle of the board. } 10... Qf6 $1 { Develop
+with threats: a check on b6 or f4 comes next. White can't bring the king home. You have two pawns for the knight and a
+big attack. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "start"]
+[Id "start-queen"]
+[Line "The knight jumps, the queen is lost"]
+[Plan "d5"]
+
+{ You answer with the d-pawn, and White's queen comes to a4. She looks strong there, but your bishop goes to d7 behind
+the knight. When the knight jumps away, she is attacked. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 { The second weapon: hit the
+centre with a pawn. } 4. Qa4 { White pins your knight and attacks e5 in this way. It is the old main move. } 4... Bd7
+{ Breaks the pin and hides a trap. } 5. exd5 { Four of five players take the pawn. } 5... Nd4 $1 { The knight jumps
+out of the attack, and the bishop looks at the queen. If she goes to the wrong square, the knight forks king and rook
+on c2. } 6. cxd4 $4 { A free knight, it seems. } 6... Bxa4 { The queen for a knight. } 7. Nc3 { White attacks the
+bishop. } 7... exd4 { Take a pawn and attack the knight. White takes the bishop, and you don't mind. } 8. Nxa4 Qxd5 {
+White has two pieces for the queen, and that is far too little. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "push"]
+[Id "push-main"]
+[Line "The king walk, the main line"]
+[Plan "d4"]
+
+{ White plays all the best moves and takes a second piece. Your queen comes to f6, and your pawns drive White's pieces
+around. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 6. dxc6 Bxf2+ 7. Ke2 Bb6 8. Qd5 Nf2 9. Rg1 O-O 10. cxb7 {
+White takes a pawn and attacks the rook. } 10... Bxb7 { Develop. Now the queen takes a second piece and stands far
+from her king. } 11. Qxb7 Qf6 $1 { The queen protects the knight and looks at f3. The threat is to push the e-pawn. }
+12. Qd5 { White hurries back. } 12... c6 { Win time against the queen. } 13. Qd2 { She comes home and looks at your
+knight on f2. } 13... e4 { The pawn attacks the knight and can run on to e3. White is two pieces ahead for two pawns,
+but everything of White's stands badly. Stockfish even likes you a little better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "push"]
+[Id "push-early-check"]
+[Line "White takes with the queen on e5"]
+[Plan "d4"]
+
+{ The check looks strong, but the king simply steps aside. Then your knight jumps with an attack on the queen and
+opens the bishop's way to the rook. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 6. dxc6 Bxf2+ 7. Ke2 Bb6 8.
+Qd5 Nf2 9. Qxe5+ { White takes a pawn with check. The rook on h1 is still attacked. } 9... Kf8 $1 { Don't block with
+the queen: the trade would end your attack. } 10. Rg1 Ng4 $1 { The knight attacks the queen. Behind it your bishop now
+looks at the rook on g1. } 11. Qf4 { She leaves and attacks the knight and f7. } 11... dxc6 { You take a pawn back and
+protect the knight with the bishop on c8. The rook on g1 is still attacked, and a queen check on e7 is coming. You are
+better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "push"]
+[Id "push-second-pawn"]
+[Line "White takes on b7 first"]
+[Plan "d4"]
+
+{ White clears b7 before saving the rook. You take the rook, and White takes your bishop. The numbers are even, the
+kings are not. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 6. dxc6 Bxf2+ 7. Ke2 Bb6 8. Qd5 Nf2 9. cxb7 {
+White attacks your rook. } 9... Bxb7 { Take with the bishop. } 10. Qxb7 Nxh1 { The rook for the bishop. } 11. Bg5 {
+White wins time against your queen. } 11... f6 { The pawn blocks and protects e5. } 12. Be3 Rb8 { You chase the queen
+away from b7. You have a rook and two pawns for two pieces, and White's king is still on e2. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "push"]
+[Id "push-bishop-e3"]
+[Line "The most popular answer"]
+[Plan "d4"]
+
+{ Almost half of all players protect f2 with the bishop. You trade and bring the knight to e7. Then the pawns on d5
+and e3 are weak. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 6. Be3 $2 { It protects f2 and offers a trade.
+White is worse after it. } 6... Bxe3 { Trade first. } 7. fxe3 Ne7 { Now the knight leaves the attack and looks at d5.
+} 8. Nxe5 { White wins the pawn back. } 8... O-O { Castle. The pawn on d5 won't run away. } 9. Nd2 { White attacks
+your knight. } 9... Nf6 { It attacks d5 again. } 10. d6 { White gives the pawn before it is lost. } 10... Ned5 { The
+knight hits e3. You are better: White's king is in the middle and both centre pawns are weak. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "push"]
+[Id "push-bishop-e3-c4"]
+[Line "White holds the d-pawn"]
+[Plan "d4"]
+
+{ White protects d5 with the c-pawn and keeps more space. You attack the chain with the d-pawn. } 1. e4 e5 2. Nf3 Nc6
+3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 6. Be3 $2 Bxe3 7. fxe3 Ne7 8. c4 { White protects d5 and doesn't take on e5. } 8... d6
+{ It protects e5. You are simply a pawn ahead. } 9. Bd3 Nc5 { The knight attacks the bishop. } 10. O-O O-O { You have
+the extra pawn, and e3 is weak. The plan is the push of the f-pawn. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "take-bishop-e3"]
+[Line "White takes on e5 and protects f2"]
+[Plan "d4"]
+
+{ White wins the pawn back and answers your bishop with a bishop. After the trades the pawn on e5 falls. } 1. e4 e5 2.
+Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. dxe5 { White takes back at once. } 5... Bc5 $1 { It attacks f2 with two pieces. This
+works like the main line. } 6. Be3 { One of White's two good answers. } 6... Bxe3 7. fxe3 O-O { Castle first. White
+has two weak pawns on the e-file. } 8. Bd3 Ng5 { You step back and offer a trade. The knight on f3 protects e5. } 9.
+O-O Nxf3+ { Trade the defender. } 10. Qxf3 Qe7 $1 { Attack e5 with a second piece. Don't take with the knight yet:
+White then wins time and gets good play. } 11. Qe4 { White protects e5 and threatens mate on h7. } 11... g6 { The pawn
+stops the mate. Two pieces attack e5 and only the queen protects it. } 12. Nd2 Nxe5 { You are a pawn ahead. White has
+one weak pawn left on e3. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "take-queen-d5"]
+[Line "The queen in the middle"]
+[Plan "d4"]
+
+{ White attacks knight and bishop at the same time. You save the bishop with check and protect the knight with a pawn.
+} 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. dxe5 Bc5 6. Qd5 { A double attack, and White's best try. } 6... Bxf2+ {
+The bishop leaves with a check. } 7. Ke2 { The king attacks the bishop. } 7... f5 $1 { Protects the knight, and the
+knight protects the bishop. } 8. Nbd2 { White attacks the knight again. } 8... Ne7 $1 { The knight attacks the queen.
+} 9. Qd3 d5 { The whole centre holds together. You are a pawn better, and White's king can't castle. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "take-queen-d5-side"]
+[Line "The king goes to d1"]
+[Plan "d4"]
+
+{ The same idea, but the king steps aside. You keep the bishop and the knight in the middle. } 1. e4 e5 2. Nf3 Nc6 3.
+c3 Nf6 4. d4 Nxe4 5. dxe5 Bc5 6. Qd5 Bxf2+ 7. Kd1 f5 { The same move works. } 8. Bc4 { White threatens mate on f7. }
+8... Rf8 { A simple defence. } 9. Nbd2 Ne7 { Attack the queen. } 10. Qd3 d5 { Now the bishop on c4 is attacked too. If
+White takes in passing, your queen takes back towards the king. } 11. exd6 Qxd6 { You have an extra pawn, and White
+has no safe place for the king. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "take-bishop-c4"]
+[Line "Both sides attack f7 and f2"]
+[Plan "d4"]
+
+{ White aims at f7 with the bishop. You are faster on f2. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. dxe5 Bc5 6.
+Bc4 $2 { White threatens to play the queen to d5. } 6... Nxf2 $1 { The fork. White's own threat has to wait. } 7. Qd5
+{ The threat is mate on f7. } 7... Qe7 { Protects f7 and attacks e5. The rook on h1 is still under attack. } 8. Rf1
+Ng4 { The knight goes away and attacks e5. You have an extra pawn, and White can't castle short any more. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "bd3-castle"]
+[Line "Both sides castle"]
+[Plan "d4"]
+
+{ White answers the mate threat in the right way. You bring the bishop to c5 and keep a comfortable game. } 1. e4 e5
+2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. Bd3 d5 6. Nxe5 Nxe5 7. dxe5 Qh4 8. O-O { The best answer. } 8... Bc5 { More
+pressure on f2. White has to be careful on every move. } 9. Qe1 { White protects f2 and offers a trade. } 9... f5 {
+Protects the knight. If White takes in passing, the e-file opens for your rook. } 10. Nd2 O-O { Equal, with active
+pieces for you. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "bd3-bishop"]
+[Line "White blocks with the bishop"]
+[Plan "d4"]
+
+{ White protects f2 with the bishop. You develop with an attack on the queen. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4
+Nxe4 5. Bd3 d5 6. Nxe5 Nxe5 7. dxe5 Qh4 8. Be3 { The bishop stands in front of f2. This works too. } 8... Bg4 { Hits
+the queen. } 9. Qc2 Bc5 { You offer the trade of the bishop that protects f2. } 10. Bxc5 { White takes, and your
+knight takes back with an attack on d3. } 10... Nxc5 { The knight can't stay on e4 for ever anyway. The pawn on e5 is
+weak, and you castle on either side. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "bd3-take"]
+[Line "White takes with the pawn"]
+[Plan "d4"]
+
+{ White takes on e5 with the pawn and leaves the knights on the board. You pin the knight and win the pawn on e5. } 1.
+e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. Bd3 d5 6. dxe5 { The other way to take back. } 6... Bg4 { Pin the knight that
+protects e5. If the bishop takes on e4, your pawn takes back and attacks the knight. } 7. O-O Be7 8. Nbd2 { White
+attacks the knight on e4 once more. } 8... Nxd2 $1 { Trade it first. Now nothing of yours hangs on e4. } 9. Bxd2 Nxe5
+{ The pawn falls. If the white knight takes back, you take the queen. White then checks on b5, and your c-pawn blocks.
+} *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "bd3-late"]
+[Line "White castles before taking"]
+[Plan "d4"]
+
+{ White leaves the pawn on e5 for a moment. You develop with a pin, and when the rook leaves f1, your bishop goes to
+c5. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. Bd3 d5 6. O-O { White wants to take on e5 later. } 6... Bg4 { The
+pin takes away one attacker of e5. } 7. dxe5 Be7 { Don't take on e5: White takes on e4, trades queens and then wins
+your knight. Develop first. } 8. Re1 { White attacks the knight, but the rook leaves f2 alone. } 8... Bc5 $1 { Now f2
+is weak, so the second bishop move is worth it. } 9. Be3 { White protects f2. } 9... Bxf3 { Take the knight that
+protects e5. } 10. Qxf3 Nxe5 { A fork of queen and bishop. You are a pawn ahead. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "nxe5-queen"]
+[Line "White attacks with the queen"]
+[Plan "d4"]
+
+{ White takes with the knight and then attacks your other knight with the queen. The d-pawn holds everything. } 1. e4
+e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. Nxe5 { White takes back at once. } 5... Nxe5 6. Qe2 { The queen attacks one
+knight, and the d-pawn attacks the other. If White takes with the pawn first, your bishop comes to c5. } 6... d5 {
+Protects one and lets White take the other. } 7. dxe5 Bc5 { You attack f2. White's king is still in the middle. } 8.
+Be3 O-O { Castle. You have the freer pieces and a strong knight. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "qe2-centre"]
+[Line "The queen attacks e4"]
+[Plan "d4"]
+
+{ White attacks the knight with the queen. Protect it with the pawn and finish your development. } 1. e4 e5 2. Nf3 Nc6
+3. c3 Nf6 4. d4 Nxe4 5. Qe2 { White puts the queen on the file. She stands in the way of the bishop on f1. } 5... d5 {
+Protect and take the centre. } 6. dxe5 Bc5 { The bishop finds its favourite square and looks at f2. } 7. Be3 O-O {
+Castle. White needs several more moves for that. } 8. Nbd2 Bxe3 9. Qxe3 Nxd2 { The queen has to take back and leaves
+the e-file. } 10. Qxd2 Re8 { Rook and knight attack e5, and it is hard to hold. You are better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "bc4-centre"]
+[Line "The bishop on c4 again"]
+[Plan "d4"]
+
+{ White has given the pawn and develops the bishop. You win time with the d-pawn. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4.
+d4 Nxe4 5. Bc4 { White looks at f7. This can also come from the bishop move first. } 5... d5 { The bishop is attacked
+and the knight protected. } 6. Bb3 { The normal retreat. } 6... Bg4 { You develop with a pin. The pressure on d4
+grows. } 7. O-O exd4 { You are two pawns ahead for a moment. } 8. Re1 Be7 { Block the file and castle next. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "centre"]
+[Id "bb5-centre"]
+[Line "White pins with the bishop"]
+[Plan "d4"]
+
+{ White plays as in the Ruy Lopez. You take the second pawn and develop. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5.
+Bb5 { White pins your knight and threatens e5. } 5... exd4 { Take. You are ready to return a pawn later. } 6. O-O Be7
+{ Close the e-file before a rook gets there. } 7. Re1 d5 { Protect the knight. Now White has to win the pawns back one
+by one. } 8. Nxd4 Bd7 { The pin is gone and you castle next. You have an extra pawn. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "quiet"]
+[Id "d3-trade"]
+[Line "White trades in the centre"]
+[Plan "main"]
+
+{ White takes on d5 and plays a quiet game. You have more space and easy moves. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d3
+d5 5. exd5 { The most popular answer. } 5... Nxd5 { Take with the knight. The white knight can't attack it from c3. }
+6. Be2 Bd6 { Protects e5 and prepares castling. } 7. O-O O-O { Equal, and you have more space. } 8. Re1 Bf5 { Your
+bishop comes out, and White's pieces stand on small squares. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "quiet"]
+[Id "d3-c4"]
+[Line "The c-pawn moves twice"]
+[Plan "main"]
+
+{ White chases your knight. The pawn moves for the second time, and d4 becomes a hole. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6
+4. d3 d5 5. exd5 Nxd5 6. c4 $2 { White attacks the knight, but loses control of d4 for good. } 6... Bb4+ { A check in
+between. White has to block. } 7. Nbd2 Nf4 { The knight looks at d3 and g2. } 8. a3 Bxd2+ { Trade. } 9. Qxd2 O-O { You
+are ahead in development. d3 and d4 are weak, and your queen likes them. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "quiet"]
+[Id "d3-knight"]
+[Line "White protects with the knight"]
+[Plan "main"]
+
+{ White holds e4 with the knight. You develop the bishop to its best square and castle. } 1. e4 e5 2. Nf3 Nc6 3. c3
+Nf6 4. d3 d5 5. Nbd2 { Solid. The game is equal. } 5... Bc5 { It looks at f2 and leaves room for the queen. } 6. Be2
+O-O 7. O-O a5 { You stop White's plan with the b-pawn. Your pieces are easy to place: rook to e8, bishop to e6. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "quiet"]
+[Id "d3-pin-trade"]
+[Line "White trades the bishop first"]
+[Plan "main"]
+
+{ White takes your knight before taking on e4. You take back with the queen and own both bishops. } 1. e4 e5 2. Nf3
+Nc6 3. c3 Nf6 4. d3 d5 5. Bg5 $2 dxe4 6. Bxf6 { The better way for White. } 6... Qxf6 { Queen out, and the bishops are
+yours. } 7. dxe4 Bc5 { It looks at f2 together with the queen. White has to be careful. } 8. Bb5 O-O { You are better:
+two bishops and the faster development. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "quiet"]
+[Id "d3-queen-c2"]
+[Line "White protects with the queen"]
+[Plan "main"]
+
+{ The queen holds e4. You develop quickly and keep the pressure. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d3 d5 5. Qc2 { A
+careful move. This also comes from the queen move first. } 5... Bc5 { Develop towards f2. } 6. Be2 O-O 7. O-O a5 { You
+take space on the queenside. White is a little cramped, and you have free play. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bd3-trade"]
+[Line "The clumsy bishop goes back"]
+[Plan "main"]
+
+{ White takes on d5 and has to move the bishop again. Your queen takes back, and the e-pawn runs at the knight. } 1.
+e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. Bd3 { It protects e4 but blocks the d-pawn. White's queenside sleeps. } 4... d5 { Hit
+the centre at once. } 5. exd5 { White's most popular move. } 5... Qxd5 $1 { Take with the queen. She attacks the
+bishop on d3, and no white knight can chase her from c3. } 6. Bc2 { White makes room for the d-pawn. } 6... e4 { The
+pawn attacks the knight. } 7. Bb3 { White hits the queen first. } 7... Qh5 { She steps aside, and the knight is still
+attacked. } 8. Qe2 { White pins the pawn to your king. } 8... Bg4 { You pin the knight and attack it again. White's
+pieces are tied up, and you castle to the queenside next. You are winning. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bd3-bishop-e2"]
+[Line "The bishop hides on e2"]
+[Plan "main"]
+
+{ White brings the bishop back to e2. The e-pawn chases the knight, and the pawn on d4 falls. } 1. e4 e5 2. Nf3 Nc6 3.
+c3 Nf6 4. Bd3 d5 5. exd5 Qxd5 6. Be2 { White has used two moves to put the bishop here. } 6... e4 { The knight has to
+move. } 7. Nd4 { The best square. } 7... Nxd4 { Trade. } 8. cxd4 Qxd4 { A free pawn. Your queen and the pawn on e4
+hold White's d-pawn back, so the bishop on c1 is shut in. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bd3-queen-e2"]
+[Line "The queen protects her bishop"]
+[Plan "main"]
+
+{ White protects the bishop and looks at e5. You develop and castle to the queenside, straight at White's blocked
+pieces. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. Bd3 d5 5. exd5 Qxd5 6. Qe2 { The queen protects d3 and adds a second
+attacker to e5. } 6... Be6 { Develop and get ready to castle. } 7. Bb5 { White pins the knight that protects e5. }
+7... O-O-O { You castle out of the pin, and the rook comes to the d-file. If White castles too, push the e-pawn. You
+are clearly better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bd3-queen-pin"]
+[Line "The queen comes to e2 at once"]
+[Plan "main"]
+
+{ White holds e4 with the queen. You pin the knight and wait. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. Bd3 d5 5. Qe2 { The
+queen protects e4. White's pieces stand in each other's way. } 5... Bg4 { You pin the knight. A knight on d4 would be
+very strong. } 6. exd5 Nxd5 { Take back. The knight looks at f4, with an attack on queen and bishop. } 7. Bb5 Bd6 {
+Protect e5 and prepare castling. You are better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bc4-quiet"]
+[Line "You keep the pawn"]
+[Plan "main"]
+
+{ White attacks your knight with the d-pawn. It goes home, and you are a pawn ahead. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6
+4. Bc4 Nxe4 5. d3 { White chases the knight and hopes for quick play. } 5... Nf6 { Home again, with a pawn. } 6. O-O
+d5 { Take the centre with an attack on the bishop. } 7. Bb5 Bd6 { Protects e5 and prepares castling. } 8. Re1 O-O {
+You give back the pawn if White wants it. Your centre and your bishops are worth more. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bc4-castle"]
+[Line "White castles"]
+[Plan "main"]
+
+{ White lets you have the pawn. You hit the bishop and develop. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. Bc4 Nxe4 5. O-O d5
+{ Attack the bishop and protect the knight. } 6. Bb3 { The most common retreat. } 6... Nc5 { The knight goes after the
+bishop. } 7. d4 Nxb3 { You take it. } 8. axb3 e4 { The pawn runs past and attacks the knight. You have an extra pawn,
+two bishops and more space. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bc4-queen"]
+[Line "The queen comes to e2"]
+[Plan "main"]
+
+{ White attacks the knight with the queen. The d-pawn answers. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. Bc4 Nxe4 5. Qe2 {
+She attacks the knight. If White takes on f7 instead, you take the bishop. } 5... d5 { Again this move. } 6. Bb5 f6 {
+The pawn protects e5, so your knight on c6 has less to do. } 7. d3 Nd6 { The knight goes to safety and attacks the
+bishop. You are a pawn ahead. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bb5-trade"]
+[Line "White plays a Ruy Lopez"]
+[Plan "main"]
+
+{ White trades on c6 to win back e5. You take with the d-pawn, and your queen and bishop come out fast. } 1. e4 e5 2.
+Nf3 Nc6 3. c3 Nf6 4. Bb5 { Like the Ruy Lopez, but with a pawn move on c3 that doesn't help White. } 4... Nxe4 { Take
+it. } 5. Bxc6 { White gives up the bishop to weaken e5. } 5... dxc6 { The c8-bishop and the queen are free now. } 6.
+Qe2 { She attacks the knight. } 6... Bf5 { The bishop protects it. } 7. d3 Nc5 { Back with a look at d3. } 8. Nxe5 Qd5
+{ You attack the knight and g2 at the same time. White has to defend, and you castle to the queenside. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "bb5-castle"]
+[Line "White castles in the Ruy style"]
+[Plan "main"]
+
+{ White gives the pawn for quick development. You attack the bishop and give the pawn back in comfort. } 1. e4 e5 2.
+Nf3 Nc6 3. c3 Nf6 4. Bb5 Nxe4 5. O-O Nd6 { It attacks the bishop on b5. } 6. Bxc6 dxc6 { You open the diagonal for the
+bishop on c8. } 7. Nxe5 Be7 { White has the pawn back, but you have two bishops. Close the file before a rook gets
+there. } 8. d4 O-O { Equal, and your bishops will like the open board. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "qc2-trade"]
+[Line "The queen on c2"]
+[Plan "main"]
+
+{ White holds e4 with the queen and then takes on d5. Your queen takes back, and your bishop looks at hers. } 1. e4 e5
+2. Nf3 Nc6 3. c3 Nf6 4. Qc2 { It protects e4, but the queen is no good defender. } 4... d5 { Attack e4 again. } 5.
+exd5 Qxd5 $1 { The queen stands well in the centre. If White puts the bishop on c4, just take it: nothing protects it.
+} 6. d3 { White stops your e-pawn. } 6... Bf5 { You develop and attack d3. Behind it stands the white queen. } 7. Be2
+O-O-O { Now three pieces look at d3, and White can't hold it. You are clearly better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "early"]
+[Id "qe2-early"]
+[Line "The queen on e2"]
+[Plan "main"]
+
+{ White protects e4 with the queen and blocks the bishop on f1. You take space. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. Qe2
+{ She protects e4 and looks at e5. The bishop on f1 has no way out now. } 4... d5 { The usual answer. } 5. d3 Bc5 {
+Develop towards f2. } 6. Nbd2 O-O { You have castled, and White needs four more moves for that. You are better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-queen-back"]
+[Line "The queen goes home"]
+[Plan "d5"]
+
+{ White sees the trap and brings the queen back. You have quick development for one pawn. } 1. e4 e5 2. Nf3 Nc6 3. c3
+d5 4. Qa4 Bd7 5. exd5 Nd4 6. Qd1 { The only good move. } 6... Nxf3+ { Trade a piece and bring the white queen out
+again. } 7. Qxf3 Nf6 { You attack d5 and develop. White has moved the queen three times. } 8. Bc4 e4 { You win more
+time against the queen. } 9. Qe2 Bd6 { You castle next. For the pawn you have more space and faster pieces, and the
+game is about equal. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-queen-bishop"]
+[Line "White keeps the pin"]
+[Plan "d5"]
+
+{ White adds the bishop to the pin instead of taking on d5. Ask it at once with the a-pawn. } 1. e4 e5 2. Nf3 Nc6 3.
+c3 d5 4. Qa4 Bd7 5. Bb5 $2 { White attacks c6 again, and e4 is still hanging. } 5... a6 $1 { Ask the bishop. It has no
+good answer. } 6. Bxc6 Bxc6 { Your bishop takes back and attacks the queen. } 7. Qb3 dxe4 { Take the pawn and attack
+the knight. } 8. Nxe5 Qf6 { You attack the knight and look at f2. } 9. Nxc6 Qxc6 { Material is even, but your pawn on
+e4 cramps White and you castle to the queenside next. You are much better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-take-d4"]
+[Line "White opens the centre"]
+[Plan "d5"]
+
+{ White takes on d5 and pushes the d-pawn. You pin the knight and castle to the queenside. } 1. e4 e5 2. Nf3 Nc6 3. c3
+d5 4. exd5 { The most popular move. } 4... Qxd5 { The queen stands well here: White's knight can't attack her from c3.
+} 5. d4 Bg4 { Pins the knight that protects d4. } 6. Be2 exd4 { Now d4 needs help. } 7. cxd4 O-O-O { The rook joins
+the attack on d4. } 8. Nc3 Qd7 { She steps back and keeps an eye on d4. The game is equal, with a clear target for
+you. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-bishop-e2"]
+[Line "The e-pawn runs"]
+[Plan "d5"]
+
+{ White puts the bishop on e2 and blocks the queen. Your e-pawn wins time. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. exd5 Qxd5
+5. Be2 { Quiet, and a little too slow. } 5... e4 { The knight has to move. White can't pin the pawn on the e-file. }
+6. Nd4 { The best square. } 6... Nxd4 { Trade. } 7. cxd4 Qxd4 { A free pawn. The white one on d2 can't move while your
+pawn stands on e4. } 8. O-O Be6 { Develop and clear the way for the king. } 9. Nc3 O-O-O { You are a pawn ahead. The
+rook looks down the d-file, and White's bishop on c1 has no way out yet. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-c4"]
+[Line "The c-pawn chases the queen"]
+[Plan "d5"]
+
+{ White attacks your queen with the c-pawn. She steps back, and the d-pawn behind it stays weak for good. } 1. e4 e5
+2. Nf3 Nc6 3. c3 d5 4. exd5 Qxd5 5. c4 { White gives up control of the square d4. } 5... Qd6 { A calm step back. She
+still protects e5 and looks at d4. If a knight comes to b5 later, she goes to e7. } 6. Nc3 Nf6 7. d3 Bf5 { You attack
+d3 at once. } 8. Be2 O-O-O { Rook, queen and bishop all look at d3, and the pawn falls. You are clearly better. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-d3"]
+[Line "White stays small"]
+[Plan "d5"]
+
+{ White keeps everything protected. You castle to the queenside and play in the centre. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5
+4. exd5 Qxd5 5. d3 Bg4 { A pin on the only active white piece. } 6. Be2 O-O-O { The rook looks at d3. } 7. O-O Nf6 {
+You have more space and free play. The plan is the push of the h-pawn. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-d4"]
+[Line "Both pawns forward"]
+[Plan "d5"]
+
+{ White pushes the d-pawn too. You take on e4, the queens come off, and f2 is weak. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4.
+d4 { The board opens at once. } 4... dxe4 { Take and attack the knight. } 5. Nxe5 Nxe5 6. dxe5 Qxd1+ { Trade queens.
+White can't castle any more. } 7. Kxd1 Bc5 { Attack f2 at once. } 8. Ke1 Ne7 { Heading for c6 or g6, where the knight
+attacks e5. You have the easier game. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-d4-knight"]
+[Line "The knight jumps to g5"]
+[Plan "d5"]
+
+{ White wants to win the pawn on e4 back with the knight. You take on d4 in the meantime. } 1. e4 e5 2. Nf3 Nc6 3. c3
+d5 4. d4 dxe4 5. Ng5 $2 { Almost one in four players does this. } 5... Be7 { You attack the knight. It has to take on
+e4. } 6. Nxe4 exd4 { You win a pawn in the centre. } 7. cxd4 Qxd4 { Take. If White trades queens, your knight takes
+back on a great square. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-quiet"]
+[Line "White protects with the d-pawn"]
+[Plan "d5"]
+
+{ White keeps e4 safe and plays slowly. You develop the knight, and the game is the same as after the other move
+order. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. d3 { Quiet and solid. } 4... Nf6 { Attack e4 a second time. } 5. Be2 dxe4 {
+White has forgotten that the d-file opens. } 6. dxe4 Qxd1+ { Trade the queens. } 7. Bxd1 Nxe4 { A pawn ahead without
+queens. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-pin"]
+[Line "The bishop pin against the d-pawn"]
+[Plan "d5"]
+
+{ White pins your knight and hits e5. Your queen goes to d5 and attacks two pieces. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4.
+Bb5 { A pin, and e5 is attacked. } 4... dxe4 { Take and attack the knight. } 5. Nxe5 Qd5 $1 { She attacks the knight
+and the bishop at the same time. (Another good move is the queen to g5, with more traps and more risk. The trap
+collection shows it.) } 6. Bxc6+ { The best for White. } 6... bxc6 { Take back. The knight is still attacked. } 7. d4
+exd3 { Take in passing. } 8. O-O { White castles first. If the knight takes on d3 at once, your queen takes on g2. }
+8... Bd6 { Develop and attack the knight. } 9. Nxd3 Ne7 { You castle next. You have two bishops and open lines. Broken
+pawns are a small price, and the game is about equal. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "strike"]
+[Id "strike-pin-centre"]
+[Line "White protects the wrong piece"]
+[Plan "d5"]
+
+{ White protects the knight with the d-pawn. But the bishop on b5 hangs too. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Bb5
+dxe4 5. Nxe5 Qd5 6. d4 $2 { It protects the knight. The queen attacked two pieces. } 6... Qxb5 { You take the other
+one. } 7. c4 { White attacks the queen and hopes to win the knight on c6. } 7... Qa5+ { She leaves with a check, so
+White has no time. } 8. Bd2 Qa6 { She still protects the knight. You are a piece ahead. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "gambit-knight-d4"]
+[Line "The countergambit, main line"]
+[Plan "f5"]
+
+{ You answer with the f-pawn, as Ponziani himself suggested. The e-pawn drives the knight away, and you develop around
+it. Riskier than the other two ways. } 1. e4 e5 2. Nf3 Nc6 3. c3 f5 { The wild answer. White is a little better with
+exact play, but few people know it. } 4. exf5 e4 { The pawn attacks the knight. } 5. Nd4 Nf6 { Develop and protect e4.
+} 6. Nxc6 { Most people trade. } 6... dxc6 { You open the way for the bishop to f5. } 7. d4 Bxf5 { You have your pawn
+back and the freer game. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "gambit-queen-e2"]
+[Line "White pins the e-pawn"]
+[Plan "f5"]
+
+{ White saves the knight with a pin. Your queen ends it, and the knight has to run after all. } 1. e4 e5 2. Nf3 Nc6 3.
+c3 f5 4. exf5 e4 5. Qe2 { White pins the pawn to your king. } 5... Qe7 { The pin is gone. } 6. d3 $2 { White attacks
+the pawn again. But the knight hangs. } 6... exf3 { Take it. } 7. Qxe7+ Bxe7 { You develop with the trade. } 8. gxf3
+d5 { You are a piece ahead and attack f5. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "gambit-d4"]
+[Line "White hits the centre"]
+[Plan "f5"]
+
+{ White answers with the d-pawn. You take on e4 and develop. } 1. e4 e5 2. Nf3 Nc6 3. c3 f5 4. d4 { The strongest
+answer. } 4... fxe4 { You take and attack the knight. } 5. Nxe5 Nf6 { Protects e4 and stops the check on h5. } 6. Nd2
+d5 { A solid chain. White is a little better, but you can play. } 7. Bb5 Bd7 { You break the pin and castle soon. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "gambit-d3"]
+[Line "White keeps it closed"]
+[Plan "f5"]
+
+{ White protects e4. You take it anyway, and a small trick with two knights keeps the game equal. } 1. e4 e5 2. Nf3
+Nc6 3. c3 f5 4. d3 { Careful play. } 4... Nf6 { It attacks e4 with a second piece. } 5. Be2 fxe4 { Take. White has to
+take back. } 6. dxe4 Nxe4 { A pawn, for the moment. } 7. Nxe5 { White takes one too. } 7... Nxe5 8. Qd5 { The queen
+attacks both your knights. } 8... d6 { Protect one and let the other go. After White takes it, the pieces are even
+again. } 9. Qxe4 Be7 { Block the file and castle next. The game is equal. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "gambit-bishops"]
+[Line "The bishop comes to b5"]
+[Plan "f5"]
+
+{ White develops the bishop and leaves e4 alone. You take, and the knight on f3 is in trouble. } 1. e4 e5 2. Nf3 Nc6
+3. c3 f5 4. Bb5 { White treats it like a Ruy Lopez. } 4... fxe4 { Take and attack the knight. } 5. Bxc6 dxc6 { Your
+queen can come out now. } 6. Nxe5 Qg5 { The knight on e5 and the pawn on g2 are attacked. } 7. d4 Qxg2 { A pawn and an
+attack on the rook. White's king stays in the middle. } *
+
+[Event "Against the Ponziani course"]
+[White "Opponent"]
+[Black "You"]
+[Result "*"]
+[Chapter "gambit"]
+[Id "gambit-bishop-d3"]
+[Line "The bishop blocks the d-pawn"]
+[Plan "f5"]
+
+{ White protects e4 from d3 and then takes on f5. Your e-pawn attacks bishop and knight at the same time. } 1. e4 e5
+2. Nf3 Nc6 3. c3 f5 4. Bd3 { It blocks the d-pawn. } 4... Nf6 { Attack e4 again. } 5. exf5 { White takes the pawn. }
+5... e4 $1 { The fork: bishop and knight. } 6. Bc2 { White can save only one of them. } 6... exf3 { You win a knight
+for two pawns. } 7. Qxf3 Qe7+ { A check before you do anything else. } 8. Kd1 Qf7 { The queen protects d5 for your
+next pawn move and stands safe from the e-file. White has lost the right to castle. } *

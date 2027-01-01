@@ -1,0 +1,13 @@
+{
+ "opening": "Caro-Kann",
+ "color": "black",
+ "courses": ["caro-kann", "caro-sidelines"],
+ "order": 6,
+ "start": "1.e4 c6",
+ "intro": [
+  "You play solid moves, and White often wants too much too soon. Most traps are about three things: the pawn on b2 after White's bishop has left c1, the queen check on h4 after White has moved the f-pawn, and pieces that nobody protects.",
+  "Don't be afraid of sacrifices on f7. In this opening they usually fail, because your pawns on c6 and e6 keep the king safe."
+ ],
+ "also": ["caro-kann/start-check", "caro-kann/start-g4", "caro-kann/start-b2", "caro-kann/start-knight-gift", "caro-kann/start-exchange-gift", "caro-kann/adv-h4-g4", "caro-kann/ex-e4-fork", "caro-kann/cl-f7-sacrifice", "caro-kann/cl-smothered", "caro-kann/cl-gambit-queen", "caro-kann/fan-queen-hang", "caro-kann/fan-c3",
+  "caro-sidelines/start-fishing", "caro-sidelines/start-lost-bishop", "caro-sidelines/start-side-check", "caro-sidelines/start-f7-fails", "caro-sidelines/start-fork", "caro-sidelines/nf3-check-mate", "caro-sidelines/nf3-jump-queen", "caro-sidelines/nf3-two-queen-offer", "caro-sidelines/nf3-d3-wrong", "caro-sidelines/nf3-bishop-gift", "caro-sidelines/bc4-queen-f3", "caro-sidelines/bc4-takes-d5", "caro-sidelines/bc4-check-d3", "caro-sidelines/nc3-check", "caro-sidelines/other-qf3-check"]
+}

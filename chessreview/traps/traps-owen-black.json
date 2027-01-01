@@ -1,0 +1,12 @@
+{
+ "opening": "Owen Defence",
+ "color": "black",
+ "courses": ["owen"],
+ "order": 12,
+ "start": "1.e4 b6",
+ "starts": ["1.e4 b6", "1.d4 b6"],
+ "intro": ["Your bishop on b7 looks at e4 and, behind it, at g2 and the rook on h1. Nearly all of these traps come from that one diagonal: something on e4 moves or falls, and the bishop takes on g2.",
+  "So attack e4 early with the knight, sometimes with the f-pawn, and ask after every white move whether the diagonal is open now.",
+  "The lines with an early ...f5 are gambles. The Owen course shows the safe way to play; use the gambles only in fast games."],
+ "also": ["owen/start-rook", "owen/start-fork", "owen/start-storm", "owen/e4-ask", "owen/e4-guard-push", "owen/e4-guard-ne2", "owen/e4-three", "owen/nf3-order", "owen/nf3-bc4-net", "owen/nf3-italian-castle", "owen/e4-bd3-bh4", "owen/side-bc4-qf3", "owen/side-bc4-qf3-d4", "owen/side-bc4-qh5", "owen/side-bc4-sac", "owen/side-f4", "owen/side-f4-d3", "owen/side-f4-gift", "owen/side-g3", "owen/d4-c4-d5", "owen/d4-london-gift"]
+}

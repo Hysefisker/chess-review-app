@@ -1,0 +1,14 @@
+{
+ "opening": "London and quiet d4 systems",
+ "color": "white",
+ "courses": ["london"],
+ "order": 9,
+ "start": "1.d4",
+ "starts": ["1.d4 d5 2.Bf4", "1.d4 d5 2.Nf3", "1.d4 d5 2.e3", "1.d4 d5 2.Nc3", "1.d4 d5 2.Bg5", "1.d4 d5 2.e4", "1.d4 Nf6 2.Bf4", "1.d4 Nf6 2.Nf3", "1.d4 Nf6 2.Nc3", "1.d4 Nf6 2.Bg5", "1.d4 e5", "1.d4 f5", "1.d4 g6 2.Nf3"],
+ "intro": [
+  "You start with the d-pawn and leave the c-pawn at home: London, Jobava, Colle, Trompowsky, or a gambit with e4. Black often answers with the same moves every time, and that is where the traps are.",
+  "Look at c7 when your bishop is on f4 and a knight can jump to b5. Look at h5 when Black has moved the f- or g-pawn, because your queen gives check there. And look at b7 when Black's bishop has left c8.",
+  "The Englund Gambit and the Dutch Defence are here too: many players know one trick in them and nothing else."
+ ],
+ "also": []
+}

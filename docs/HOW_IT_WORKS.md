@@ -10,6 +10,7 @@ This is the long version, for people who want to know where a label or a number 
 - [Progress: patterns across your games](#progress-patterns-across-your-games)
 - [Practice](#practice)
 - [Openings](#openings)
+- [Traps](#traps)
 - [Engine settings and speed](#engine-settings-and-speed)
 - [Command line](#command-line)
 - [Settings from outside](#settings-from-outside)
@@ -105,7 +106,7 @@ A move counts as right when Stockfish's stored lines call it good. Other moves a
 
 ## Openings
 
-Twelve courses. Every line has a lesson with a note on each move and a drill in which you play your side from memory.
+Fourteen courses. Every line has a lesson with a note on each move and a drill in which you play your side from memory.
 
 | As White, after 1.e4 | Against | Lines | Share* |
 |---|---|---|---|
@@ -115,6 +116,7 @@ Twelve courses. Every line has a lesson with a note on each move and a drill in 
 | 4. French and Caro-Kann | 1...e6, 1...c6 | 81 | 17% |
 | 5. Scandinavian, Pirc and the rest | everything else | 87 | 22% |
 | Extra: Tennison Gambit | 1...d5 | 105 | (10%) |
+| Extra: Ponziani | 1...e5 2.Nf3 Nc6 | 81 | (30%) |
 
 | As Black | Against | Lines | Share* |
 |---|---|---|---|
@@ -124,10 +126,11 @@ Twelve courses. Every line has a lesson with a note on each move and a drill in 
 | 4. The Slav | 1.d4 d5 2.c4 c6 | 78 | 8% |
 | 5. English, Réti and the rest | every other first move | 110 | 12% |
 | Extra: Owen Defence | 1.e4 or 1.d4, answered by 1...b6 | 90 | |
+| Extra: Against the Ponziani | 1.e4 e5 2.Nf3 Nc6 3.c3 | 56 | |
 
 \* Of games with 1.e4 for White, of all games for Black: about 720,000 and 750,000 rated Lichess games from 2026 without bullet, players rated 900 to 1900.
 
-**Why these moves.** Ideas repeat between the parts (Bb5 in parts 1 and 3, a pawn on e5 in part 4; ...d5 and an early bishop in all parts for Black), and side lines need little theory. Stockfish finds all of them playable, but they are not always its first choice. The two extras are fun and objectively a bit worse: Stockfish gives White roughly +0.6 to +0.9 against the Owen Defence.
+**Why these moves.** Ideas repeat between the parts (Bb5 in parts 1 and 3, a pawn on e5 in part 4; ...d5 and an early bishop in all parts for Black), and side lines need little theory. Stockfish finds all of them playable, but they are not always its first choice. The extras are for fun. The Tennison and the Owen Defence are objectively a bit worse: Stockfish gives White roughly +0.6 to +0.9 against the Owen Defence. The Ponziani is sound, and its course often picks the move that sets a trap over the best one.
 
 **How much to learn.** *Must know* has 8 to 12 lines per course, *Solid* about 35 in all, *Everything* the rest. Nobody marks lines by hand. From real games the app works out how likely you are to reach each position if you play the course moves. A move that punishes a mistake counts three times. Lines are then picked one by one, by what each adds to the ones already picked. "You know your 4th move in 63% of games" is calculated from the same games. Lines you have begun keep coming back, whatever the level.
 
@@ -138,6 +141,25 @@ Twelve courses. Every line has a lesson with a note on each move and a drill in 
 **Course check.** For a game that reaches a course, the review shows where you or your opponent left it, what the course plays there and why. If a game fits several courses, the one it follows longest counts.
 
 The notes were written with the help of AI and checked with Stockfish and against real games. If you find a mistake in one, please report it.
+
+## Traps
+
+A trap is a natural move by the opponent that loses. There are 1,482, in 24 collections: one for each opening and colour. About 250 of them are lines of the courses; the rest are only here. The traps come from three places: 5.2 million Lichess games, searched for popular moves that lose; known traps; and lines tried out with Stockfish.
+
+**The order** is from the safest to the riskiest. For each trap the app looks at every move you make up to the opponent's mistake, and takes the lowest score you could be left with if they answer perfectly each time:
+
+| Group | Your score if they never go wrong | Traps |
+|---|---|---|
+| Safe | −0.5 or better | 981 |
+| Small risk | −0.5 to −1.2 | 379 |
+| Risky | −1.2 to −2.5 | 112 |
+| Gamble | below −2.5 | 10 |
+
+Scores are in pawns, from your side. They come from a search of 0.6 seconds or more per position, so traps close to a limit could also be in the next group.
+
+**"Fall for it"** is the share of players who made the mistake, of all who had the position in those games. With fewer than 20 games the app says that it is rare. Players in your games may be stronger or weaker.
+
+**Drills** begin with the move that sets the trap. If you play a move that sets another trap from the same position, it isn't counted as a mistake.
 
 ## Engine settings and speed
 

@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% set page = "openings" %}
+{% block title %}Traps · Chess Review{% endblock %}
+{% block css %}<link rel="stylesheet" href="{{ url_for('static', filename='openings.css') }}"><link rel="stylesheet" href="{{ url_for('static', filename='traps.css') }}">{% endblock %}
+{% block main %}
+<main class="op-main openings">
+  <header class="op-head"><div class="op-titles"><nav class="sib" aria-label="Openings and traps"><a href="/openings">Openings</a><h1>Traps</h1></nav>
+    <div class="op-sub">Natural moves that lose. Set the trap, and know what happens if they see it.</div></div><nav class="chips" id="sides" aria-label="Your colour"></nav></header>
+  <div class="trap-bar" id="bar" hidden>
+    <label><span>Opening</span><select id="pack"></select></label>
+    <label><span>Search</span><input type="search" id="find" placeholder="Name or move" autocomplete="off"></label>
+    <div class="chips" id="sort" role="group" aria-label="Order"><button class="chip" data-sort="safe">Safest first</button><button class="chip" data-sort="falls">Most people fall for it</button></div>
+  </div>
+  <div id="traps" class="op-home"><p class="muted">Loading the traps…</p></div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='traps.js') }}"></script>{% endblock %}

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "chess-review"
-version = "1.0.0"
+version = "1.1.0"
 description = "Looks at your own chess games with Stockfish: where they turned, why, and what to practise."
 readme = "README.md"
 license = "GPL-3.0-or-later"
@@ -38,4 +38,4 @@ chess-review = "chessreview.cli:main"
 packages = ["chessreview", "chessreview.static", "chessreview.templates"]
 
 [tool.setuptools.package-data]
-chessreview = ["templates/*.html", "static/*", "static/fonts/*", "courses/*"]
+chessreview = ["templates/*.html", "static/*", "static/fonts/*", "courses/*", "traps/*"]

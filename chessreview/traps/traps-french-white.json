@@ -1,0 +1,13 @@
+{
+ "opening": "French",
+ "color": "white",
+ "courses": ["french-caro"],
+ "order": 5,
+ "start": "1.e4 e6",
+ "intro": [
+  "Black builds a solid wall and attacks your pawn on d4. Many players take that pawn too early, and then a bishop check on b5 opens the line of your queen.",
+  "The pawn on e5 drives the knight away from f6. Then the black king has few friends: look for the queen on g4, the bishop sacrifice on h7 and the open h-file.",
+  "In the Exchange Variation look for loose bishops: the one on g4 that nobody protects, and the one on d6 that has no way back."
+ ],
+ "also": ["french-caro/start-greek", "french-caro/start-queen-trap", "french-caro/start-queen-h5", "french-caro/start-queen-g4", "french-caro/fr-greek-g6", "french-caro/fr-ne7-g6"]
+}

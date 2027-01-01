@@ -1,0 +1,820 @@
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "idea"]
+[Line "How the Ponziani works"]
+[Drill "no"]
+
+{ You play c3 on move 3 to build a big centre with d4. If Black swaps pawns on d4 you take back with the other pawn, and a push to d5 chases the c6 knight. Black has only a few good answers, and many natural moves lose a piece or worse. } 1. e4 { You take the centre and open the way for the bishop and the queen. } 1... e5 { Black does the same. } 2. Nf3 { The knight attacks the e5 pawn. } 2... Nc6 { The knight defends it. } 3. c3 { The Ponziani. The pawn prepares d4, and it opens a second road for the queen: to a4 or b3. } 3... Nf6 { The most common answer: a counter-attack on e4. } 4. d4 $1 { You leave the e4 pawn hanging and go for the centre. If Black takes on e4, d5 hits the knight on c6. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "s-bb5"]
+[Line "The check that wins the queen"]
+
+{ Six out of ten players fall for this one. Black kicks your knight with the d-pawn, and a bishop check wins a lot of material, because your knight on e5 guards d7. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 { Black takes the pawn. } 5. d5 { The push you want in every line of this opening: the knight has to move. } 5... Ne7 { The most popular square. } 6. Nxe5 { You have your pawn back. Now you hope that Black kicks the knight. } 6... d6 $4 { The natural kick, and the losing move. } 7. Bb5+ $1 { Don't move the knight: give check. The knight on e5 guards d7 and c6. } 7... Bd7 8. Bxd7+ { Only the queen can take back, because your knight covers d7. } 8... Qxd7 9. Nxd7 { You have won the queen. Black takes the knight on d7, and that is a queen for a knight. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "s-qa4"]
+[Line "The bishop left behind on b4"]
+
+{ Black castles, as everyone does, and loses the bishop on b4. The queen on a4 attacks it, and the knight that guarded it has been chased away. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 { Black aims at f2. It is natural, but the bishop walks into your d4 push. } 4. d4 { You win time by attacking the bishop. } 4... exd4 5. cxd4 { Two pawns side by side in the centre. } 5... Bb4+ { The usual check. } 6. Nc3 { You block with a developing move. } 6... Nf6 { Black attacks e4. } 7. d5 $1 { The push again. The knight on c6 was the only guard of the bishop on b4. } 7... Ne7 { The most common reply. } 8. Qa4 $1 { A double purpose: you attack the bishop on b4 and wait for Black to castle. } 8... O-O $4 { The natural move drops the bishop. } 9. Qxb4 { You are a whole bishop up. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "s-qe2"]
+[Line "The queen lines up on the e-file"]
+
+{ The black knight stands on e4 and the black king on e8, both on the same line. You put the queen on e2, open the e-file, and take with check. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 { The main answer: Black takes the d-pawn. } 5. e5 { You push the attacker away. } 5... Ne4 { The knight jumps forward. } 6. Qe2 { The queen attacks the knight, with the black king behind it on the same line. } 6... d5 { Black defends the knight. } 7. exd6 { You take in passing. The pawn that guarded the knight is gone. } 7... Qxd6 $4 { It looks right to take back, but the knight on e4 has no guard. } 8. Qxe4+ { You win a knight, with check. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "s-pin"]
+[Line "The bishop pins the queen"]
+
+{ After 3...d5 4.Qa4 Black takes on e4 and later puts the queen on c6. Your bishop comes to b5, and the black queen can't get away because the king stands behind it. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 { Black hits the centre at once. This is one of the best replies. } 4. Qa4 { The queen pins the knight on c6 and attacks e4. } 4... dxe4 5. Nxe5 { The pinned knight can't take you. } 5... Qd5 { Black attacks your knight and defends e4. } 6. Nxc6 { You swap on c6 and wait for the wrong move. } 6... Qxc6 $4 { It attacks your queen, but it runs into a pin. } 7. Bb5 $1 { The queen on c6 can't leave the line to the king. } 7... Bd7 8. Bxc6 { You have the queen for a bishop. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "s-nc6"]
+[Line "The knight check that wins the queen"]
+
+{ Your queen and the black king stand on the same open file, with only your own knight between them. The knight jumps to c6: the queen gives check, and the knight attacks the black queen. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Nb8 { The knight goes home. } 6. Qe2 { You attack the e4 knight and look at the king down the e-file. } 6... Nf6 7. Nxe5 { The queen now stands behind your knight. } 7... Nxd5 $4 { Black grabs a pawn and forgets the e-file. } 8. Nc6+ { The knight moves away, the queen gives check, and the knight attacks the black queen. } 8... Be7 9. Nxd8 { You have won the queen for a knight. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "start"]
+[Id "s-mate"]
+[Line "Mate with queen and bishop"]
+
+{ 3...f6 defends e5 but opens the line to the king. The bishop and the queen aim at f7, and an ordinary pawn move by Black allows mate in two. } 1. e4 e5 2. Nf3 Nc6 3. c3 f6 $6 { It holds e5, but it weakens the king. } 4. Bc4 $1 { The bishop looks down the open line to f7 and g8. } 4... Nge7 5. Qb3 { You threaten mate on f7. } 5... d6 $4 { It opens a square for the king but does not stop the bishop. } 6. Bf7+ Kd7 7. Qe6# { Mate. The bishop guards the queen. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nd5-nde7"]
+[Line "The bishop goes to g5 with mate"]
+
+{ The knight steps back to e7 and shuts in its own king. The queen on b3 threatens mate on f7, and if the knight moves again, you mate in two. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 { The most popular square. } 6. Bc4 { You attack the knight. It has seven or so ways to answer and only one is good: ...Nb6. (6.cxd4 is the usual move, but it sets fewer traps.) } 6... Nde7 $2 { It looks solid, but it blocks the king. } 7. Qb3 $1 { The threat is Bxf7 mate. } 7... Ng6 $4 { It gives the king e7, and that is not enough. } 8. Bxf7+ Ke7 9. Bg5# { Mate on move 9. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nd5-dxc3"]
+[Line "Black grabs pawns and loses a knight"]
+
+{ Black takes a second pawn and leaves the knight on d5 where it is. You take the knight and then the pawn. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 dxc3 $2 { Greedy: the knight on d5 was attacked. } 7. Bxd5 cxb2 8. Bxb2 { You are a piece up for two pawns, and all your pieces come out fast. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nd5-ndb4"]
+[Line "The knight jumps to b4"]
+
+{ The knight goes to b4, where your c-pawn takes it. Black gets a check and two pawns, which is not enough for a piece. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Ndb4 $2 { Black hopes the pawn on c3 can't take. } 7. cxb4 { It can. } 7... Bxb4+ 8. Bd2 { You block the check and stay a knight ahead for two pawns. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nd5-nce7"]
+[Line "The other knight defends"]
+
+{ Black guards d5 with the c6 knight. That is safe for a moment, but the pieces get in each other's way. You castle, and if Black takes on c3, a piece falls on d5. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nce7 $6 { It defends d5 and blocks the bishop on f8. } 7. O-O { Simple. Your king is safe and Black's isn't. } 7... dxc3 $2 { One pawn too many. } 8. Bxd5 Nxd5 9. Qxd5 { You have won a knight for two pawns. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nb6-be7"]
+[Line "The knight goes to g5: a quiet move loses"]
+
+{ Here you take a risk: you leave the pawn on c3 and jump to g5. If Black develops with ...Be7, the queen comes to h5, and castling allows mate in one. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 { The only good move. } 7. Bb3 { The bishop stays on the line to f7. } 7... dxc3 { The most common reply: Black takes a second pawn. } 8. Ng5 $5 { A gamble. Stockfish likes 8.Nxc3 a little more, and against the best replies you are about a pawn behind. But every slow move by Black loses. } 8... Be7 $2 { The most natural move. } 9. Qh5 { Three pieces look at f7, and h7 is in danger too. } 9... O-O $4 10. Qxh7# { Mate: the knight guards the queen. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nb6-h6"]
+[Line "The knight takes on f7"]
+
+{ Black asks the knight a question, and it answers on f7. The king can't take, because the bishop on b3 guards the knight. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 7. Bb3 dxc3 8. Ng5 h6 $2 { Black kicks the knight. } 9. Nxf7 { You attack the queen and the rook. The bishop on b3 guards the knight. } 9... Qh4 10. Nxh8 { You are a rook up. The knight in the corner may be lost later, but that still leaves you ahead. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nb6-cxb2"]
+[Line "Black takes a third pawn"]
+
+{ Black keeps eating. The bishop check on f7 costs the king its right to castle, and all your pieces come at it. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 7. Bb3 dxc3 8. Ng5 cxb2 $2 { A third pawn, and no piece developed. } 9. Bxf7+ Ke7 10. Bxb2 { You are a pawn down, but the black king is in the middle and cannot castle. White is winning. } 10... h6 11. Qf3 $1 { Don't save the knight. The queen joins, and the attack is stronger. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nb6-d5"]
+[Line "When Black answers the knight jump well"]
+
+{ The best defence is ...d5. Take in passing, win the pawn on c3 back and castle. You are a pawn down with quick development, so know that this can happen. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 7. Bb3 dxc3 8. Ng5 d5 $1 { The right answer: it blocks the bishop. (8...Nxe5 is at least as good. Then 9.Nxc3 leaves you a pawn or so behind.) } 9. exd6 Bxd6 10. Nxc3 { You are one pawn down. Black is a little better, but your pieces come out quickly. } 10... O-O 11. O-O { All your pieces have good squares, and f7 is still a target. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nb6-calm"]
+[Line "Black returns the pawn with ...d5"]
+
+{ Black pushes the d-pawn before taking on c3. You take in passing and castle, and the game is level. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 7. Bb3 d5 { Black blocks the bishop first. } 8. exd6 Qxd6 { (If 8...Bxd6, castle as well.) } 9. O-O { Your king is safe, and the pawn on d4 will be taken back. } 9... Be7 10. Nxd4 { Material is equal. You have the more active bishop. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nd5"]
+[Id "nb6-d6"]
+[Line "Black attacks your centre pawn"]
+
+{ Black hits e5 with the d-pawn. You swap it off, castle and get the pawn on d4 back later. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 7. Bb3 d6 { Black wants your e5 pawn gone. } 8. exd6 Bxd6 9. O-O O-O 10. Bg5 { The pin bothers the queen. The pawn on d4 can be taken later, and the game is about equal. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ne4-bf5"]
+[Line "Black defends the knight and still loses it"]
+
+{ This is the main defence, and there is a second trap behind it. Black takes on d6 with the wrong piece, and your knight move wins a piece. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ne4 6. Qe2 d5 7. exd6 Bf5 { The best square: the bishop guards the knight. } 8. Nbd2 { One more attacker on e4. } 8... Qxd6 $2 { The natural way to take back. } 9. Nxe4 Qe6 { Black pins your knight and hopes to win it back... } 10. Ng3 $1 { ...but it leaves with an attack on the bishop, and the queens face each other. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ne4-f5"]
+[Line "Black holds the knight with the f-pawn"]
+
+{ Black defends with ...f5 and you open the game at once. Taking back with the queen loses the knight. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ne4 6. Qe2 f5 { The other way to hold the knight. } 7. exf6 { You take in passing: the guard of e4 is gone. } 7... Qxf6 $2 { It leaves the knight hanging. } 8. Qxe4+ Be7 9. Bd3 { You are a knight up. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ne4-f5-d5"]
+[Line "Black holds the knight a second time"]
+
+{ Black finds ...d5 after you take in passing. You bring one more attacker, and the king's side stays full of holes. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ne4 6. Qe2 f5 7. exf6 d5 { Now the d-pawn holds the knight. } 8. Nbd2 { You attack it again. } 8... Qxf6 9. Nxe4 dxe4 10. Qxe4+ { You have your pawn back, with check. } 10... Ne7 $2 { It loses another pawn. } 11. Nxd4 { You are a pawn up, and the black king is in trouble on the open file. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ne4-nc5"]
+[Line "The knight steps back to c5"]
+
+{ Moving the knight out of danger lets you take the centre for free, and your pawns chase it again. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ne4 6. Qe2 Nc5 $2 { The knight runs, but it has no good squares. } 7. cxd4 Ne6 8. d5 { One pawn attacks two knights. } 8... Ncd4 9. Nxd4 Nxd4 10. Qe4 { You attack the knight in the middle, which has few squares left. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "qe7-d6"]
+[Line "Black pins the e-pawn"]
+
+{ The queen on e7 stops you from taking on f6. Take back on d4, pin the knight and castle. If Black takes on d4, the rook lands on the open file. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Qe7 { The e5 pawn is pinned to your king. } 6. cxd4 { You ignore the pin and build the centre. } 6... d6 7. Bb5 { You pin the knight that attacks your pawns. } 7... dxe5 8. O-O { Now the e-file belongs to you. } 8... exd4 $2 { Too greedy. } 9. Nxd4 Qc5 10. Re1+ { The rook arrives with check. You gave a pawn, but the black king is stuck in the middle and two pieces attack the knight on c6. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ng4-d6"]
+[Line "The knight in trouble on g4"]
+
+{ The knight went to g4 and Black strikes at e5. Kick the knight first. If Black then takes on e5, your pawn takes the knight, and taking on f2 costs it too. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ng4 { The knight attacks e5, but it can be kicked. } 6. cxd4 d6 7. h3 $1 { Ask the knight where it is going. } 7... Nxf2 $6 { A knight for two pawns and some checks. It doesn't work. } 8. Kxf2 dxe5 9. Bb5 { You pin the knight and clear the way for the rook to e1. You are a knight up for two pawns, and your king is safe enough. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ng4-nh6"]
+[Line "The bishop takes on h6"]
+
+{ If the knight goes back to h6, push the d-pawn, and then take on h6. Black is left with broken pawns and a king that finds no shelter. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ng4 6. cxd4 d6 7. h3 Nh6 8. Nc3 { You guard the centre and develop. } 8... dxe5 9. d5 { Don't take back: attack the knight. } 9... Nd4 10. Bxh6 $1 { First you break up the pawns in front of the black king. } 10... gxh6 11. Nxd4 exd4 12. Bb5+ { An important check: now Black can't take your knight on c3. } 12... Bd7 13. Qxd4 { You attack the rook on h8, and Black's pawns are in pieces. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ng4-bb4"]
+[Line "The check on b4 first"]
+
+{ Black checks and castles. Then you kick the knight to the edge and build up with ease. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ng4 6. cxd4 Bb4+ 7. Nc3 O-O 8. h3 { The knight has to go to the edge. } 8... Nh6 9. Bd3 { The bishop aims at h7. You have a big centre, and the black knight on h6 does nothing. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "knights"]
+[Id "ng8-trap"]
+[Line "The knight goes all the way back"]
+
+{ Black has moved the knight out and home again. Take the centre, then push d5 and d6 while Black is still asleep. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Ng8 { Black has lost two moves. } 6. cxd4 Bb4+ 7. Nc3 Nge7 $2 { It looks natural, but d5 comes with an attack. } 8. d5 Bxc3+ 9. bxc3 Na5 10. d6 $1 { The pawn hits the knight and locks in the bishop on c8. } 10... cxd6 11. exd6 Ng6 12. Qe2+ { The check on the open file is awkward: Black can't castle now. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-c6"]
+[Line "Black blocks the check with the c-pawn"]
+
+{ The same trap as in the first chapter, but Black blocks with ...c6. You keep taking on c6, and the black king ends up in the open. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Ne7 6. Nxe5 d6 7. Bb5+ c6 { Blocking with the pawn is a bit better, and still loses. } 8. dxc6 bxc6 { (8...Qa5 is met by 9.cxb7+, and the pawn queens on a8.) } 9. Nxc6 { The knight takes too, and the bishop guards it. } 9... Qb6 10. Nd4+ { You open the line of the bishop with check. } 10... Bd7 11. Bxd7+ Kxd7 12. O-O { You are a pawn up, and the black king has no shelter. White is winning. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-ng6"]
+[Line "The queen looks at f7"]
+
+{ Black meets your knight with ...Ng6, the best move. Your queen comes to f3 and threatens mate on f7 and the knight on e4 at once. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Ne7 6. Nxe5 Ng6 { The best reply: it asks your knight to swap. } 7. Qf3 { Two threats: mate on f7 and the knight on e4. } 7... Nxe5 8. Qxe4 { Now the other knight is pinned to the king. } 8... Qe7 9. Be2 { You get ready to castle. The game is about level, with more space for you. } 9... d6 10. O-O { Next come f4 and Be3. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-ng6-d6"]
+[Line "The pinned knight falls"]
+
+{ Black defends the pinned knight with the pawn. You attack it with a pawn of your own. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Ne7 6. Nxe5 Ng6 7. Qf3 Nxe5 8. Qxe4 d6 $2 { It guards the knight, but a pawn attack is coming. } 9. f4 { The knight is pinned to the king, so it can't step away. } 9... f5 10. Qe2 { You keep the pin, and the knight is lost. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-nf6"]
+[Line "Black leaves the knight on e7"]
+
+{ Black retreats to f6 and keeps things together. But the pawn on d5 is poisoned: taking it costs a knight. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Ne7 6. Nxe5 Nf6 7. Bc4 { You defend d5 and look at f7. } 7... Nexd5 $2 { It seems to win a pawn. } 8. Bxd5 Nxd5 9. Qxd5 { You are a knight up for a pawn, and f7 is attacked twice. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-nb8"]
+[Line "The knight goes home and Black is careful"]
+
+{ Black finds the right move after your queen comes to e2: ...Be7 covers the e-file. Then you just go on developing. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Nb8 6. Qe2 Nf6 7. Nxe5 Be7 { It closes the file, so there is no knight check to fear. } 8. Qd1 { The queen has done its job. It makes room for the bishop. } 8... O-O 9. Be2 d6 10. Nf3 { The game is level. You have a bit more space. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-bc5"]
+[Line "Black gives a knight for an attack"]
+
+{ Black leaves the knight on c6 and aims at f2. It looks scary, but your king is safe on e2, and you win a piece. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 $5 { Black gives up a knight for an attack on f2. } 6. dxc6 Bxf2+ 7. Ke2 { The king attacks the bishop, and only the knight on e4 guards it. } 7... bxc6 8. Nbd2 { You swap the knight that guards the bishop. } 8... Nxd2 9. Kxf2 { The bishop is gone. } 9... Nxf3 10. Qxf3 { You have a bishop for three pawns, and Black has no attack left. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-bc5-bb6"]
+[Line "The attack with the bishop back on b6"]
+
+{ Here Black keeps the attack going. Your queen goes to d5 and attacks the knight on e4. Castling is a mistake, and the best move is hard to find. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Bc5 6. dxc6 Bxf2+ 7. Ke2 Bb6 { The bishop steps back and the attack goes on. } 8. Qd5 $1 { You attack the knight on e4 and look at f7. (The best answer is 8...Nf2, and then 9.Rg1 leaves Black a bit better.) } 8... O-O $2 { The king is safe, but the knight is lost. } 9. Qxe4 { You are two knights up for the moment. } 9... d5 10. Qh4 { Offer the queens: without them there is no attack. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6o"]
+[Id "d6-main"]
+[Line "Black defends with the d-pawn"]
+
+{ A solid answer. You pin the knight, castle, and push d5 when Black has castled. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 d6 { Black holds e5. } 5. Bb5 { You pin the knight, so e5 and e4 are both in play. } 5... Bd7 { It breaks the pin. } 6. O-O Be7 7. Re1 { The rook guards e4. } 7... O-O 8. d5 { Now the knight must move, and you have more space. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6o"]
+[Id "d6-bd5"]
+[Line "The bishop lands on d5"]
+
+{ Black chases your bishop with the a- and b-pawns and then takes on e4. The bishop goes to d5 and attacks both knights. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 d6 5. Bb5 a6 6. Ba4 b5 7. Bb3 { The bishop was chased to a better square. } 7... Nxe4 $2 { It seems to win a pawn. } 8. Bd5 $1 { One bishop, two knights: both are attacked. } 8... Bb7 9. Bxe4 { You are a knight up for a pawn. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6o"]
+[Id "d5-dxe4"]
+[Line "Black hits the centre with the d-pawn"]
+
+{ Everything is attacked at once. Pin the knight, take on e5, and win a pawn and a rook if Black does nothing about c6. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 d5 { Black strikes in the middle. } 5. Bb5 { The pin decides who wins e5. } 5... dxe4 6. Nxe5 { You threaten to win a pawn on c6. } 6... Be7 $2 { It ignores the threat. (6...Bd7 is right.) } 7. Nxc6 bxc6 8. Bxc6+ { The bishop attacks the king and the rook on a8. } 8... Bd7 9. Bxa8 { You are a rook up. Black takes the bishop in the corner, and then you have a rook for a bishop and an extra pawn. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6o"]
+[Id "d5-exd4"]
+[Line "Black swaps on d4 and jumps to e4"]
+
+{ The best line for Black. The knight sits well on e4, and you swap on c6 so that Black gets doubled pawns. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 d5 5. Bb5 exd4 6. e5 Ne4 7. Nxd4 { You attack c6 twice. } 7... Bd7 8. Bxc6 bxc6 9. O-O { Your king is safe, and you can kick the knight with f3. The game is about equal. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nf6o"]
+[Id "be7-na5"]
+[Line "The knight on the edge is lost"]
+
+{ Black develops quietly, and d5 sends the knight to a5. There a pawn traps it. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Be7 { Quiet, but it does nothing about d5. } 5. d5 Na5 $2 { On the edge the knight has no way back. } 6. b4 { The knight has no safe square. } 6... Nxe4 7. bxa5 { You are a knight up for a pawn. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5a"]
+[Id "a-bxc3"]
+[Line "Black finds the best defence"]
+
+{ When Black swaps on c3 first, nothing is lost. You still have the centre and a good attack. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 Nf6 7. d5 Ne7 8. Qa4 Bxc3+ { The right decision: the bishop goes before it is lost. } 9. bxc3 O-O 10. Bd3 { You have the centre, both bishops and an easy game. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5a"]
+[Id "a-nxe4"]
+[Line "Black takes the e-pawn"]
+
+{ Black takes on e4 and attacks your knight on c3. Your queen comes to c2 and leaves two black pieces under attack. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 Nf6 7. d5 Nxe4 { Black counts on the pin. } 8. Qc2 { You defend c3 and attack e4. The knight on c6 is still attacked too. } 8... Nxc3 $2 { (8...Qe7 is the better move, and then 9.Be2.) } 9. bxc3 { Now the bishop and the knight are both attacked by pawns. } 9... Bc5 10. dxc6 { You have won a piece. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5a"]
+[Id "a-na5"]
+[Line "The knight goes to the edge"]
+
+{ With the knight on a5 both the knight and the bishop hang in the air. The queen on a4 attacks both. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 Nf6 7. d5 Na5 $2 { Out of the way, and in trouble. } 8. Qa4 { A double attack on the bishop and the knight. } 8... c6 9. Qxb4 { You are a bishop up. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5a"]
+[Id "a-d6"]
+[Line "The check on a4"]
+
+{ Black attacks your knight and forgets the bishop. The queen check on a4 picks it up. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 d6 { Black opens the bishop on c8. } 7. d5 { The knight must leave, and the bishop loses its guard. } 7... Ne5 $4 { Two out of three players choose this. } 8. Qa4+ { Check to the king and an attack on the bishop. } 8... Bd7 9. Qxb4 { You are a bishop up. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5a"]
+[Id "a-d5"]
+[Line "Black hits back with the d-pawn"]
+
+{ Black strikes in the centre and gets an active queen. Castle quickly: the queen in the middle becomes a target. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 d5 { A good idea: Black breaks your centre. } 7. exd5 Qxd5 { (7...Nce7 loses the bishop to 8.Qa4+.) } 8. Be2 { You just want to castle. } 8... Nf6 9. O-O { Now your knight on c3 is free, and it attacks the queen. } 9... Bxc3 10. bxc3 O-O 11. c4 { The pawn chases the queen, and you have the centre. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5a"]
+[Id "a-nge7"]
+[Line "The queen forks the bishop and g7"]
+
+{ Black develops the other knight to e7. After d5 the knight on a5 leaves the bishop alone, and the queen on d4 attacks it together with g7. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 Nge7 7. d5 Na5 $2 { The knight should go back to b8. } 8. Qd4 $1 { It attacks the bishop and the pawn on g7. } 8... c5 9. Qxg7 { You have the pawn, and next comes the rook or h7. } 9... Rg8 10. Qxh7 { Two pawns up, and the black king can't find shelter. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5a"]
+[Id "a-bxc3-d6"]
+[Line "Black swaps the bishop at once"]
+
+{ Black gives up the bishop for your knight straight away. The queen goes to b3 and looks at f7 and b7. The pin on g4 then runs into a knight jump. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 Bxc3+ { Black avoids all the tricks with the bishop. } 7. bxc3 { Your centre is even bigger now. } 7... d6 8. Qb3 { You look at f7 and b7. } 8... Bg4 $2 { It leaves b7 and f7 weak. } 9. Ng5 { Two pieces attack f7, and the bishop on g4 has lost its target. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5b"]
+[Id "b-nce7"]
+[Line "The pawn goes on to d6"]
+
+{ After ...Bb6 the knight goes to e7, and you give a pawn to lock Black in. If Black kicks at the wrong moment, the piece count changes at once. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb6 { The bishop stays on the long line. } 6. d5 Nce7 { The usual move. } 7. d6 $5 { You give a pawn so that Black can't develop. (7.Bd3 is the quiet way.) } 7... cxd6 8. Nc3 { You develop, and the knight can jump to b5 or d5. } 8... Nf6 9. Bg5 { You attack the guard of d5. } 9... O-O 10. Bxf6 gxf6 11. Bc4 { You are a pawn down, but the black king has lost its pawn cover, and the d-pawns block Black's own bishops. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5b"]
+[Id "b-nce7-nf6"]
+[Line "Black forgets the attacked knight"]
+
+{ The pawn on d6 attacks the knight on e7. If Black develops the other one, you simply take. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb6 6. d5 Nce7 7. d6 Nf6 $2 { A natural move that loses a piece. } 8. dxe7 Qxe7 9. Bd3 { You are a knight up for a pawn. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5b"]
+[Id "b-na5"]
+[Line "The knight is trapped on a5"]
+
+{ On a5 the knight has no squares, and the b-pawn wins it. Black gets a check in return, but it doesn't help. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Bb6 6. d5 Na5 $2 { The knight has nowhere to go from here. } 7. b4 { You trap it. } 7... Qe7 { The best try: a counter-attack on e4. } 8. bxa5 Qxe4+ 9. Be2 Bxa5+ 10. Nbd2 { You block both checks. You have a knight for two pawns. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5b"]
+[Id "b-nxd4"]
+[Line "Black gives a piece for the centre"]
+
+{ Some players take on d4 and hope for ...Qh4 or ...Qf6. One good answer keeps everything safe. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 exd4 5. cxd4 Nxd4 $2 { It costs a piece. } 6. Nxd4 Qh4 { Black attacks your knight and e4. } 7. Nc3 $1 { You develop and guard e4. The knight on d4 is guarded by the queen. } 7... Nf6 8. Be3 { You are a knight up for a pawn, and there is no attack. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "bc5b"]
+[Id "b-early"]
+[Line "Black doesn't take on d4"]
+
+{ Black steps back to b6 at once. The push to d5 still works, and the knight on a5 is lost again. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. d4 Bb6 { Black keeps the pawn on e5. } 5. d5 Na5 $2 { (5...Nce7 6.Nxe5 only costs a pawn.) } 6. b4 { The same trap. } 6... Nf6 7. bxa5 { You have won a knight for a pawn at most. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d5"]
+[Id "d-bd7"]
+[Line "The pawn on e4 falls with check"]
+
+{ This is what most people play. Black swaps on d7 and loses the e-pawn with check, so you are a clean pawn up. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 dxe4 5. Nxe5 Bd7 $2 { The usual move, but it leaves e4 alone. } 6. Nxd7 Qxd7 7. Qxe4+ { You are a pawn up, and the check disturbs Black's development. } 7... Be7 8. d4 { You have an extra pawn and the centre. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d5"]
+[Id "d-qd5"]
+[Line "Black takes back with the pawn"]
+
+{ Black avoids the pin and takes on c6 with the pawn. The bishop hits the queen, and Black's pawns are broken. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 dxe4 5. Nxe5 Qd5 6. Nxc6 bxc6 { The right way. } 7. Bc4 { You win time by attacking the queen. } 7... Qd7 8. O-O { Black's pawns are weak, and the pawn on e4 is easy to attack. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d5"]
+[Id "d-nge7"]
+[Line "Mate on f7"]
+
+{ Black guards c6 with the knight on e7 and then attacks your knight with a pawn. It is mate in one. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 dxe4 5. Nxe5 Ne7 { The knight on e7 shuts in the king. } 6. Bc4 { You threaten mate on f7. } 6... f6 $4 { It hits the knight and forgets the threat. } 7. Bf7# { Mate. The knight on e5 guards the bishop. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d5"]
+[Id "d-bd7-nd4"]
+[Line "Black gives a pawn for development"]
+
+{ The other main line. Black unpins and swaps knights. You keep the extra pawn, and Black has some play for it. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 Bd7 { Black breaks the pin. } 5. exd5 Nd4 $1 { It opens the line of the bishop on d7 to your queen. } 6. Qd1 { The queen steps back, and you are a pawn up. } 6... Nxf3+ 7. Qxf3 Nf6 8. Bc4 { You guard the extra pawn. } 8... Bd6 9. d3 O-O 10. Bg5 { You are a pawn up. Finish your development and keep it. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d5"]
+[Id "d-f6"]
+[Line "The queen takes a loose bishop"]
+
+{ Black holds everything with ...f6. Pin the knight and castle. If the bishop goes to g4, it is lost. } 1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 f6 { A solid answer that guards e5. } 5. Bb5 { A second attacker on c6. } 5... Ne7 6. exd5 Qxd5 7. O-O Bg4 $2 { The bishop looks active, but it has no guard. } 8. Bxc6+ { You remove the knight with check. The queen must take back. } 8... Qxc6 9. Qxg4 { You win the bishop. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d6"]
+[Id "e-bg4"]
+[Line "The pin on g4"]
+
+{ Three out of four players answer d5 with ...Ne5. You break the pin with a quiet bishop move and enjoy your centre. } 1. e4 e5 2. Nf3 Nc6 3. c3 d6 { Solid: Black guards e5. } 4. d4 exd4 5. cxd4 Bg4 { Black pins your knight. } 6. d5 Ne5 { The knight attacks f3 a second time. } 7. Be2 { Unpin. Don't take on e5: Black takes the queen on d1, and after 8.Bb5+ the king has e7. } 7... Bxf3 8. gxf3 { You have the two bishops, a big centre and an open file for the rook. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d6"]
+[Id "e-nf6-nc3"]
+[Line "A bishop move that loses the bishop"]
+
+{ Black puts the knight on e5, and you swap it. Then the natural bishop move to b4 loses to a queen check. } 1. e4 e5 2. Nf3 Nc6 3. c3 d6 4. d4 exd4 5. cxd4 Nf6 6. d5 Ne5 { (6...Ne7 is met by 7.Nc3.) } 7. Nxe5 dxe5 8. Nc3 { You guard e4 and set a trap. } 8... Bb4 $4 { It pins your knight, but nothing guards the bishop. } 9. Qa4+ c6 10. Qxb4 { You are a bishop up. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "d6"]
+[Id "e-early-bg4"]
+[Line "Black pins the knight before swapping"]
+
+{ Here you push d5 at once and check on a4. If Black blocks with the queen, your bishop pins it. } 1. e4 e5 2. Nf3 Nc6 3. c3 d6 4. d4 Bg4 { Black pins first. } 5. d5 Nce7 6. Qa4+ { An annoying check. } 6... Qd7 7. Bb5 $1 { The bishop pins the queen. Now only ...c6 is good enough. } 7... Nf6 $4 { Black doesn't see it. } 8. Bxd7+ { You have the queen for a bishop. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f-nxe5"]
+[Line "Black swaps on e5"]
+
+{ The main line of 3...f5. After the swap you take in passing and check on a4, and the pawn on e4 falls. } 1. e4 e5 2. Nf3 Nc6 3. c3 f5 { Sharp, but it opens Black's own king. } 4. d4 { Hit back in the centre. } 4... fxe4 5. Nxe5 { Now a queen check on h5 is in the air. } 5... Nxe5 6. dxe5 d5 7. exd6 Bxd6 8. Qa4+ { Check, and an attack on e4. } 8... Bd7 9. Qxe4+ { You are a pawn up, and the black king is still in the middle. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f-d6"]
+[Line "The queen check on h5"]
+
+{ Black kicks your knight and forgets about h5. The check wins a pawn and wrecks the king's side. } 1. e4 e5 2. Nf3 Nc6 3. c3 f5 4. d4 fxe4 5. Nxe5 d6 $2 { A natural kick. } 6. Qh5+ g6 7. Nxg6 { The pawn on h7 can't take: your queen would take the rook on h8. } 7... Nf6 8. Qh4 Rg8 9. Nxf8 Rxf8 10. Bg5 { You are a pawn up, and the pin on f6 is very strong. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f-nf6-d6"]
+[Line "The knight jumps to f7"]
+
+{ Black develops the knight and stops the check. Your bishop aims at f7, and only one move holds. } 1. e4 e5 2. Nf3 Nc6 3. c3 f5 4. d4 fxe4 5. Nxe5 Nf6 { It covers h5. } 6. Bc4 $1 { You threaten both Nf7 and Bf7+. Only 6...d5 is good. } 6... d6 $2 { Kicking the knight sends it where it wants to go. } 7. Nf7 { It attacks the queen and the rook, and the bishop guards it. } 7... Qe7 8. Nxh8 { You are a rook up, even if the knight in the corner is lost later. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "f5"]
+[Id "f-nf6-d5"]
+[Line "The one good defence"]
+
+{ Black closes the bishop's line with ...d5. You pin the knight and break in the centre. The game is level. } 1. e4 e5 2. Nf3 Nc6 3. c3 f5 4. d4 fxe4 5. Nxe5 Nf6 6. Bc4 d5 { The only good move. } 7. Bb5 { The bishop now pins the c6 knight. } 7... Bd7 8. c4 { You attack d5. The chances are equal, and the position is open. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-f6-d6"]
+[Line "The bishop takes on g8"]
+
+{ Against 3...f6 the bishop and the queen aim at g8 as well as f7. Black develops the bishop and loses a knight. } 1. e4 e5 2. Nf3 Nc6 3. c3 f6 4. Bc4 d6 { Now ...Na5 is the move you must watch for. } 5. Qb3 Bg4 $2 { (5...Na5 is better: then 6.Qa4+.) } 6. Bxg8 { You take the knight. } 6... Rxg8 7. Qxg8 { And the rook too. } 7... Qd7 8. Qxh7 { You are a rook up. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-nge7"]
+[Line "The bishop takes on f7"]
+
+{ Black guards c6 with the other knight and plays ...d5. The queen on b3 attacks d5, and stepping back with the knight loses f7. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nge7 { A careful move that blocks the bishop on f8. } 4. Bc4 { (4.d4 is good too.) } 4... d5 5. exd5 Nxd5 6. Qb3 { You attack the knight twice. (6...Na5 7.Qa4+ c6 is the best answer, with an equal game.) } 6... Nb6 $2 { The knight steps away and f7 is open. } 7. Bxf7+ Ke7 8. d4 { The black king is stuck in the middle, and all your pieces join. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-h6"]
+[Line "A slow pawn move to h6"]
+
+{ Black loses time with ...h6. You get the centre, and the trap with the queen on a4 works here as well. } 1. e4 e5 2. Nf3 Nc6 3. c3 h6 { It stops a piece on g5 but does nothing in the centre. } 4. d4 exd4 5. cxd4 Bb4+ 6. Nc3 Nf6 7. d5 Ne7 8. Qa4 { The same idea as after 3...Bc5. } 8... O-O $4 9. Qxb4 { You are a bishop up. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-a6"]
+[Line "A slow pawn move to a6"]
+
+{ Black stops Bb5 before it was planned. Take the centre and develop. If the bishop goes to g4, plan Qb3: the pawn on b7 has lost its guard. } 1. e4 e5 2. Nf3 Nc6 3. c3 a6 { It stops a bishop on b5, but it costs a move. } 4. d4 exd4 5. cxd4 d6 6. Nc3 { You have the centre and quick development. } 6... Bg4 7. Be3 { You guard d4. Next comes Qb3, which attacks b7 and f7 at once. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-bd6"]
+[Line "The bishop blocks the d-pawn"]
+
+{ Black guards e5 with the bishop from d6. It holds the pawn but shuts in the whole queen's side. If Black takes back on e5 with the knight, two pawn moves win a piece. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bd6 { It guards e5, but the d-pawn can't move now, and the bishop on c8 stays at home. } 4. d4 { You take the centre. (After 4...exd4 5.cxd4 Bb4+ 6.Nc3 you have exactly the same position as after 3...Bc5.) } 4... Nf6 { Black attacks e4. } 5. dxe5 { Take, and ask how Black takes back. } 5... Nxe5 $2 { The natural way. (5...Bxe5 is better. Then you swap on e5 and have the two bishops.) } 6. Nxe5 Bxe5 7. f4 $1 { The first pawn move: it hits the bishop. } 7... Bd6 8. e5 { The second one is a fork: bishop and knight. One of them is lost. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-be7"]
+[Line "The bishop goes to e7"]
+
+{ Black plays it safe. After you push d5 Black must move the knight, and the natural developing move loses it. } 1. e4 e5 2. Nf3 Nc6 3. c3 Be7 { Safe, but passive. } 4. d4 exd4 5. cxd4 d6 6. d5 Nf6 $2 { Black forgets that the knight on c6 is attacked. } 7. dxc6 bxc6 8. Bd3 { You are a knight up for a pawn. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-g6"]
+[Line "The bishop goes to g7"]
+
+{ Black puts the bishop on the long line. Push d5 and take the knight that jumps in. } 1. e4 e5 2. Nf3 Nc6 3. c3 g6 { Black wants the bishop on g7. } 4. d4 exd4 5. cxd4 Bg7 6. d5 Nd4 $2 { The knight thinks the bishop guards it well enough. } 7. Nxd4 { You take, and your queen stands behind d4. } 7... Bxd4 8. Qxd4 { The queen recaptures and attacks the rook on h8. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "rare"]
+[Id "r-qf6"]
+[Line "The queen hunt"]
+
+{ The black queen comes out early, and your pieces chase it. It takes on g2 and doesn't come home. } 1. e4 e5 2. Nf3 Nc6 3. c3 Qf6 { It guards e5 and blocks its own knight. } 4. d4 exd4 5. e5 $5 { You leave the pawn on d4 and chase the queen. } 5... Qg6 6. Bd3 $1 { The queen is attacked again. } 6... Qxg2 { Black takes the bait. } 7. Rg1 Qh3 8. Rg3 Qh5 9. Rg5 Qh3 { The queen has few squares left. } 10. Bf5 { You attack the queen again. If Black misses 10...Qh6, it is gone. } 10... h6 $4 11. Bxh3 { You have the queen. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "b4"]
+[Id "g-bb6"]
+[Line "The queen comes out too early"]
+[Plan "b4"]
+
+{ The pawn chases the knight and you take on e5. Black should not be in trouble, but the queen move that most people try is a mistake. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. b4 $5 { A surprise. You kick the bishop and then the knight. By Stockfish it is worse than 4.d4: about equal against good play. } 4... Bb6 { The normal answer. } 5. b5 { Now the guard of e5 has to move. } 5... Na5 6. Nxe5 { You win a pawn, but Black gets quick play. } 6... Qf6 $2 { It attacks the knight and f2, but the attack ends quickly. } 7. d4 { You guard the knight and close the bishop's line. } 7... d6 8. Nf3 { You are a pawn up, and the knight on a5 is out of play. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "b4"]
+[Id "g-na5-nf6"]
+[Line "When Black answers well"]
+[Plan "b4"]
+
+{ Black develops and will win the e4 pawn back. Return the knight to c4, and the game is equal. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. b4 Bb6 5. b5 Na5 6. Nxe5 Nf6 $1 { Black simply attacks e4. } 7. d4 d6 8. Nc4 { You offer to swap it for the bishop on b6 or the knight on a5. Black wins the e4 pawn back, and the game is about level. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "b4"]
+[Id "g-nce7"]
+[Line "The knight goes to e7"]
+[Plan "b4"]
+
+{ The other retreat. You take the pawn on e5 and step back when you are kicked. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. b4 Bb6 5. b5 Nce7 6. Nxe5 d6 { Black kicks your knight. } 7. Nf3 { You are a pawn up. } 7... Nf6 8. d3 { You guard e4. Next come Be2 and castling. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "b4"]
+[Id "g-bxb4"]
+[Line "Black takes the pawn on b4"]
+[Plan "b4"]
+
+{ It looks like a famous gambit, but here the c-pawn guards b4, so taking it only loses a piece. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. b4 Bxb4 $2 { Black mixes it up with a gambit. } 5. cxb4 Nxb4 6. Bc4 { You have a bishop for two pawns, and your development is easy. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "gambles"]
+[Id "q-nxe5"]
+[Line "The pinned knight and the f-pawn"]
+[Plan "qd4"]
+
+{ Another way to meet 6...Ng6: the queen goes to d4. If Black takes and then defends with the d-pawn, your f-pawn wins the knight. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Ne7 6. Nxe5 Ng6 7. Qd4 $5 { The queen attacks the knight on e4 and guards your own knight. } 7... Nxe5 8. Qxe4 d6 9. f4 *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "gambles"]
+[Id "q-qf6"]
+[Line "Black takes with the wrong piece"]
+[Plan "qd4"]
+
+{ Black finds the best move, ...Qf6. Then taking with the knight instead of the queen loses a piece. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Ne7 6. Nxe5 Ng6 7. Qd4 Qf6 $1 { The best answer: Black attacks your knight and gives the other one back. (After 8.Qxe4 Qxe5 the game is equal.) } 8. Qxe4 Nxe5 $2 { (8...Qxe5 9.Qxe5+ Nxe5 is equal.) } 9. f4 { The knight is pinned on the e-file. } 9... d6 10. fxe5 dxe5 11. Bb5+ { You are a knight up, and Black is still in check. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "gambles"]
+[Id "q-qb3-be7"]
+[Line "The queen leaves the bishop hanging"]
+[Plan "qb3"]
+
+{ A real gamble. Your queen goes to b3 and leaves the bishop on c4 attacked. If Black develops instead of taking it, f7 falls. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 7. Qb3 $6 { You let Black take the bishop and hope for a slip. After the best moves, 7...Qe7 or 7...Nxc4, Black is better by about a pawn. } 7... Bc5 $2 { It ignores the threat. } 8. Bxf7+ Kf8 9. O-O { The black king has lost its right to castle, and your pieces are ready. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "gambles"]
+[Id "q-qb3-nxc4"]
+[Line "When Black takes the bishop"]
+[Plan "qb3"]
+
+{ The good answer. You are a pawn down without the bishop pair, so finish your development quickly. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 exd4 5. e5 Nd5 6. Bc4 Nb6 7. Qb3 Nxc4 { The simple reply. } 8. Qxc4 dxc3 9. Nxc3 { A pawn down, with quick development. Stockfish likes Black a little. } 9... d6 10. Bf4 { You bring out the last pieces and castle. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "nxe4"]
+[Id "nxe4-na5"]
+[Line "The knight goes to a5"]
+
+{ On the edge the knight has no good squares, and the b-pawn takes away the last ones. } 1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d4 Nxe4 5. d5 Na5 $2 { The knight should not go to the edge. } 6. b4 { The knight is trapped. Jumping to c4 loses it to the bishop. } 6... Nc4 7. Bxc4 { You are a knight up for a pawn. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "b4"]
+[Id "g-bd6"]
+[Line "The bishop steps to d6"]
+[Plan "b4"]
+
+{ Black guards e5 with the bishop and blocks the d-pawn. Take the centre, then kick the knight. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. b4 Bd6 $6 { It guards e5, but the bishop stands in the way of the d-pawn. } 5. d4 { You threaten to win e5. } 5... Nf6 $2 { Black attacks e4 and forgets the b-pawn. } 6. b5 { The knight on c6 must move, and then e5 falls. } 6... exd4 7. bxc6 { You have won a knight. } *
+
+[Event "Ponziani course"]
+[White "You"]
+[Black "Opponent"]
+[Result "*"]
+[Chapter "b4"]
+[Id "g-be7"]
+[Line "The bishop steps to e7"]
+[Plan "b4"]
+
+{ A quiet square for the bishop. You chase the knight and take on e5 as usual. } 1. e4 e5 2. Nf3 Nc6 3. c3 Bc5 4. b4 Be7 { It guards nothing on e5. } 5. b5 Na5 6. Nxe5 d6 { (6...Nf6 7.d3 is about equal.) } 7. Nf3 { You are a pawn up, and the knight on a5 has no good squares. } *

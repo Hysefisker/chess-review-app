@@ -1,0 +1,13 @@
+{
+ "opening": "French",
+ "color": "black",
+ "courses": ["french-caro"],
+ "order": 5,
+ "start": "1.e4 e6",
+ "intro": [
+  "You attack White's centre, and above all the pawns on d4, e5 and b2. The queen on b6 is your best trap setter: as soon as the bishop leaves c1, the pawn on b2 and the rook behind it are in danger.",
+  "Look for pinned pieces: a knight on c3 in front of your bishop on b4 protects nothing.",
+  "And whenever White moves the f-pawn, look for the queen check on h4. It often wins the rook on h1."
+ ],
+ "also": []
+}

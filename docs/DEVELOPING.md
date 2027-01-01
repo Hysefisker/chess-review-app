@@ -88,6 +88,19 @@ A note or a mark (!, ?) belongs to a move in a position. Write it once; all line
 
 Write notes in your own words. Don't copy from books, sites or other courses.
 
+## Traps
+
+A collection in `chessreview/traps/` has the same two files as a course; the fields are explained at the top of `traps.py`. There is one game per trap, and nothing about its risk is written by hand: `traps.py` finds the mistake, the risk and the gain from Stockfish's scores.
+
+```bash
+python tools/check_traps.py <pack>                      # analyses new positions (<pack>.evals.json) and says what is wrong
+python tools/find_traps.py count big.pickle 2026-10     # counts the openings in Lichess' games (needs zstandard)
+python tools/find_traps.py search big.pickle found.json # popular moves that lose: ideas for new traps
+python tools/check_traps.py all --freq big.pickle       # how many fall for each trap: <pack>.freq.json
+```
+
+Then run `python -m pytest tests/test_traps.py`.
+
 ## Optional: Maia-2 and Leela
 
 - **Maia-2:** `pip install -e ".[human]"` (about 1.5 GB because of PyTorch). Its two models, about 280 MB each, are downloaded on first use to `.chess-review/maia2_models` in your home folder. Then run `python -m chessreview human` for games you already analysed.

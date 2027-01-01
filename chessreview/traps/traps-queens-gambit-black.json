@@ -1,0 +1,14 @@
+{
+ "opening": "Queen's Gambit and Slav",
+ "color": "black",
+ "courses": ["slav"],
+ "order": 10,
+ "start": "1.d4 d5 2.c4",
+ "starts": ["1.d4 d5 2.c4", "1.d4 c6 2.c4 d5", "1.c4 c6 2.d4", "1.Nf3 d5 2.d4 Nf6 3.c4", "1.d4 d5 2.Nf3 Nf6 3.c4", "1.Nf3 d5 2.c4 c6 3.d4", "1.d4 Nf6 2.c4"],
+ "intro": [
+  "After 1.d4 and 2.c4 White's king stays on e1 for a long time, and the line from a5 to e1 is open. Most traps here use a check on b4 or a5 at the right moment.",
+  "Look for three things: a bishop on g5 that nobody protects, a white pawn or knight on d5 that seems to be free, and the square d3 or f2 when the white king has no room.",
+  "The pack also has gambits such as the Albin and the Budapest. They cost a pawn if White knows the answer, and many players don't."
+ ],
+ "also": ["slav/start-keep", "slav/start-check", "slav/start-fork", "slav/nc3-bg5-wins", "slav/nc3-bg5-block", "slav/nc3-g3", "slav/swap-jump", "slav/swap-early-bf4"]
+}

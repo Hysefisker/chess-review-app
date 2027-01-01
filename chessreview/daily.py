@@ -40,7 +40,7 @@ def _opening_steps(db, prog: dict, now: int, order: Optional[str], level: Option
     days = {cid: course.today(db, course.load(cid), prog, now, order, level) for cid in course.COURSES}
     due = sorted((p["due"], *k.split(":", 2)[1:]) for k, p in prog.items() if k.startswith("course:") and p["due"] <= now)
     known = [(cid, lid) for _, cid, lid in due
-             if cid in course.COURSES and lid in (ls := course.load(cid)["lines"]) and ls[lid]["drill"]]
+             if cid in course.BOOKS and lid in (ls := course.load(cid)["lines"]) and ls[lid]["drill"]]
     title = lambda cid, lid: course.load(cid)["lines"][lid]["title"]  # noqa: E731
     drilled = [(cid, lid) for cid, t in days.items() for lid in t["drilled"]]
     new_done = sum(t["new_done"] for t in days.values())

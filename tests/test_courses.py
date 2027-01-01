@@ -45,7 +45,7 @@ def test_every_map_names_its_replies(cid):
 def test_drilled_moves_do_not_lose_the_game(cid):
     """A gambit may cost something; the solid lines keep White better, and Black in the game."""
     c = C.load(cid)
-    limit = 2.0 if cid == "tennison" else 0.8
+    limit = 2.0 if cid in ("tennison", "ponziani") else 0.8     # trap courses
     sign, enough = (1, 50) if c["meta"]["color"] == "white" else (-1, -100)
     for ln in c["lines"].values():
         for m in ln["moves"]:

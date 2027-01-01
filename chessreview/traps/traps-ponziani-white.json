@@ -1,0 +1,48 @@
+{
+  "opening": "Ponziani",
+  "color": "white",
+  "courses": [
+    "ponziani"
+  ],
+  "order": 1,
+  "start": "1.e4 e5 2.Nf3 Nc6 3.c3",
+  "intro": [
+    "With the pawn on c3 your queen has the squares a4 and b3. Most traps here use her: a check on a4 hits the king and a loose piece at the same time.",
+    "The second weapon is the pawn push to d5. It chases the knight on c6, and that knight often has no good square.",
+    "The most common mistake after the main line is a quiet ...d6 that kicks your knight on e5. It opens the line to the king, so look for a check on b5 or a4 first.",
+    "The traps marked Safe cost you nothing if the other side finds the right move. The ones marked Risky or Gamble are for fast games and for fun."
+  ],
+  "also": [
+    "ponziani/s-qe2",
+    "ponziani/nd5-ndb4",
+    "ponziani/nd5-nce7",
+    "ponziani/nb6-be7",
+    "ponziani/nb6-h6",
+    "ponziani/nb6-cxb2",
+    "ponziani/ne4-bf5",
+    "ponziani/ne4-f5-d5",
+    "ponziani/ng8-trap",
+    "ponziani/nxe4-ng6-d6",
+    "ponziani/nxe4-nf6",
+    "ponziani/nxe4-bc5-bb6",
+    "ponziani/d5-dxe4",
+    "ponziani/be7-na5",
+    "ponziani/a-na5",
+    "ponziani/b-nce7-nf6",
+    "ponziani/b-na5",
+    "ponziani/d-nge7",
+    "ponziani/e-nf6-nc3",
+    "ponziani/e-early-bg4",
+    "ponziani/f-nf6-d6",
+    "ponziani/r-f6-d6",
+    "ponziani/r-h6",
+    "ponziani/r-be7",
+    "ponziani/r-g6",
+    "ponziani/r-qf6",
+    "ponziani/g-bb6",
+    "ponziani/g-bd6",
+    "ponziani/q-nxe5",
+    "ponziani/q-qf6",
+    "ponziani/q-qb3-be7"
+  ]
+}

@@ -28,7 +28,7 @@ from typing import Optional
 import chess
 import chess.pgn
 
-from . import levels, training
+from . import levels, training, traps
 
 COURSE_DIR = Path(__file__).parent / "courses"
 
@@ -50,6 +50,8 @@ def _courses() -> dict[str, dict]:
 
 
 COURSES = _courses()
+TRAPS = traps.packs()               # trap collections (traps.py): read, studied and drilled like a course
+BOOKS = {**COURSES, **TRAPS}
 _loading = threading.RLock()
 _matching = threading.Lock()
 
@@ -73,28 +75,36 @@ def key(board: chess.Board) -> str:
     return board.epd()
 
 
+def _key_of(fen: str) -> str:
+    """The same key from a FEN: all but the two move counters."""
+    return fen.rsplit(" ", 2)[0]
+
+
 def load(course_id: str) -> dict:
     with _loading:   # two requests at once don't read the same course twice
         return _load(course_id)
 
 
 def warm(db=None) -> None:
-    """Read all courses and find your games in them (some seconds); run in the background when the app starts, so the
+    """Read all courses and traps and find your games in them (some seconds); run in the background when the app starts, so the
     first page needn't wait."""
     for cid in COURSES:
         load(cid)
     if db:
         game_checks(db)
+    for cid in TRAPS:
+        load(cid)
 
 
 @lru_cache(maxsize=None)
 def _load(course_id: str) -> dict:
-    meta = COURSES[course_id]
-    text = (COURSE_DIR / meta["file"]).read_text(encoding="utf-8")
-    evals_path = COURSE_DIR / meta["file"].replace(".pgn", ".evals.json")
+    meta = BOOKS[course_id]
+    folder = traps.DIR if course_id in TRAPS else COURSE_DIR
+    text = (folder / meta["file"]).read_text(encoding="utf-8")
+    evals_path = folder / meta["file"].replace(".pgn", ".evals.json")
     evals = json.loads(evals_path.read_text(encoding="utf-8")) if evals_path.exists() else {}
     me = chess.WHITE if meta["color"] == "white" else chess.BLACK
-    lines, nodes = [], {}
+    lines, nodes, known = [], {}, {}
     pgn = io.StringIO(text)
     while (game := chess.pgn.read_game(pgn)) is not None:
         if game.errors:
@@ -104,24 +114,28 @@ def _load(course_id: str) -> dict:
                 "summary": " ".join(game.comment.split()), "drill": h.get("Drill", "yes") != "no",
                 "plan": h.get("Plan", "main"), "moves": []}
         board, prev = game.board(), None
+        fen, path = board.fen(), h.get("FEN", "")
         for node in game.mainline():
             mv = node.move
-            before = board.copy(stack=False)
-            k = key(board)
-            san = board.san(mv)
-            m = {"ply": board.ply(), "san": san, "uci": mv.uci(), "color": "white" if board.turn else "black",
-                 "number": board.fullmove_number, "fen_before": board.fen(), "key_before": k,
-                 "comment": " ".join(node.comment.split()), "nags": "".join(NAG_TEXT.get(n, "") for n in sorted(node.nags)),
-                 "mine": board.turn == me}
-            board.push(mv)
-            m["fen"], m["key"] = board.fen(), key(board)
-            m["auto"] = describe(before, mv, prev)
-            prev = mv if before.is_capture(mv) else None
+            path += mv.uci()
+            if path not in known:       # lines share their first moves; working out a position is what takes the time
+                before = board.copy(stack=False)
+                san = board.san(mv)
+                board.push(mv)
+                after = board.fen()
+                known[path] = {"ply": before.ply(), "san": san, "uci": mv.uci(), "color": "white" if before.turn else "black",
+                               "number": before.fullmove_number, "fen_before": fen, "key_before": _key_of(fen), "mine": before.turn == me,
+                               "fen": after, "key": _key_of(after), "auto": describe(before, mv, prev), "takes": before.is_capture(mv)}
+            else:
+                board.push(mv)
+            m = {**known[path], "comment": " ".join(node.comment.split()), "nags": "".join(NAG_TEXT.get(n, "") for n in sorted(node.nags))}
+            prev = mv if m.pop("takes") else None
+            k, san, fen = m["key_before"], m["san"], m["fen"]
             line["moves"].append(m)
-            n = nodes.setdefault(k, {"fen": before.fen(), "lines": [], "moves": {}})
+            n = nodes.setdefault(k, {"fen": m["fen_before"], "lines": [], "moves": {}})
             n["lines"].append(line["id"])
             n["moves"].setdefault(san, {"uci": mv.uci(), "lines": []})["lines"].append(line["id"])
-            nodes.setdefault(m["key"], {"fen": board.fen(), "lines": [], "moves": {}})
+            nodes.setdefault(m["key"], {"fen": fen, "lines": [], "moves": {}})
         lines.append(line)
     _share_notes(lines)
     by_id = {ln["id"]: ln for ln in lines}
@@ -129,11 +143,13 @@ def _load(course_id: str) -> dict:
         raise ValueError(f"{meta['file']}: duplicate line ids")
     _annotate(lines, evals, me)
     chapters = [{**ch, "lines": [ln["id"] for ln in lines if ln["chapter"] == ch["id"]]} for ch in meta["chapters"]]
-    freq_path = COURSE_DIR / meta["file"].replace(".pgn", ".freq.json")
+    freq_path = folder / meta["file"].replace(".pgn", ".freq.json")
     freq = json.loads(freq_path.read_text(encoding="utf-8")) if freq_path.exists() else None
     order = [lid for ch in chapters for lid in ch["lines"]]
     out = {"id": course_id, "meta": meta, "me": me, "lines": by_id, "order": order,
            "chapters": chapters, "nodes": nodes, "evals": evals, "freq": freq}
+    if course_id in TRAPS:
+        traps.prepare(out)
     _popularity(out)
     return out
 
@@ -613,9 +629,20 @@ def branch_ply(course: dict, line: dict) -> int:
     return len(line["moves"]) - 1
 
 
+def other_trap(cid: str, line: dict, i: int, san: str) -> Optional[str]:
+    """The name of another trap of this pack that plays `san` where `line` plays its move i."""
+    if cid not in TRAPS:
+        return None
+    k = line["moves"][i]["key_before"]
+    return next((ln["title"] for ln in load(cid)["lines"].values() if ln is not line
+                 and any(m["mine"] and m["key_before"] == k and m["san"] == san for m in ln["moves"])), None)
+
+
 def drill_start(line: dict, branch: int, choice: Optional[int] = None) -> int:
     """Where a drill begins: your last move before the line becomes its own, so you set up the position yourself,
     but after the move that starts the plan (`choice`), since other plans play something else there."""
+    if "trap" in line:              # the same position can lead to several traps, so begin where only this one is left, if it isn't set by then
+        return line["trap"]["from"]
     i = branch if line["moves"][branch]["mine"] else branch - 1
     return max(i, 0 if choice is None else choice + 2)
 
@@ -709,6 +736,7 @@ def summaries(db, order: Optional[str] = None, level: Optional[int] = None) -> l
 
 def overview(db, course_id: str, order: Optional[str] = None, level: Optional[int] = None) -> dict:
     course = load(course_id)
+    pack = course_id in TRAPS       # a trap collection has no map and no levels
     prog = training.progress_map(db)
     yg = your_games(db, course_id)
     now = int(time.time())
@@ -732,7 +760,7 @@ def overview(db, course_id: str, order: Optional[str] = None, level: Optional[in
                          "moves": len(ln["moves"]), "branch": b,
                          "branch_text": branch_text(ln["moves"], own), "plan": ln["plan"], "games": games,
                          "share": round(100 * games / course["freq"]["games"], 2) if course["freq"] else None,
-                         "level": levels.ranking(course)["level"][lid], "on": lid in on,
+                         "level": 1 if pack else levels.ranking(course)["level"][lid], "trap": ln.get("trap"), "on": lid in on,
                          "instead": levels.instead(course, lid, level) if lid not in on else None,
                          "met": met.get("games", 0), "met_score": met.get("score")})
             basics = course["meta"]["basics"].get(lid)
@@ -747,7 +775,7 @@ def overview(db, course_id: str, order: Optional[str] = None, level: Optional[in
     return {"id": course_id, "title": course["meta"]["title"], "color": course["meta"]["color"], "intro": course["meta"]["intro"],
             "start": course["meta"]["start"], "avoid": course["meta"].get("avoid", []), "chapters": chapters, "totals": totals,
             "your_games": yg["games"], "habits": habits(course, yg), "history": history(db, course_id),
-            "plans": course["meta"]["plans"], "maps": maps(course, yg, prog, now, on), "levels": levels.choices(course), "popular": ordered(course, "popular", on) + [x for x in course["popular"] if x not in on] if course["freq"] else None,
+            "plans": course["meta"]["plans"], "maps": {} if pack else maps(course, yg, prog, now, on), "levels": [] if pack else levels.choices(course), "risks": traps.risks() if pack else [], "popular": ordered(course, "popular", on) + [x for x in course["popular"] if x not in on] if course["freq"] else None,
             "freq": {k: course["freq"][k] for k in ("games", "source")} if course["freq"] else None,
             "today": today(db, course, prog, now, order, level), "missed": missed(course, prog, now),
             "drills_done": sum(p["seen"] for k, p in prog.items() if k.startswith(item_id(course_id, "")))}
@@ -926,9 +954,9 @@ def public_line(db, course_id: str, line_id: str, order: Optional[str] = None, l
     return {"id": line_id, "course": course_id, "title": ln["title"], "summary": ln["summary"],
             "drill": ln["drill"], "chapter": {"id": chapter["id"], "title": chapter["title"]},
             "plan": {"id": ln["plan"], **course["meta"]["plans"][ln["plan"]]},
-            "text": branch_text(ln["moves"], ln["own"]),
+            "text": branch_text(ln["moves"], ln["trap"]["slip"] if "trap" in ln else ln["own"]),
             "branch": branch, "drill_start": drill_start(ln, branch, course["meta"]["plans"][ln["plan"]]["choice"]), "moves": moves, "progress": prog,
-            "status": line_status(prog) if ln["drill"] else "lesson",
+            "status": line_status(prog) if ln["drill"] else "lesson", "trap": ln.get("trap"),
             "prev": seq[i - 1] if i > 0 else None, "next": seq[i + 1] if i + 1 < len(seq) else None,
             "end_fen": ln["moves"][-1]["fen"] if ln["moves"] else chess.STARTING_FEN,
             "end_branches": branches(course, ln["moves"][-1]["key"], line_id) if ln["moves"] else [],

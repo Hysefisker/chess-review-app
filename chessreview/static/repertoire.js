@@ -23,6 +23,7 @@ const SIDES = {
 };
 let side = null;
 let list = null;
+let traps = null; // /api/traps, loaded after the page is there
 const href = (c, id) => `/openings/${c.id}${id ? `#line=${encodeURIComponent(id)}` : ""}`;
 
 const pic = (q, size) => miniBoard(q.fen, { flip: side === "black", marks: [q.last.slice(0, 2), q.last.slice(2, 4)], size });
@@ -57,12 +58,28 @@ function sideLevels(main) {
     ready: Math.round(main.reduce((a, c) => a + c.share * c.levels[i].ready, 0) / all) }));
 }
 
+// The way to the traps: how many there are for this colour, and three safe ones that many people fall for
+function trapDoor() {
+  const mine = traps ? traps.traps.filter((t) => t.color === side) : [];
+  const best = mine.filter((t) => t.risk === "safe" && t.games >= 500).sort((a, b) => b.falls - a.falls);
+  const pics = [...best, ...mine.filter((t) => !best.includes(t))].slice(0, 3);
+  requestAnimationFrame(watchBoards);
+  return `<div class="grow"><h2>${mine.length ? plural(mine.length, "trap") : "Traps"} for ${side === "white" ? "White" : "Black"}</h2>
+      <p class="muted">Natural moves that lose, in every opening, from the safest trap to the riskiest.</p>
+      ${mine.length ? `<div class="tags">${traps.risks.map((r) => [r, mine.filter((t) => t.risk === r.id).length]).filter((x) => x[1]).map(([r, n]) => `<span class="tag risk-${r.id}">${esc(r.name)}: ${n}</span>`).join("")}</div>` : ""}
+      <div class="btns"><a class="btn" href="/traps#${side}">See all traps</a></div></div>
+    ${pics.length ? `<div class="pics">${pics.map((t) => `<a class="trap-pic" href="${esc(trapUrl(t))}" title="${esc(t.title)}" aria-label="${esc(t.title)}"><span class="mini" data-fen="${esc(t.fen)}" data-last="${esc(t.last)}"${side === "black" ? " data-flip" : ""}></span></a>`).join("")}</div>` : ""}`;
+}
+
 async function load() {
   try { list = await api(`/api/courses?${learnQ()}`); } catch (e) {
     $("#home").innerHTML = `<div class="op-card err">Couldn't load the openings: ${esc(e.message)}</div>`;
     return;
   }
   render();
+  if (traps) return;
+  try { traps = await api("/api/traps"); } catch (e) { return; } // the link is there without the numbers
+  if ($("#trap-door")) $("#trap-door").innerHTML = trapDoor();
 }
 
 function render() {
@@ -77,6 +94,7 @@ function render() {
   const main = mine.filter((c) => c.group === "main"), extra = mine.filter((c) => c.group !== "main");
   const all = main.reduce((a, c) => a + c.counts.total, 0), known = main.reduce((a, c) => a + c.counts.learned, 0);
   $("#home").innerHTML = `${continueHtml(mine)}
+    <section class="op-card trap-door" id="trap-door">${trapDoor()}</section>
     <section><div class="sec-h"><h2>How much do you want to learn?</h2><span class="muted small">${known} of ${all} lines learned at this level</span></div>
       ${levelPicker(sideLevels(main))}</section>
     <section><div class="sec-h"><h2>${esc(T.pick)}</h2><span class="muted small">${T.parts}</span></div>

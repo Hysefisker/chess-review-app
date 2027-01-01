@@ -1,0 +1,48 @@
+/* Traps: the list, and what other pages of the openings show of it. Cards build on .ln in openings.css. */
+/* Openings | Traps: two pages side by side, the open one is the title */
+.sib { display: flex; align-items: baseline; gap: 24px; }
+.sib a { font: 750 34px/1.15 var(--display); letter-spacing: -.01em; color: var(--soft); text-decoration: none; }
+.sib a:hover { color: var(--ink); }
+.sib > * { padding-bottom: 6px; border-bottom: 4px solid transparent; } .sib h1 { border-color: var(--accent); }
+
+.trap-bar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 18px; margin-bottom: 22px; }
+.trap-bar label { display: grid; gap: 4px; min-width: 0; } .trap-bar label span { font-size: 14px; font-weight: 600; color: var(--soft); }
+.trap-bar :is(input, select) { width: 280px; max-width: 100%; height: 46px; background: var(--card); }
+.trap-bar .chips { margin-left: auto; padding-bottom: 5px; }
+.trap-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px 28px; align-items: center; } .trap-top nav { grid-column: 1 / -1; } .trap-top p { max-width: 90ch; margin-top: 8px; } .trap-top .btns { margin: 0; }
+.trap-top .chip { background: var(--card2); } .trap-top .chip b { color: var(--ink); margin-left: 4px; }
+
+.risk { scroll-margin-top: 16px; } .risk:focus { outline: 0; }
+.risk > header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; padding: 14px 18px; border-radius: 14px; border-left: 8px solid var(--rc); background: color-mix(in srgb, var(--rc) 14%, var(--card)); }
+.risk > header p { flex: 1 1 260px; } .risk > header h2 { min-width: 110px; }
+.risk + .risk { margin-top: 18px; }
+.risk-safe { --rc: var(--good); } .risk-small { --rc: var(--act); } .risk-risky { --rc: var(--warn); } .risk-gamble { --rc: var(--bad); }
+.tag[class*="risk-"] { color: var(--rc); background: color-mix(in srgb, var(--rc) 18%, var(--card)); }
+
+.trap { grid-template-columns: 124px minmax(0, 1fr); background: var(--card); }
+.op-card .trap { background: var(--card2); }
+.trap .mini { display: block; width: 100%; background: color-mix(in srgb, var(--soft) 18%, var(--card)); }
+.trap .tag:not(.good):not([class*="risk-"]) { background: color-mix(in srgb, var(--soft) 16%, var(--card)); color: var(--ink); }
+.trap .ti { margin-bottom: 2px; } .trap .mv { white-space: nowrap; } .trap .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 6px; }
+.trap .acts .btn { background: var(--card2); } .op-card .trap .acts .btn { background: var(--card); } .trap .acts .btn:hover { background: var(--accent); color: var(--accent-ink); }
+.more-traps { margin: 14px auto 0; display: flex; }
+
+/* the door on the first page of Openings */
+.trap-door { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 28px; align-items: center; }
+.trap-door .pics { display: grid; grid-template-columns: repeat(3, 116px); gap: 12px; } .trap-door .pics a { display: block; }
+.trap-door .pics .mini { display: block; width: 100%; background: var(--card2); }
+.trap-door .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+/* a trap's facts beside the board */
+.trap-facts dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 18px; margin: 12px 0 0; }
+.trap-facts dt { color: var(--soft); } .trap-facts dd { margin: 0; }
+.trap-all { margin-top: 16px; }
+
+@media (max-width: 760px) {
+  .sib { gap: 18px; } .sib a { font-size: 28px; }
+  .trap-top { grid-template-columns: minmax(0, 1fr); }
+  .trap-bar label { flex: 1 1 140px; } .trap-bar :is(input, select) { width: 100%; } .trap-bar .chips { margin: 0; }
+  .trap { grid-template-columns: 96px minmax(0, 1fr); } .ln.trap .mini { --size: 100% !important; }
+  .trap .ti { flex-wrap: wrap; gap: 4px 10px; }
+  .trap-door { grid-template-columns: minmax(0, 1fr); } .trap-door .pics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

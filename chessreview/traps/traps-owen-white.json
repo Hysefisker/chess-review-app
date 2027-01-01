@@ -1,0 +1,12 @@
+{
+ "opening": "Owen Defence",
+ "color": "white",
+ "courses": ["other-defences"],
+ "order": 12,
+ "start": "1.e4 b6",
+ "starts": ["1.e4 b6", "1.d4 b6"],
+ "intro": ["Black puts the bishop on b7 and looks at your pawn on e4 and, behind it, at g2 and the rook on h1. That works well until a check on h5 or a capture on f7 comes first.",
+  "Two patterns decide most of these traps. When Black pushes the f-pawn, your queen goes to h5. When the bishop takes on e4 and is swapped or chased away, your queen goes to f3 and sees both f7 and the rook on a8.",
+  "Against a careful opponent, take the centre with d4 and protect e4 with Bd3. You are always a little better then."],
+ "also": ["other-defences/start-greco", "other-defences/owen-trap"]
+}

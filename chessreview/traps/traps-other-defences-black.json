@@ -1,0 +1,14 @@
+{
+ "opening": "Scandinavian, Pirc and the rest",
+ "color": "black",
+ "courses": ["other-defences"],
+ "order": 7,
+ "start": "1.e4",
+ "starts": ["1.e4 d5 2.exd5", "1.e4 d5 2.Nc3", "1.e4 d5 2.d4", "1.e4 d5 2.f3", "1.e4 d6", "1.e4 g6", "1.e4 Nc6", "1.e4 Nf6", "1.e4 a6", "1.e4 g5", "1.e4 f5"],
+ "intro": [
+  "White players know less about these openings than about 1...e5, and many play the same developing moves against everything. That is where your traps wait.",
+  "Look for three things: a queen check on h4 when White has moved the f-pawn, a bishop on c4 that nobody protects, and a pawn push to e5 that opens a line for your pieces.",
+  "The Scandinavian, the Alekhine and the Pirc are sound, and so are most of their traps. The Borg (1...g5) and 1...f5 are a gamble: fun in a fast game, costly against a careful player."
+ ],
+ "also": []
+}

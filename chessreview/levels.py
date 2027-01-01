@@ -154,7 +154,7 @@ def ranking(course: dict) -> dict:
 
 def lines_at(course: dict, level: Optional[int], started: set[str] = frozenset()) -> set[str]:
     """The lines you learn at a level. Lines you have already begun stay, whatever the level. None means everything."""
-    if level not in (1, 2):
+    if level not in (1, 2) or course["meta"]["group"] == "traps":   # traps have no levels
         return set(course["lines"])
     lv = ranking(course)["level"]
     return {lid for lid, v in lv.items() if v <= level or lid in started}

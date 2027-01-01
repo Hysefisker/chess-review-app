@@ -1,0 +1,12 @@
+{
+ "opening": "Scandinavian, Pirc and the rest",
+ "color": "white",
+ "courses": ["other-defences"],
+ "order": 7,
+ "start": "1.e4",
+ "starts": ["1.e4 d5 2.exd5", "1.e4 d5 2.Nc3", "1.e4 d5 2.d4", "1.e4 d6", "1.e4 g6", "1.e4 Nc6", "1.e4 Nf6", "1.e4 a6", "1.e4 h6", "1.e4 f6", "1.e4 g5", "1.e4 a5", "1.e4 f5", "1.e4 h5", "1.e4 Na6", "1.e4 Nh6", "1.e4 b5"],
+ "intro": ["Black avoids 1...e5 and often leaves you the centre. In return the queen comes out early, or the knights run ahead alone, and both can be caught.",
+  "Three pictures come back again and again: a bishop on c4 that takes on f7 with check, a knight that jumps to g5 and then e6, and a queen that goes hunting for the pawn on b2.",
+  "Against the Scandinavian you will also find the Blackmar-Diemer Gambit (2.d4) and 2.Nc3 here. The Tennison Gambit (2.Nf3) has its own collection."],
+ "also": ["other-defences/start-fool", "other-defences/start-queen", "other-defences/start-attack", "other-defences/start-chase", "other-defences/scandi-qd8-knight", "other-defences/scandi-qd8-c6", "other-defences/scandi-qa5-chase", "other-defences/scandi-qa5-hidden", "other-defences/scandi-qa5-break", "other-defences/scandi-qe6-knight", "other-defences/scandi-qe5-knight", "other-defences/scandi-qe5-grab", "other-defences/scandi-nf6-knight", "other-defences/scandi-bg4", "other-defences/pirc-e5-early", "other-defences/pirc-e6", "other-defences/nimzo-d6", "other-defences/alekhine-back", "other-defences/alekhine-jump", "other-defences/odd-f5", "other-defences/odd-f5-knight", "other-defences/odd-f6"]
+}

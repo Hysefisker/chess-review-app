@@ -1,0 +1,14 @@
+{
+ "opening": "Tennison Gambit",
+ "color": "black",
+ "courses": ["other-first-moves"],
+ "order": 8,
+ "start": "1.Nf3 d5 2.e4",
+ "starts": ["1.Nf3 d5 2.e4", "1.e4 d5 2.Nf3"],
+ "intro": [
+  "Players of this gambit know a few tricks on f7 by heart and play them even when they don't work. Your traps wait for exactly that moment.",
+  "Look for three things: the knight on g5 hangs as soon as your e-pawn moves, the pawn on e6 shuts the bishop out, and a knight on c6 guards your queen against the famous ICBM trick.",
+  "You are a pawn up in most of these lines, so nearly all traps are free."
+ ],
+ "also": ["other-first-moves/start-tennison", "other-first-moves/ten-d3-sac", "other-first-moves/ten-bc4-00", "other-first-moves/ten-ne5-bc4"]
+}

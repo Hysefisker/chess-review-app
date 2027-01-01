@@ -1,0 +1,26 @@
+{
+ "opening": "Ponziani",
+ "color": "black",
+ "courses": [
+  "ponziani-black"
+ ],
+ "order": 1,
+ "start": "1.e4 e5 2.Nf3 Nc6 3.c3",
+ "intro": [
+  "The pawn on c3 takes the best square away from White's knight. So the pawn on e4 has few defenders, and White's king stays in the middle longer than people think.",
+  "Most traps hit one of three things: the pawn on e4, the square f2 (your knight on e4 and your bishop on c5 work together), and the queen on a4.",
+  "The queen on g5 is worth remembering too: whenever a white knight has taken on e5, she attacks the knight and the pawn on g2 at the same time."
+ ],
+ "also": [
+  "ponziani-black/start-mate",
+  "ponziani-black/start-pin",
+  "ponziani-black/start-check",
+  "ponziani-black/start-walk",
+  "ponziani-black/start-queen",
+  "ponziani-black/d3-c4",
+  "ponziani-black/strike-queen-bishop",
+  "ponziani-black/strike-pin-centre",
+  "ponziani-black/strike-d4-knight",
+  "ponziani-black/gambit-bishop-d3"
+ ]
+}

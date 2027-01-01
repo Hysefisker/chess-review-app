@@ -1,0 +1,12 @@
+{
+ "opening": "Petrov, Philidor and the rest",
+ "color": "white",
+ "courses": ["ruy-dodges"],
+ "order": 3,
+ "start": "1.e4 e5 2.Nf3",
+ "starts": ["1.e4 e5 2.Nf3 d6", "1.e4 e5 2.Nf3 Nf6", "1.e4 e5 2.Nf3 Bc5", "1.e4 e5 2.Nf3 Qf6", "1.e4 e5 2.Nf3 d5", "1.e4 e5 2.Nf3 f6", "1.e4 e5 2.Nf3 f5", "1.e4 e5 2.Nf3 Bd6", "1.e4 e5 2.Nf3 Qe7", "1.e4 e5 2.Nf3 h6", "1.e4 e5 2.Nf3 Bb4", "1.e4 e5 2.Nf3 c5", "1.e4 e5 2.Nf3 c6", "1.e4 e5 2.Nf3 a6", "1.e4 e5 2.Nf3 g6", "1.e4 e5 2.Nf3 Be7", "1.e4 e5 2.Nf3 b6", "1.e4 e5 2.Nf3 Nh6", "1.e4 e5 2.Nf3 Ne7", "1.e4 e5 2.Nf3 g5", "1.e4 e5 2.Nf3 a5", "1.e4 e5 2.Nf3 h5", "1.e4 e5 2.Nf3 Na6", "1.e4 e5 2.Nf3 b5", "1.e4 e5 2.Nf3 Qg5", "1.e4 e5 2.Nf3 Qh4"],
+ "intro": ["Black does not defend e5 with the knight. That leaves f7 weak from the first moves, and most traps here begin with your bishop on c4, your knight on e5 or a check on h5.",
+           "Three things come up again and again: a queen on d8 that only the king protects, a pinned knight that moves anyway, and the jump to d5 or c7 when the black queen comes out early.",
+           "In the Petrov the open e-file is the theme: a knight on e4 in front of its own king is often lost."],
+ "also": ["ruy-dodges/start-opera", "ruy-dodges/start-copycat", "ruy-dodges/start-damiano", "ruy-dodges/start-queen", "ruy-dodges/start-kingwalk", "ruy-dodges/start-f7", "ruy-dodges/phil-greedy-defence", "ruy-dodges/phil-no-queens", "ruy-dodges/phil-f6-queen", "ruy-dodges/phil-queen-d5", "ruy-dodges/phil-f5", "ruy-dodges/copy-pawn-up", "ruy-dodges/bc5-king-f2", "ruy-dodges/qf6-mate-d8", "ruy-dodges/dam-rook", "ruy-dodges/lat-rook"]
+}

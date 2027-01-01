@@ -3,8 +3,14 @@
 //   (empty) home · #plan=main|icbm|ne5 the map of one plan · #plan=P&reply=SAN|other its lines · #ch=ID chapter · #line=ID&at=N study · #games=ID&at=N your games ·
 //   #explore=ID&at=N&moves=UCI,UCI (off the course) · #drill=ID&from=N · #drill-chapter=CH · #drill-all=1 · #drill-due=1 ·
 //   #drill-plan=P&reply=SAN|other (mixed)
+//   #more=lines|games|today|about|traps opens a section under the map
+// A trap collection (traps.py) is read here too: its lines and drills are the same, its home is the list on /traps.
 "use strict";
 const COURSE = document.body.dataset.course;
+const PACK = document.body.dataset.pack; // the opening of a trap collection, else ""
+const WHAT = PACK ? "trap" : "course";
+const ITS_MOVE = PACK ? "the trap's move" : "the course move";
+const trapHome = () => sessionStorage.getItem("trap-from") || `/traps#pack=${COURSE}`;
 const STATUS = { new: "New", due: "Due", learning: "Learning", learned: "Learned", lesson: "Lesson only" };
 const LEVELS = [[1350, "1350"], [1500, "1500"], [1800, "1800"], [2100, "2100"], [0, "Full"]];
 const BATCH = 10; // due lines in one sitting
@@ -64,7 +70,7 @@ function evalTag(ev, fen) {
   const word = a >= 3 ? "winning" : a >= 1 ? "better" : a >= 0.4 ? "slight edge" : "equal";
   const who = a < 0.4 || forUs(e.v) > 0 ? "" : `${THEM()} `;
   const cls = forUs(e.v) >= 1 ? "good" : forUs(e.v) <= -1 ? "bad" : "";
-  return `<span class="tag ${cls}" title="Stockfish, from White's side">${esc(e.full)} ${esc(who + word)}</span>`;
+  return `<span class="tag ${cls}" title="Stockfish, from White's side">${esc(e.full)}${ev.mate != null ? "" : ` ${esc(who + word)}`}</span>`;
 }
 
 function histGrid(days) {
@@ -142,6 +148,13 @@ function crumbs(items, chapter = "") {
   const el = $("#crumbs");
   el.hidden = !items;
   if (!items) return;
+  if (PACK) {
+    const rows = allRows(), here = line ? line.id : "";
+    el.innerHTML = `<span class="path"><a href="/openings#${ov.color}">Openings</a><i>/</i><a href="/traps#${ov.color}">Traps</a><i>/</i><a href="/traps#pack=${esc(COURSE)}">${esc(PACK)}</a>${items.map((x) => `<i>/</i>${x[1] ? `<a href="#${x[1]}">${esc(x[0])}</a>` : `<span>${esc(x[0])}</span>`}`).join("")}</span>
+      <label><span>Trap</span> <select id="pick" aria-label="Trap">${ov.risks.map((r) => [r, rows.filter((l) => l.trap && l.trap.risk === r.id)]).filter((g) => g[1].length).map(([r, ls]) => `<optgroup label="${esc(r.name)}">${ls.map((l) => `<option value="${esc(l.id)}"${l.id === here ? " selected" : ""}>${esc(l.title)}</option>`).join("")}</optgroup>`).join("")}</select></label>`;
+    $("#pick").onchange = (e) => go(`line=${e.target.value}`);
+    return;
+  }
   el.innerHTML = `<span class="path"><a href="/openings#${ov.color}">Openings</a><i>/</i><a href="#plan=${plan}">${esc(ov.title)}</a>${items.map((x) => `<i>/</i>${x[1] ? `<a href="#${x[1]}">${esc(x[0])}</a>` : `<span>${esc(x[0])}</span>`}`).join("")}</span>
     <label><span>Chapter</span> <select id="pick">${chapter ? "" : "<option value=''>Choose…</option>"}${chapterGroups().map(([title, chs]) => {
     const o = chs.map((ch) => `<option value="${esc(ch.id)}"${ch.id === chapter ? " selected" : ""}>${esc(ch.title)} (${ch.drillable ? `${ch.learned}/${ch.drillable}` : ch.lines.some((l) => l.drill) ? "left out" : "lessons"})</option>`).join("");
@@ -232,15 +245,36 @@ function renderHome() {
         <p class="small muted legend"><span><i class="learned"></i>Learned</span><span><i class="due"></i>Due</span><span><i class="learning"></i>Learning</span><span><i class="new"></i>New</span>
           <span class="src">${THEM()}'s ${ordinal(n)}-move choices in ${m.games.toLocaleString("en")} games${ov.freq ? ` (${esc(ov.freq.source)})` : ""}</span></p></div>
     </section>
-    <div class="chips sections" id="more">${[["lines", "All lines"], ["games", "From your games"], ["today", "Today and history"], ["about", "About the opening"]].map(([k, l]) => `<button class="chip${k === more ? " on" : ""}" data-more="${k}">${l}</button>`).join("")}</div>
+    <div class="chips sections" id="more">${[["lines", "All lines"], ["traps", "Traps"], ["games", "From your games"], ["today", "Today and history"], ["about", "About the opening"]].map(([k, l]) => `<button class="chip${k === more ? " on" : ""}" data-more="${k}">${l}</button>`).join("")}</div>
     <section id="more-body">${moreHtml()}</section>`;
   if (p.choice != null) $("#sub").textContent = `${p.title}: ${p.move}`;
   drawCurves();
+  return more === "traps" ? showTraps() : null;
+}
+
+// The traps of this opening: those you can set, and those your opponent can set for you
+async function showTraps() {
+  let d;
+  try { d = await api("/api/traps"); } catch (e) {
+    if (more === "traps") $("#more-body").innerHTML = `<div class="op-card err">Couldn't load the traps: ${esc(e.message)}</div>`;
+    return;
+  }
+  if (more !== "traps" || !$("#more-body")) return;
+  const packs = d.packs.filter((p) => p.courses.some((c) => c.id === COURSE));
+  const of = (own) => { const ids = packs.filter((p) => (p.color === ov.color) === own).map((p) => p.id); return [ids, d.traps.filter((t) => ids.includes(t.pack))]; };
+  const [mine, set] = of(true), [, avoid] = of(false);
+  grids = [];
+  $("#more-body").innerHTML = `<div class="op-card">${set.length ? `<div class="row between wrap"><div class="grow"><h2>${plural(set.length, "trap")} to set as ${US()}</h2>
+        <p class="muted small">Safest first. “If they see it” is the score in pawns when ${THEM()} finds the best moves; plus is good for you.</p></div><a class="btn" href="/practice#traps=${mine.join(",")}">Drill mixed</a></div>
+      ${trapGrid(set, { tag: true, shown: 12 })}` : '<h2>Traps to set</h2><p class="muted">There are none here yet.</p>'}
+      <p class="small trap-all"><a class="linkbtn" href="/traps#${ov.color}">All traps of all openings</a></p></div>
+    ${avoid.length ? `<div class="op-card"><h2>Traps to watch out for</h2><p class="muted small">What ${THEM()} can set for you here. The scores are from their side: plus is good for ${THEM()}.</p>${trapGrid(avoid, { tag: true, shown: 12 })}</div>` : ""}`;
 }
 
 new ResizeObserver(drawCurves).observe($("#home"));
 
 function moreHtml() {
+  if (more === "traps") return '<div class="op-card muted">Loading the traps…</div>';
   if (more === "about") return `<div class="op-card prose">${ov.intro.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`;
   if (more === "games") return gamesHtml();
   if (more === "today") return todayHtml();
@@ -314,7 +348,10 @@ async function onLevel() {
 
 $("#home").addEventListener("click", async (e) => {
   const mo = e.target.closest("[data-more]");
-  if (mo) more = mo.dataset.more;
+  if (mo) {
+    more = mo.dataset.more;
+    history.replaceState(null, "", `#plan=${plan}&more=${more}`);
+  }
   else if (e.target.closest("#all-lines")) allLines = true;
   else {
     const b = e.target.closest("[data-order]");
@@ -326,6 +363,7 @@ $("#home").addEventListener("click", async (e) => {
   }
   document.querySelectorAll("[data-more]").forEach((x) => x.classList.toggle("on", x.dataset.more === more));
   $("#more-body").innerHTML = moreHtml();
+  if (more === "traps") showTraps();
 });
 
 // The lines after one of the opponent's replies on the map
@@ -371,6 +409,7 @@ function renderChapter(id) {
 
 async function route() {
   const h = new URLSearchParams(location.hash.slice(1));
+  if (PACK && !["line", "games", "explore", "drill", "drill-due", "drill-all"].some((k) => h.has(k))) { location.replace(`/traps#pack=${COURSE}`); return; }
   if (!ov && !(await loadOv())) return;
   if (h.has("line")) return openLine(h.get("line"), "study", Number(h.get("at") || 0));
   if (h.has("games")) return openLine(h.get("games"), "games", Number(h.get("at") || 0));
@@ -394,7 +433,9 @@ async function route() {
   if (ov.maps[h.get("plan")]) plan = h.get("plan");
   if (h.has("reply")) return renderReply(h.get("reply"));
   if (h.has("ch")) return renderChapter(h.get("ch"));
-  return renderHome();
+  if (h.has("more")) more = h.get("more");
+  await renderHome();
+  if (h.has("more") && $("#more")) $("#more").scrollIntoView();
 }
 window.addEventListener("hashchange", route);
 
@@ -406,8 +447,10 @@ document.addEventListener("click", (e) => {
   const g = e.target.closest("[data-go]");
   if (g) { newSession({ due: g.dataset.go === "drill-due=1" }); go(g.dataset.go); return; }
   const nl = e.target.closest("[data-next-drill]");
-  if (nl) { nextDrill(session.chapter); }
+  if (nl) { session.single = false; nextDrill(session.chapter); }
 });
+
+const homeBtn = () => (PACK ? `<a class="btn ghost" href="${esc(trapHome())}">Back to the traps</a>` : `<a class="btn ghost" href="#plan=${plan}">Back to the opening</a>`);
 
 async function nextDrill(chapter, fromRoute) {
   const q = new URLSearchParams({ chapter: chapter || "", exclude: session.seen.join(","), new: session.due ? "0" : "1" });
@@ -430,11 +473,11 @@ async function nextDrill(chapter, fromRoute) {
       $("#title").textContent = session.seen.length ? "Repetition done" : "All caught up";
       $("#home").innerHTML = `<div class="op-card prose"><p>${!session.seen.length ? "" : session.missed ? "Lines you missed come back in a few minutes." : "No mistakes. These lines come back in a few days."}
         ${left ? `${left} more ${left === 1 ? "line is" : "lines are"} due.` : session.seen.length ? "Nothing else is due." : "Nothing is due right now."}</p><div class="btns">
-        ${left ? `<button class="btn" data-go="drill-due=1">Repeat ${Math.min(BATCH, left)} more</button>` : ""}<a class="btn ghost" href="/">Today's plan</a><a class="btn ghost" href="#plan=${plan}">Back to the opening</a></div></div>`;
+        ${left ? `<button class="btn" data-go="drill-due=1">Repeat ${Math.min(BATCH, left)} more</button>` : ""}<a class="btn ghost" href="/">Today's plan</a>${homeBtn()}</div></div>`;
       return;
     }
-    $("#home").innerHTML = `<div class="op-card prose"><p>Every line${chapter ? " in this chapter" : session.pool ? " here" : ""} is drilled for now. Lines you got right
-      come back in a few days, missed ones in a few minutes.</p><div class="btns"><a class="btn ghost" href="#plan=${plan}">Back to the opening</a></div></div>`;
+    $("#home").innerHTML = `<div class="op-card prose"><p>Every ${PACK ? "trap" : "line"}${chapter ? " in this chapter" : session.pool ? " here" : ""} is drilled for now. The ones you got right
+      come back in a few days, missed ones in a few minutes.</p><div class="btns">${homeBtn()}</div></div>`;
     return;
   }
   if (fromRoute) history.replaceState(null, "", `#drill=${encodeURIComponent(r.line)}`);
@@ -456,6 +499,7 @@ async function openLine(id, m, at = 0) {
       $("#home").innerHTML = `<div class="op-card err">Couldn't load this line: ${esc(e.message)}</div>`;
       return;
     }
+    for (const mv of line.moves) if (mv.san.endsWith("#")) mv.eval = { cp: null, mate: 0 }; // it is mate, not mate in 1
     board.clearDrawings();
   }
   mode = m;
@@ -526,7 +570,24 @@ function renderLine() {
   renderControls();
   renderTabs();
   renderNote();
+  renderTrap();
   renderStats();
+}
+
+// What the trap is worth: hidden while you drill it
+function renderTrap() {
+  const t = line.trap;
+  $("#trap").hidden = !t || (mode === "drill" && !drill.done) || mode === "explore";
+  if (!t) return;
+  const slip = line.moves[t.slip], num = (m, san) => `${m.number}${m.color === "white" ? "." : "..."}${san}`;
+  const out = t.escape && t.escape.san && t.escape.ply !== t.slip ? `, after ${num(line.moves[t.escape.ply], t.escape.san)}` : "";
+  const risk = ov.risks.find((r) => r.id === t.risk);
+  $("#trap").innerHTML = `<div class="row between wrap"><h2>This trap</h2>${riskTag(t.risk)}</div><p class="muted small">${esc(risk.text)}</p>
+    <dl><dt>The mistake</dt><dd><a class="linkbtn" href="#line=${esc(line.id)}&at=${t.slip + 1}">${esc(num(slip, slip.san))}</a>, <span title="${esc(fallsTitle(t))}">${t.falls === null ? (t.games < 20 ? "too rare to count who plays it" : "not counted") : `${fallsText(t)} (of ${t.games.toLocaleString("en")} games)`}</span></dd>
+      <dt>You get</dt><dd><b class="good-text">${ownScore(t.win)}</b>, and the line shows how: <b>${esc(t.gain)}</b></dd>
+      ${t.best ? `<dt>Best instead</dt><dd><b>${esc(num(slip, t.best))}</b>, and it is <b class="${ownClass(t.best_score)}">${ownScore(t.best_score)}</b> for you</dd>` : ""}
+      <dt>If they never slip</dt><dd><b class="${ownClass(t.worst)}">${ownScore(t.worst)}</b>${esc(out)}: ${ownWords(t.worst)}</dd></dl>
+    <p class="note-sub">Scores in pawns, from your side: plus is good for you.</p>`;
 }
 
 function renderEval(ev, fen) {
@@ -550,12 +611,12 @@ function renderHead() {
     const done = mine.filter(([, i]) => i < idx).length;
     $("#segs").innerHTML = mine.map(([, i]) => `<i class="${drill.bad.has(i) ? "bad" : i < idx ? "ok" : i === idx ? "cur" : ""}"></i>`).join("");
     $("#segs-text").textContent = `${Math.min(done + (drill.done ? 0 : 1), mine.length)} of ${mine.length}`;
-    const bits = [line.chapter.title, line.plan.id !== "main" ? `${line.plan.title} (${line.plan.move})` : "", secret ? "" : line.text,
+    const bits = [PACK ? `Trap in the opening: ${PACK}` : line.chapter.title, line.plan.id !== "main" ? `${line.plan.title} (${line.plan.move})` : "", secret ? "" : line.text,
       session.limit ? `line ${session.seen.length} of ${session.limit}` : "", session.ok + session.missed ? `${session.ok} right, ${session.missed} missed so far` : ""];
     $("#sub").textContent = bits.filter(Boolean).join(" · ");
     return;
   }
-  crumbs([[line.chapter.title, `ch=${line.chapter.id}`], [line.title]], line.chapter.id);
+  crumbs(PACK ? [[line.title]] : [[line.chapter.title, `ch=${line.chapter.id}`], [line.title]], line.chapter.id);
   $("#sub").textContent = `${line.text} · ${line.drill ? dueText(line.progress) : "lesson only"}`;
   renderSeg();
 }
@@ -620,13 +681,13 @@ function movesHtml() {
 
 function treeHtml() {
   if (mode === "drill" && !drill.done) return '<p class="muted small">The tree is hidden during a drill.</p>';
-  if (mode === "explore" && exp.i) return '<p class="muted small">You are off the course here.</p>';
+  if (mode === "explore" && exp.i) return '<p class="muted small">You are no longer in the line here.</p>';
   const bs = branchesAt(idx);
   const fen = fenAt(idx);
   const num = Number(fen.split(" ")[5]);
   const dots = fen.split(" ")[1] === "w" ? "." : "...";
-  if (!bs.length) return '<p class="muted small">The course goes no further from this position.</p>';
-  return `<h3 class="sm">Course moves from here</h3>${bs.map((b) => `<div class="tree-row${b.current ? " cur" : ""}" data-branch="${esc(b.line)}" data-uci="${esc(b.uci)}">
+  if (!bs.length) return `<p class="muted small">The ${WHAT} goes no further from this position.</p>`;
+  return `<h3 class="sm">${PACK ? "The traps go on with" : "Course moves from here"}</h3>${bs.map((b) => `<div class="tree-row${b.current ? " cur" : ""}" data-branch="${esc(b.line)}" data-uci="${esc(b.uci)}">
       <span><b>${num}${dots}${esc(b.san)}</b> <span class="tt">${esc(b.title)}</span></span>
       <span class="muted small">${b.lines} line${b.lines === 1 ? "" : "s"}</span></div>`).join("")}`;
 }
@@ -639,7 +700,7 @@ function engineHtml() {
   const rows = [`<div class="eng-row"><span>Evaluation</span><b>${e ? esc(e.full) : "–"}</b></div>`];
   if (next && next.best_before && !hide) rows.push(`<div class="eng-row"><span>Stockfish's move</span><b>${esc(next.best_before)}</b></div>`);
   if (next && !hide) {
-    rows.push(`<div class="eng-row"><span>Course move</span><b>${esc(next.san)}${esc(next.nags || "")}</b></div>`);
+    rows.push(`<div class="eng-row"><span>${PACK ? "The trap's move" : "Course move"}</span><b>${esc(next.san)}${esc(next.nags || "")}</b></div>`);
     if (next.loss != null) rows.push(`<div class="eng-row"><span>Cost against the best move</span><b>${next.loss < 0.05 ? "none" : next.loss >= 20 ? "decisive" : `${next.loss.toFixed(2)} pawns`}</b></div>`);
   }
   if (idx > 0) {
@@ -674,21 +735,21 @@ function renderNote() {
   if (mode === "study") {
     if (idx === 0) {
       html += `<p class="note-text">${esc(line.summary || "")}</p>
-        <p class="note-sub">Play the moves on the board (drag or click), or step with → and ←. The arrow shows the next course move.</p>`;
+        <p class="note-sub">Play the moves on the board (drag or click), or step with → and ←. The arrow shows the next move.</p>`;
     } else html += moveNote(line.moves[idx - 1]);
     if (idx === n && line.summary) html += `<div class="line-end"><b>Where this leaves you:</b> ${esc(line.summary)}</div>`;
-    html += `<div class="btns">${idx === n ? '<button class="btn ghost" data-play-on>Play on from here</button>' : ""}${line.drill ? `<button class="btn" data-drill="${esc(line.id)}">Drill this line</button>` : '<span class="muted small">Lesson only: not drilled.</span>'}
+    html += `<div class="btns">${idx === n ? '<button class="btn ghost" data-play-on>Play on from here</button>' : ""}${line.drill ? `<button class="btn" data-drill="${esc(line.id)}">Drill this ${PACK ? "trap" : "line"}</button>` : '<span class="muted small">Lesson only: not drilled.</span>'}
       ${line.prev ? `<a class="btn ghost" href="#line=${esc(line.prev)}">← Previous</a>` : ""}
-      ${line.next ? `<a class="btn ghost" href="#line=${esc(line.next)}">Next line →</a>` : ""}</div>`;
+      ${line.next ? `<a class="btn ghost" href="#line=${esc(line.next)}">Next ${PACK ? "trap" : "line"} →</a>` : ""}</div>`;
   } else if (mode === "games") {
     html += gamesNote();
   } else {
     html += drill.note || `<div class="prompt-title">Your move</div><p class="note-text">Play ${US()}'s moves from memory.${drill.start ? " The drill starts where this line begins." : ""}${line.plan.id !== "main" ? ` You are playing <b>${esc(line.plan.title)}</b> (${esc(line.plan.move)}).` : ""}
-      The line's name shows when you finish.</p>`;
+      ${PACK ? "The trap's" : "The line's"} name shows when you finish.</p>`;
     if (drill.done) {
       if (line.summary) html += `<div class="line-end"><b>Where this leaves you:</b> ${esc(line.summary)}</div>`;
-      html += `<div class="btns">${session.single ? `<button class="btn" data-drill="${esc(line.id)}">Drill again</button>` : '<button class="btn" data-next-drill>Next line →</button>'}
-        <a class="btn ghost" href="#line=${esc(line.id)}">Study this line</a><a class="btn ghost" href="#ch=${esc(line.chapter.id)}">Chapter</a>
+      html += `<div class="btns">${PACK || session.single ? `<button class="btn${PACK ? " ghost" : ""}" data-drill="${esc(line.id)}">Drill again</button>` : ""}${PACK || !session.single ? `<button class="btn" data-next-drill>Next ${PACK ? "trap" : "line"} →</button>` : ""}
+        <a class="btn ghost" href="#line=${esc(line.id)}">Study this ${PACK ? "trap" : "line"}</a>${PACK ? homeBtn() : `<a class="btn ghost" href="#ch=${esc(line.chapter.id)}">Chapter</a>`}
         <button class="btn ghost" data-play-on>Play on from here</button></div>`;
     } else if (drill.wrong) {
       html += '<div class="btns"><button class="btn" id="retry-btn">Try again</button></div>';
@@ -710,15 +771,15 @@ function gamesNote() {
   if (!m) return `<p class="note-text">End of the line.</p>${line.summary ? `<div class="line-end">${esc(line.summary)}</div>` : ""}`;
   const yg = m.your_games;
   const who = m.mine ? "you" : THEM();
-  let html = `<div class="note-head"><span class="mv">${esc(moveLabel(m))}</span><span class="mark">course</span></div>`;
+  let html = `<div class="note-head"><span class="mv">${esc(moveLabel(m))}</span><span class="mark">${WHAT}</span></div>`;
   if (!yg || !yg.games) {
-    return `${html}<p class="note-text">None of your games reached this position.</p><p class="note-sub">The course arrow shows its move; red would show yours where it differs.</p>`;
+    return `${html}<p class="note-text">None of your games reached this position.</p><p class="note-sub">The arrow shows the ${WHAT}'s move; red would show yours where it differs.</p>`;
   }
   html += `<p class="note-text">${yg.games} of your games reached this position (${yg.score}% score).</p>`;
   if (yg.played && yg.played.length) {
     html += `<table class="yg-table"><tbody>${yg.played.map((p) => `<tr class="${p.san === m.san ? "is-course" : ""}">
-      <td><b >${esc(p.san)}</b>${p.san === m.san ? ' <span class="mark">course</span>' : ""}</td><td>${p.games}×</td><td class="muted">${p.score}%</td></tr>`).join("")}</tbody></table>`;
-    if (!yg.played.some((p) => p.san === m.san)) html += `<p class="note-sub">You never played the course move ${esc(m.san)} here.</p>`;
+      <td><b >${esc(p.san)}</b>${p.san === m.san ? ` <span class="mark">${WHAT}</span>` : ""}</td><td>${p.games}×</td><td class="muted">${p.score}%</td></tr>`).join("")}</tbody></table>`;
+    if (!yg.played.some((p) => p.san === m.san)) html += `<p class="note-sub">You never played ${ITS_MOVE} ${esc(m.san)} here.</p>`;
   } else if (!m.mine) {
     html += `<p class="note-sub">Here ${who} is to move.</p>`;
   }
@@ -787,7 +848,7 @@ function drillMove(uci) {
   board.setMovable(null, []);
   board.setArrows([]);
   board.onTap = retry;
-  drill.note = '<div class="msg bad">✗ Not the course move</div><p class="note-sub">Checking why…</p>';
+  drill.note = `<div class="msg bad">✗ Not ${ITS_MOVE}</div><p class="note-sub">Checking why…</p>`;
   renderNote();
   w.ready = explainWrong(drill, w);
 }
@@ -797,7 +858,7 @@ async function explainWrong(d, w) {
   try { r = await api(`/api/course/${COURSE}/why`, { line: line.id, index: w.idx, uci: w.uci }); } catch (e) { /* no Stockfish */ }
   if (r && r.fine && w.counted) { d.mistakes -= 1; d.bad.delete(w.idx); if (d.missedHere === w.idx) d.missedHere = -1; }
   if (drill !== d || d.last !== w || idx !== w.idx) return; // you have moved on
-  d.note = r ? wrongNote(r, w.idx) : '<div class="msg bad">✗ Not the course move. Try again, or use Hint or Show move.</div>';
+  d.note = r ? wrongNote(r, w.idx) : `<div class="msg bad">✗ Not ${ITS_MOVE}. Try again, or use Hint or Show move.</div>`;
   if (d.wrong === w && r) {
     if (r.reply) board.setArrows([{ uci: r.reply.uci, color: RED }]);
     renderEval(r.eval);
@@ -808,12 +869,16 @@ async function explainWrong(d, w) {
 function wrongNote(r, i) {
   const m = line.moves[i];
   const label = `${m.number}${m.color === "white" ? "." : "..."}${esc(r.san)}`;
-  if (r.fine) {
-    return `<div class="msg info"><b>${label}</b> is fine too: Stockfish rates it about the same as the course move. It doesn't count as a mistake.</div>
-      <p class="note-text">The course plays something else here, so that you only have one move to remember. Which one?</p>`;
+  if (r.other) {
+    return `<div class="msg info"><b>${label}</b> sets another trap: ${esc(r.other)}. It doesn't count as a mistake.</div>
+      <p class="note-text">This trap needs a different move here. Which one?</p>`;
   }
-  const cost = r.loss >= 20 ? "It throws the game away." : `It is about ${r.loss.toFixed(1)} pawns worse than the course move.`;
-  let html = `<div class="msg bad">✗ ${label} is not the course move</div><p class="note-text">${cost}</p>`;
+  if (r.fine) {
+    return `<div class="msg info"><b>${label}</b> is fine too${PACK ? ", but it doesn't set this trap" : ": Stockfish rates it about the same as the course move"}. It doesn't count as a mistake.</div>
+      <p class="note-text">${PACK ? "The trap needs another move here." : "The course plays something else here, so that you only have one move to remember."} Which one?</p>`;
+  }
+  const cost = r.loss >= 20 ? "It throws the game away." : `It is about ${r.loss.toFixed(1)} pawns worse than ${ITS_MOVE}.`;
+  let html = `<div class="msg bad">✗ ${label} is not ${ITS_MOVE}</div><p class="note-text">${cost}</p>`;
   if (r.reply) {
     html += `<div class="note-head"><span class="muted small">${THEM()}'s best answer</span><span class="mv">${r.reply.number}${dots()}${esc(r.reply.san)}</span>${evalTag(r.eval)}</div>
       <p class="note-text">${esc(r.reply.text)}</p><p class="note-sub">${esc(r.reply.line)}</p>`;
@@ -858,7 +923,7 @@ function showMove() {
   const m = line.moves[idx];
   if (drill.missedHere !== idx) { drill.mistakes += 1; drill.missedHere = idx; drill.bad.add(idx); }
   drill.showMove = true;
-  drill.note = `<div class="msg bad">The course plays <b>${esc(moveLabel(m))}</b>. Play it on the board to go on.</div>`;
+  drill.note = `<div class="msg bad">The ${WHAT} plays <b>${esc(moveLabel(m))}</b>. Play it on the board to go on.</div>`;
   renderLine();
 }
 
@@ -882,8 +947,8 @@ async function finishDrill() {
     if (today) { today.n += 1; today.ok += ok ? 1 : 0; }
   }
   const when = !res ? "(Couldn't save the result.)" : ok ? `It comes back ${dueText(res).replace("due again ", "")}.` : "It comes back in a few minutes.";
-  drill.note = (ok ? `<div class="msg good">✓ Line complete, no mistakes. ${when}</div>`
-    : `<div class="msg bad">Line complete with ${drill.mistakes} mistake${drill.mistakes === 1 ? "" : "s"}${drill.hinted ? " (hints used)" : ""}. ${when}</div>`) + drill.note;
+  drill.note = (ok ? `<div class="msg good">✓ ${PACK ? "Trap" : "Line"} complete, no mistakes. ${when}</div>`
+    : `<div class="msg bad">${PACK ? "Trap" : "Line"} complete with ${drill.mistakes} mistake${drill.mistakes === 1 ? "" : "s"}${drill.hinted ? " (hints used)" : ""}. ${when}</div>`) + drill.note;
   renderLine();
   await loadOv();
   if (drill !== d) return;
@@ -963,7 +1028,8 @@ function renderExplore() {
   board.setArrows(!exp.play && S.arrow && a ? a.lines.slice(0, 2).map((l, i) => ({ uci: l.uci, color: hexA(accent, i ? 0.35 : 0.8) })) : []);
   renderEval(expEval(exp.i), n.fen);
   $("#title").textContent = exp.play ? "Playing on against Stockfish" : exp.nodes.length > 1 ? `What if ${expLabel(exp.nodes[1])}?` : "Explore";
-  crumbs([[line.chapter.title, `ch=${line.chapter.id}`], [line.title, `line=${line.id}&at=${exp.at}`], ["Explore"]], line.chapter.id);
+  if (line.trap) $("#trap").hidden = true;
+  crumbs([...(PACK ? [] : [[line.chapter.title, `ch=${line.chapter.id}`]]), [line.title, `line=${line.id}&at=${exp.at}`], ["Explore"]], line.chapter.id);
   $("#sub").textContent = exp.at ? `From ${moveLabel(line.moves[exp.at - 1])}` : "From the start";
   renderSeg();
   document.querySelectorAll("#controls [data-step]").forEach((b) => {
@@ -988,7 +1054,7 @@ function exploreNote(n, over) {
     html += `<div class="msg ${over.result === "1/2-1/2" ? "info" : (over.result === "0-1") === black() ? "good" : "bad"}">${you}: ${esc(over.why)}.</div>`;
   }
   if (exp.i === 0) {
-    html += '<p class="note-text">Try any move for either side, on the board or by clicking one of Stockfish\'s lines. The course stays as it is.</p>';
+    html += '<p class="note-text">Try any move for either side, on the board or by clicking one of Stockfish\'s lines. The line stays as it is.</p>';
   } else {
     html += `<div class="note-head"><span class="mv">${esc(expLabel(n))}</span>${exp.play ? "" : evalTag(expEval(exp.i), n.fen)}</div><p class="note-text">${esc(n.auto)}</p>`;
     const now = evalInfo(expEval(exp.i), n.fen);
@@ -998,12 +1064,12 @@ function exploreNote(n, over) {
       if (loss >= 0.5) html += `<p class="note-sub">Better was ${esc(before.lines[0].san)} (${loss >= 20 ? "this decides the game" : `${loss.toFixed(1)} pawns`}).</p>`;
     }
     const c = line.moves[exp.at];
-    if (exp.i === 1 && c && c.uci !== n.uci) html += `<p class="note-sub">The course plays ${esc(moveLabel(c))} here.</p>`;
-    if (!exp.play && n.course) html += `<div class="line-end">The course knows this position: <a href="#line=${esc(n.course.line)}&at=${n.course.at}">${esc(n.course.title)}</a></div>`;
+    if (exp.i === 1 && c && c.uci !== n.uci) html += `<p class="note-sub">The ${WHAT} plays ${esc(moveLabel(c))} here.</p>`;
+    if (!exp.play && n.course) html += `<div class="line-end">${PACK ? "This position is in the trap" : "The course knows this position:"} <a href="#line=${esc(n.course.line)}&at=${n.course.at}">${esc(n.course.title)}</a></div>`;
   }
   if (exp.busy) html += '<p class="note-sub">Stockfish is thinking…</p>';
   html += `<div class="btns">${exp.play && exp.nodes.length > 2 ? `<button class="btn ghost" data-takeback${exp.busy ? " disabled" : ""}>Take back</button>` : ""}
-    <a class="btn ghost" href="#line=${esc(line.id)}&at=${exp.at}">← Back to the course</a></div>`;
+    <a class="btn ghost" href="#line=${esc(line.id)}&at=${exp.at}">← Back to the ${WHAT}</a></div>`;
   $("#note").innerHTML = html;
 }
 
@@ -1170,7 +1236,7 @@ document.addEventListener("keydown", (e) => {
   if (k) { e.preventDefault(); step(k); }
 });
 
-$("#leave").addEventListener("click", () => go(drillBack || `plan=${plan}`));
+$("#leave").addEventListener("click", () => { if (PACK && !drillBack) location.href = trapHome(); else go(drillBack || `plan=${plan}`); });
 
 function onSettings() { if (line && !$("#study").hidden) renderLine(); else if (ov && !$("#home").hidden) route(); }
 

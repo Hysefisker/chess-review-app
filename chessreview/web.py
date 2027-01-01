@@ -13,7 +13,7 @@ import chess.svg
 from flask import Flask, Response, abort, jsonify, redirect, render_template, request
 from werkzeug.exceptions import HTTPException
 
-from . import course, daily, explore, human, leela, lessons, modes, patterns, story, training
+from . import course, daily, explore, human, leela, lessons, modes, patterns, story, training, traps
 from . import getengine, security, update
 from .db import DB
 from .chesscom import FetchError, clean_name
@@ -490,16 +490,24 @@ def create_app(db: DB, engine_path: Optional[str] = None, default_depth: int = 1
 
     @app.get("/openings/<cid>")
     def course_page(cid):
-        return render_template("openings.html", course=_course_id(cid))
+        return render_template("openings.html", course=_course_id(cid), pack=course.TRAPS.get(cid, {}).get("opening", ""))
 
     @app.get("/api/courses")
     def api_courses():
         return jsonify(course.summaries(db, request.args.get("order"), _level()))
 
     def _course_id(cid):
-        if cid not in course.COURSES:
+        if cid not in course.BOOKS:
             abort(404)
         return cid
+
+    @app.get("/traps")
+    def traps_page():
+        return render_template("traps.html")
+
+    @app.get("/api/traps")
+    def api_traps():
+        return jsonify(traps.listing(db))
 
     @app.get("/api/course/<cid>")
     def api_course(cid):
@@ -584,6 +592,8 @@ def create_app(db: DB, engine_path: Optional[str] = None, default_depth: int = 1
             abort(400)
         need_engine()
         out = explorer.why(board, move, chess.Move.from_uci(m["uci"]))
+        if other := course.other_trap(cid, ln, i, out["san"]):      # the same position can lead to several traps
+            out.update(fine=True, reply=None, other=other)
         seen = course.your_games(db, cid)["positions"].get(m["key_before"])
         played = seen["played"].get(out["san"]) if seen else None
         out["your_games"] = {"times": played["games"], "of": seen["games"], "score": played["score"]} if played else None

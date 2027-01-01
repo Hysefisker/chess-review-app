@@ -1,0 +1,176 @@
+{
+ "color": "black",
+ "order": 17,
+ "title": "Against the Ponziani",
+ "group": "extra",
+ "against": "1.e4 e5 2.Nf3 Nc6 3.c3",
+ "share": 0.3,
+ "picture": "e4 e5 Nf3 Nc6 c3 Nf6",
+ "start": "1.e4 e5 2.Nf3 Nc6 3.c3",
+ "about": "White wants a big centre. You take e4 first and give a knight for a king hunt.",
+ "intro": [
+  "The Ponziani is 1.e4 e5 2.Nf3 Nc6 3.c3. White wants to push the d-pawn and own the centre. It is rare, and most people who play it know a few traps by heart.",
+  "Its weak spot is the square c3. The pawn stands there, so the white knight can't protect e4. You attack e4 at once with 3...Nf6, and against 4.d4 you take it.",
+  "The surprise comes after 5.d5: you leave the knight and play 5...Bc5. Stockfish calls it about equal, but White has to find several good moves in a row with the king on e2. Two more weapons, 3...d5 and the wild 3...f5, have their own chapters."
+ ],
+ "plans": {
+  "main": {
+   "title": "The main weapon 3...Nf6",
+   "move": "3...Nf6",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nc6 c3 Nf6",
+   "names": {
+    "d4": "The big centre",
+    "d3": "The quiet pawn",
+    "Bd3": "The bishop in the way",
+    "Qc2": "The queen on guard",
+    "Bc4": "The aim at f7",
+    "Bb5": "The late Ruy Lopez",
+    "Qe2": "The queen in the way"
+   },
+   "tips": {
+    "d4": "Take on e4. After d5 play Bc5!",
+    "d3": "d5 at once. If White plays Bg5 or Be2, take on e4 and trade queens.",
+    "Bd3": "d5, and take back with the queen. She hits the bishop, and your e-pawn runs.",
+    "Qc2": "d5 again, and take back with the queen. The white queen is a poor defender.",
+    "Bc4": "Take on e4, then d5. A bishop on f7 is a gift.",
+    "Bb5": "Take on e4. If White trades and takes on e5, play Qg5!",
+    "Qe2": "d5, then Bc5 and castle."
+   }
+  },
+  "d4": {
+   "title": "Main line 4.d4 Nxe4",
+   "move": "4...Nxe4",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4",
+   "names": {
+    "d5": "The king walk",
+    "dxe5": "The simple take",
+    "Bd3": "The bishop hits the knight",
+    "Nxe5": "The knight takes",
+    "Qe2": "The queen attacks",
+    "Bc4": "The bishop looks at f7",
+    "Bb5": "The pin"
+   },
+   "tips": {
+    "d5": "Bc5! If White takes the knight, take on f2 with check.",
+    "dxe5": "Bc5 with an attack on f2.",
+    "Bd3": "d5. After two trades on e5, the queen goes to h4. After the pawn takes, Bg4.",
+    "Nxe5": "Take back and play d5 or Bc5.",
+    "Qe2": "d5, then Bc5 and castle.",
+    "Bc4": "d5 and then Bg4.",
+    "Bb5": "Take on d4, then Be7 and d5."
+   }
+  },
+  "d5": {
+   "title": "The strike 3...d5",
+   "move": "3...d5",
+   "choice": 5,
+   "map": "e4 e5 Nf3 Nc6 c3 d5",
+   "names": {
+    "exd5": "The trade",
+    "Qa4": "The pin with the queen",
+    "d4": "The open centre",
+    "Bb5": "The pin with the bishop",
+    "d3": "The solid wall"
+   },
+   "tips": {
+    "exd5": "Take with the queen. No knight can attack her from c3.",
+    "Qa4": "Bd7! After the trade on d5, Nd4 sets the queen trap. If the bishop comes to b5, a6.",
+    "d4": "Take on e4 and trade queens, then Bc5.",
+    "Bb5": "Take on e4, then Qd5 attacks two pieces.",
+    "d3": "Nf6, and you are back in the main course."
+   }
+  },
+  "f5": {
+   "title": "The countergambit 3...f5",
+   "move": "3...f5",
+   "choice": 5,
+   "map": "e4 e5 Nf3 Nc6 c3 f5",
+   "names": {
+    "exf5": "The accepted gambit",
+    "d4": "The best answer",
+    "d3": "The quiet guard",
+    "Bd3": "The bishop in the way",
+    "Bb5": "The Ruy Lopez way"
+   },
+   "tips": {
+    "exf5": "e4 chases the knight. Then Nf6 and take back on f5.",
+    "d4": "Take on e4, then Nf6 and d5.",
+    "d3": "Nf6, and take on e4.",
+    "Bd3": "Nf6, then e4 forks bishop and knight.",
+    "Bb5": "Take on e4. After the trade on c6, play Qg5."
+   }
+  }
+ },
+ "basics": {
+  "start-idea": {
+   "show": 14,
+   "text": "You give a knight for two pawns, and the white king walks to e2 in front of your pieces."
+  },
+  "start-mate": {
+   "show": 16,
+   "text": "White wins the pawn back, and your queen and knight mate on f2."
+  },
+  "start-pin": {
+   "show": 14,
+   "text": "White pins the knight, but the queens come off and e4 falls."
+  },
+  "start-check": {
+   "show": 10,
+   "text": "White gives a bishop on f7 for a pawn. You take it and close the centre."
+  },
+  "start-walk": {
+   "show": 20,
+   "text": "White takes one pawn too many, and your bishops hunt the king."
+  },
+  "start-queen": {
+   "show": 12,
+   "text": "White takes a free knight and loses the queen on a4."
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "moves": "1.e4 e5 2.Nf3 Nc6 3.c3",
+   "intro": "White's pawn on c3 prepares the d-pawn, but it takes the best square from the knight. So e4 is weak, and f2 is weak behind it. First look at the whole idea, then learn five tricks that decide games on move six or seven."
+  },
+  {
+   "id": "push",
+   "title": "The king walk: 5.d5 Bc5",
+   "moves": "3...Nf6 4.d4 Nxe4 5.d5 Bc5",
+   "intro": "This is the position you will meet most. White attacks your knight, and you attack f2. If White takes the knight, the king has to walk to e2. If White trades bishops on e3 instead, you are simply better. The best defence keeps the game about equal, and nearly every slip loses."
+  },
+  {
+   "id": "centre",
+   "title": "White does something else on move five",
+   "moves": "3...Nf6 4.d4 Nxe4",
+   "intro": "Not everybody pushes the d-pawn. The rule is easy: if White takes on e5, your bishop goes to c5. If White attacks the knight, your pawn goes to d5. In both cases you look at f2 and castle early."
+  },
+  {
+   "id": "quiet",
+   "title": "The quiet 4.d3",
+   "moves": "3...Nf6 4.d3 d5",
+   "intro": "White protects e4 and plays slowly. You take the centre with the d-pawn. Watch the d-file: if White lets you take on e4, the queens come off and the pawn on e4 often falls."
+  },
+  {
+   "id": "early",
+   "title": "Bishop and queen moves",
+   "moves": "3...Nf6",
+   "intro": "Some players protect e4 with a bishop or the queen, others leave it alone. If e4 is protected, push the d-pawn. If it is not, take it."
+  },
+  {
+   "id": "strike",
+   "title": "The second weapon: 3...d5",
+   "moves": "3...d5",
+   "intro": "You hit the centre at once. White's old main move is the queen to a4, and there you set a trap that wins the queen. After the trade on d5 your queen stands well, because no knight can come to c3."
+  },
+  {
+   "id": "gambit",
+   "title": "The wild one: 3...f5",
+   "moves": "3...f5",
+   "intro": "The countergambit is old and rare. Stockfish prefers White a little, by about half a pawn to one pawn. In fast games the attacked knight on f3 causes a lot of mistakes. Use it as a surprise, not every time."
+  }
+ ]
+}

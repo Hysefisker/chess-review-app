@@ -1,0 +1,13 @@
+{
+ "opening": "English, Réti and the rest",
+ "color": "white",
+ "courses": ["other-first-moves"],
+ "order": 11,
+ "start": "1.c4",
+ "starts": ["1.Nf3", "1.c4", "1.e3", "1.g3", "1.b3", "1.f4", "1.d3", "1.b4", "1.Nc3", "1.g4", "1.c3", "1.h4", "1.a3", "1.a4", "1.h3", "1.f3", "1.Nh3", "1.Na3"],
+ "intro": [
+  "With a rare first move you take your opponents out of what they know after one move. Many play their usual moves without looking, and that is where the traps are.",
+  "Look for three things: a bishop on b2 or g2 with a free road to the rook in the other corner, a queen check on a4 that also hits a loose piece, and the square f7 when your bishop reaches c4."
+ ],
+ "also": []
+}

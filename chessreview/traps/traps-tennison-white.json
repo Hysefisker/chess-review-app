@@ -1,0 +1,14 @@
+{
+ "opening": "Tennison Gambit",
+ "color": "white",
+ "courses": ["tennison"],
+ "order": 8,
+ "start": "1.Nf3 d5 2.e4",
+ "starts": ["1.Nf3 d5 2.e4", "1.e4 d5 2.Nf3"],
+ "intro": [
+  "Nearly every trap here ends on f7. That square is guarded only by the king, and your knight, bishop and queen can all reach it within four moves.",
+  "Three themes come back: the sacrifice on f7 with a bishop check that uncovers your queen, the fork of queen and rook, and the check that wins a loose bishop on g4.",
+  "The gambit costs you about a pawn against good answers. When Black doesn't take on e4 you stand at least equal, and the traps there cost you nothing."
+ ],
+ "also": ["tennison/old-trap", "tennison/ne5-mate", "tennison/nf6-nc6", "tennison/nf6-bf5", "tennison/nf6-nd5", "tennison/nf6-h6", "tennison/nf6-c6", "tennison/nf6-g6", "tennison/nf6-qd4", "tennison/f5-nf6", "tennison/f5-nc6", "tennison/f5-e5", "tennison/f5-g6", "tennison/f5-c6", "tennison/nc6-nf6", "tennison/nc6-e5", "tennison/bg4", "tennison/dec-f6", "tennison/ne5-f6"]
+}

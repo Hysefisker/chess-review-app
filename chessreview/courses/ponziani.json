@@ -1,0 +1,256 @@
+{
+ "order": 7,
+ "title": "Ponziani",
+ "group": "extra",
+ "against": "1...e5 and 2...Nc6",
+ "share": 30.1,
+ "picture": "e4 e5 Nf3 Nc6 c3",
+ "about": "The trap opening against 1...e5: play c3 and d4, chase the knight with d5, and punish the natural moves. The solid answer, 3.Bb5, is in Part 1.",
+ "color": "white",
+ "start": "1.e4 e5 2.Nf3 Nc6 3.c3",
+ "intro": [
+  "The Ponziani is 1.e4 e5 2.Nf3 Nc6 3.c3. You prepare d4, and later you push d5 when the black knight is still on c6. The queen also gets a road to a4 and b3, and most of the traps use it.",
+  "Against best play it is about equal: Black does well with 3...Nf6 or 3...d5 and careful moves after that. But few players know them, and many natural moves lose a piece, the queen or the game.",
+  "This course picks the lines with the most traps, not the ones Stockfish likes best. Where a line is a gamble, the notes say so. Three other ways to play have their own tab: 4.b4 against 3...Bc5, and two queen moves, 7.Qd4 and 7.Qb3, for when you want even more tricks."
+ ],
+ "plans": {
+  "main": {
+   "title": "The Ponziani",
+   "move": "3.c3",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nc6 c3",
+   "names": {
+    "Nf6": "Black attacks e4",
+    "Bc5": "The bishop aims at f2",
+    "d6": "The solid defence",
+    "d5": "Black hits the centre",
+    "f5": "Black attacks with the f-pawn",
+    "h6": "A slow pawn move",
+    "a6": "A slow pawn move",
+    "Be7": "The quiet bishop",
+    "Bd6": "The bishop blocks the d-pawn",
+    "f6": "Black guards e5 with a pawn",
+    "g6": "The bishop goes to g7",
+    "Qf6": "The early queen",
+    "Nge7": "The careful knight"
+   },
+   "tips": {
+    "Nf6": "Go 4.d4 and let Black take on e4 or d4.",
+    "Bc5": "Go 4.d4, then d5 and Qa4: the bishop on b4 gets lost.",
+    "d6": "Go 4.d4, then d5 when the knight has no good square.",
+    "d5": "Go 4.Qa4: pin the knight and attack e4.",
+    "f5": "Go 4.d4 and look for the queen check on h5.",
+    "h6": "Go 4.d4 and take the centre.",
+    "a6": "Go 4.d4 and take the centre.",
+    "Be7": "Go 4.d4, then d5.",
+    "Bd6": "Go 4.d4. If Black plays ...Nf6, take on e5.",
+    "f6": "Go 4.Bc4 and then Qb3, with mate on f7 in mind.",
+    "g6": "Go 4.d4, then d5.",
+    "Qf6": "Go 4.d4, then e5 to chase the queen.",
+    "Nge7": "Go 4.Bc4 and aim at f7."
+   }
+  },
+  "nf6": {
+   "title": "3...Nf6 4.d4",
+   "move": "4.d4",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nc6 c3 Nf6 d4",
+   "names": {
+    "exd4": "Black takes the d-pawn",
+    "Nxe4": "Black takes the e-pawn",
+    "d6": "The solid defence",
+    "d5": "Black hits back",
+    "Be7": "Quiet development"
+   },
+   "tips": {
+    "exd4": "Go 5.e5. The knight has five squares, and each has its own trap.",
+    "Nxe4": "Go 5.d5. If the knight goes to e7, take on e5 and hope for ...d6.",
+    "d6": "Go 5.Bb5 and castle.",
+    "d5": "Go 5.Bb5 and take on e5.",
+    "Be7": "Go 5.d5. On a5 the knight is lost to b4."
+   }
+  },
+  "bc5": {
+   "title": "3...Bc5 4.d4",
+   "move": "4.d4",
+   "choice": null,
+   "map": "e4 e5 Nf3 Nc6 c3 Bc5 d4 exd4 cxd4",
+   "names": {
+    "Bb4+": "The check on b4",
+    "Bb6": "The bishop steps back",
+    "Nxd4": "Black gives a piece"
+   },
+   "tips": {
+    "Bb4+": "Go 6.Nc3 and then d5: the bishop loses its guard.",
+    "Bb6": "Go 6.d5 and chase the knight.",
+    "Nxd4": "Take it, and answer ...Qh4 with Nc3."
+   }
+  },
+  "b4": {
+   "title": "The b-pawn gambit",
+   "move": "4.b4",
+   "choice": 6,
+   "map": "e4 e5 Nf3 Nc6 c3 Bc5 b4",
+   "names": {
+    "Bb6": "The bishop steps back",
+    "Bd6": "The bishop guards e5",
+    "Be7": "The quiet bishop",
+    "Bxb4": "Black takes the pawn"
+   },
+   "tips": {
+    "Bb6": "Go 5.b5 and take on e5. It is about equal, with traps.",
+    "Bd6": "Go 5.d4 with a strong centre.",
+    "Be7": "Go 5.b5 and take on e5.",
+    "Bxb4": "Take back with the c-pawn: you win a piece."
+   }
+  },
+  "qd4": {
+   "title": "The queen on d4",
+   "move": "7.Qd4",
+   "choice": 12,
+   "map": "e4 e5 Nf3 Nc6 c3 Nf6 d4 Nxe4 d5",
+   "names": {
+    "Ne7": "The knight goes to e7",
+    "Bc5": "Black gives a knight",
+    "Nb8": "The knight goes home",
+    "Na5": "The knight goes to the edge"
+   },
+   "tips": {
+    "Ne7": "Take on e5. After 6...Ng6 you play 7.Qd4 and hope for ...Nxe5 and ...d6.",
+    "Bc5": "No queen trick here: take the knight.",
+    "Nb8": "No queen trick here: go 6.Qe2.",
+    "Na5": "No queen trick here: b4 wins the knight."
+   }
+  },
+  "qb3": {
+   "title": "The queen on b3",
+   "move": "7.Qb3",
+   "choice": 12,
+   "map": "e4 e5 Nf3 Nc6 c3 Nf6 d4 exd4 e5 Nd5 Bc4",
+   "names": {
+    "Nb6": "The good answer",
+    "Nde7": "The knight shuts in the king",
+    "dxc3": "Black grabs a pawn",
+    "Nce7": "The other knight defends",
+    "Ndb4": "The knight jumps to b4"
+   },
+   "tips": {
+    "Nb6": "Go 7.Qb3 and leave the bishop hanging. Black is better if they take it.",
+    "Nde7": "Go 7.Qb3 with a mate threat. This is good in any case.",
+    "dxc3": "Take the knight on d5.",
+    "Nce7": "Castle. If Black takes on c3, you win a knight.",
+    "Ndb4": "Take the knight with the c-pawn."
+   }
+  }
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here: the basics",
+   "moves": "When everything goes right",
+   "intro": "One short lesson about the idea and six traps that work often. In each of them Black plays natural moves and loses a piece, the queen or the king. Learn these first. The other chapters show what to do when Black plays something else."
+  },
+  {
+   "id": "nd5",
+   "title": "The knight goes to d5",
+   "moves": "3...Nf6 4.d4 exd4 5.e5 Nd5",
+   "intro": "The most popular square. You attack the knight with 6.Bc4, and only 6...Nb6 is good. After that you can win games with a knight jump to g5, but there you take a risk, and the notes say how big it is."
+  },
+  {
+   "id": "knights",
+   "title": "Other knight moves",
+   "moves": "5...Ne4, 5...Ng4, 5...Qe7, 5...Ng8",
+   "intro": "Black has four other ways to answer 5.e5. On e4 the knight meets 6.Qe2, on g4 it is chased by the h-pawn, and after the others you simply take the centre."
+  },
+  {
+   "id": "nxe4",
+   "title": "Black takes on e4",
+   "moves": "3...Nf6 4.d4 Nxe4 5.d5",
+   "intro": "Black takes the e-pawn and you push the d-pawn. The knight on c6 has to choose a square, and most choices lead to trouble."
+  },
+  {
+   "id": "nf6o",
+   "title": "Black holds the centre",
+   "moves": "3...Nf6 4.d4 d6, 4...d5, 4...Be7",
+   "intro": "Black doesn't take on d4 or e4. You pin the knight with Bb5 or push d5, and you get a good game without risk."
+  },
+  {
+   "id": "bc5a",
+   "title": "The bishop checks on b4",
+   "moves": "3...Bc5 4.d4 exd4 5.cxd4 Bb4+",
+   "intro": "The second most popular way to play. You block with 6.Nc3 and then push d5. The bishop on b4 is left without a guard, and a queen move to a4 often wins it."
+  },
+  {
+   "id": "bc5b",
+   "title": "The bishop steps back",
+   "moves": "3...Bc5 4.d4 exd4 5.cxd4 Bb6 and others",
+   "intro": "Without the check your pawns run even faster. You push d5 and then often d6, and the black knights have nowhere to go."
+  },
+  {
+   "id": "d5",
+   "title": "Black strikes with the d-pawn",
+   "moves": "3...d5 4.Qa4",
+   "intro": "One of the best answers for Black. 4.Qa4 pins the knight and attacks e4. The position is sharp, and players who don't know it often leave something hanging."
+  },
+  {
+   "id": "d6",
+   "title": "The solid defence",
+   "moves": "3...d6 4.d4",
+   "intro": "Black guards e5 and waits. You take the centre and push d5 as soon as the knight on c6 has no good square."
+  },
+  {
+   "id": "f5",
+   "title": "Black strikes with the f-pawn",
+   "moves": "3...f5 4.d4",
+   "intro": "Brave, but the black king is open. After 5.Nxe5 you look for the queen check on h5 and for the f7 square."
+  },
+  {
+   "id": "rare",
+   "title": "Rare third moves",
+   "moves": "3...f6, 3...Nge7, 3...h6, 3...a6 and more",
+   "intro": "You don't meet these often. The plan is always the same: take the centre with d4, push d5, and look at f7."
+  },
+  {
+   "id": "b4",
+   "title": "The b-pawn gambit",
+   "moves": "3...Bc5 4.b4",
+   "intro": "A trickier way to meet 3...Bc5. The b-pawn chases the bishop and then the knight, so that you can take on e5. Against good play it is only equal, while 4.d4 gives you an advantage."
+  },
+  {
+   "id": "gambles",
+   "title": "Two gambles with the queen",
+   "moves": "7.Qd4 and 7.Qb3",
+   "intro": "Two surprise moves for fast games. 7.Qd4 is safe: at worst the queens come off. 7.Qb3 leaves a bishop hanging: if Black sees through it, you are about a pawn worse."
+  }
+ ],
+ "basics": {
+  "idea": {
+   "show": 7,
+   "text": "Play c3 and d4, build a big centre, and chase the knight with d5."
+  },
+  "s-bb5": {
+   "show": 13,
+   "text": "Black kicks your knight, and a bishop check wins the queen."
+  },
+  "s-qa4": {
+   "show": 15,
+   "text": "Black castles and loses the bishop on b4."
+  },
+  "s-qe2": {
+   "show": 15,
+   "text": "The knight on e4 falls with check on the open file."
+  },
+  "s-pin": {
+   "show": 13,
+   "text": "The bishop pins the queen to the king."
+  },
+  "s-nc6": {
+   "show": 15,
+   "text": "A knight move opens the file: check, and the queen is lost."
+  },
+  "s-mate": {
+   "show": 13,
+   "text": "Mate with queen and bishop on move 7."
+  }
+ }
+}
